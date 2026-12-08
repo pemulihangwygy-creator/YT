@@ -1,0 +1,21 @@
+{
+  "name": "anakteladan28-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Remotion video pipeline for channel Anakteladan28",
+  "scripts": {
+    "render": "remotion render src/index.ts KesianganKhaibar",
+    "still": "remotion still src/index.ts KesianganKhaibar"
+  },
+  "dependencies": {
+    "@fontsource/amiri": "^5.3.1",
+    "@fontsource/plus-jakarta-sans": "^5.3.1",
+    "@remotion/cli": "^4.0.549",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.549"
+  },
+  "devDependencies": {
+    "@sparticuz/chromium": "^158.0.1"
+  }
+}
