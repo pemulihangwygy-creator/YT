@@ -143,10 +143,10 @@ ffIn.push('-i', music);
 const fc = [];
 voFiles.forEach((_, i) => fc.push(`[${i}:a]aresample=48000,aformat=sample_fmts=fltp:channel_layouts=mono,apad=pad_dur=0.35[v${i}]`));
 fc.push(`${voFiles.map((_, i) => `[v${i}]`).join('')}concat=n=${voFiles.length}:v=0:a=1[vo]`);
-fc.push(`[vo]highpass=f=70,lowpass=f=13000,acompressor=threshold=-18dB:ratio=2.2:attack=12:release=220,dynaudnorm=f=200:g=4:p=0.85,volume=1.15[voP]`);
+fc.push(`[vo]highpass=f=70,lowpass=f=13000,acompressor=threshold=-20dB:ratio=2.6:attack=14:release=240:makeup=2,volume=1.15[voP]`);
 fc.push(`[voP]adelay=${Math.round(leadIn * 1000)}|${Math.round(leadIn * 1000)},apad,atrim=0:${duration}[voD]`);
-fc.push(`[${voFiles.length}:a]volume=0.55,atrim=0:${duration}[bed]`);
-fc.push(`[voD][bed]amix=inputs=2:duration=first:dropout_transition=0,alimiter=limit=0.92,afade=t=out:st=${(duration - 3.2).toFixed(2)}:d=3.2[mix]`);
+fc.push(`[${voFiles.length}:a]volume=0.42,atrim=0:${duration}[bed]`);
+fc.push(`[voD][bed]amix=inputs=2:duration=first:dropout_transition=0,afade=t=out:st=${(duration - 3.2).toFixed(2)}:d=3.2[mix]`);
 run('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', ...ffIn, '-filter_complex', fc.join(';'), '-map', '[mix]',
   '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', path.join(OUT, 'audio.m4a')], 'audio');
 
@@ -306,28 +306,35 @@ if (segs.length === 1) {
   segFiles.forEach((f) => fs.rmSync(f, { force: true }));
 }
 
-// mux, then measure and apply an exact linear gain to hit -14 LUFS / -1.0 dBTP
+// mux, then measure (EBU R128) and apply one exact gain to land at a safe, consistent master level
 run('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', '-i', path.join(OUT, 'video.mp4'), '-i', path.join(OUT, 'audio.m4a'),
   '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-ar', '48000', '-b:a', '192k',
   '-shortest', '-movflags', '+faststart', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709',
   '-r', String(FPS), path.join(OUT, 'pre.mp4')], 'mux');
 
-const measure = spawnSync('ffmpeg', ['-hide_banner', '-i', path.join(OUT, 'pre.mp4'), '-af',
-  'loudnorm=I=-14:TP=-1.0:LRA=11:print_format=json', '-f', 'null', '-'], { encoding: 'utf8' });
-let gain = 0;
-const jm = (measure.stderr || '').match(/\{[\s\S]*?\}/g);
-if (jm) {
-  try {
-    const j = JSON.parse(jm[jm.length - 1]);
-    const i = parseFloat(j.input_i);
-    const tp = parseFloat(j.input_tp);
-    gain = Math.min(-14 - i, -1.0 - tp - 0.1);
-    console.log(`loudness: I=${i} TP=${tp} -> gain ${gain.toFixed(2)} dB`);
-  } catch (e) { console.log('loudness parse failed, gain 0'); }
+// -16 LUFS integrated, true peak <= -1.5 dBTP: loud enough for YouTube, never clipped.
+const TARGET_I = -16.0;
+const MAX_TP = -1.5;
+const ebu = spawnSync('ffmpeg', ['-hide_banner', '-i', path.join(OUT, 'pre.mp4'), '-af',
+  'ebur128=peak=true', '-f', 'null', '-'], { encoding: 'utf8' });
+const errTxt = ebu.stderr || '';
+const iAll = [...errTxt.matchAll(/\bI:\s*(-?\d+(?:\.\d+)?)\s*LUFS/g)];
+const tpAll = [...errTxt.matchAll(/\bTPK:\s*(-?\d+(?:\.\d+)?)\s*dBFS/g)];
+const iMatch = iAll.length ? iAll[iAll.length - 1] : null;
+const tpMatch = tpAll.length ? tpAll[tpAll.length - 1] : null;
+let gainDb = 0;
+if (iMatch) {
+  const I = parseFloat(iMatch[1]);
+  const tp = tpMatch ? parseFloat(tpMatch[1]) : -2;
+  gainDb = Math.min(TARGET_I - I, MAX_TP - tp);
+  gainDb = Math.max(-12, Math.min(12, gainDb));
+  console.log(`loudness: I=${I.toFixed(2)} LUFS TP=${tp.toFixed(2)} dBFS -> gain ${gainDb.toFixed(2)} dB`);
+} else {
+  console.log('loudness: measurement unavailable, writing as-is');
 }
 run('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', '-i', path.join(OUT, 'pre.mp4'),
-  '-c:v', 'copy', '-af', `volume=${gain.toFixed(2)}dB,alimiter=limit=0.891:level=false`,
-  '-c:a', 'aac', '-ar', '48000', '-b:a', '192k', '-movflags', '+faststart', path.join(OUT, `${epId}.mp4`)], 'final gain');
+  '-c:v', 'copy', '-af', `volume=${gainDb.toFixed(2)}dB,alimiter=limit=0.84:attack=0.5:release=60:level=false`,
+  '-c:a', 'aac', '-ar', '48000', '-b:a', '192k', '-movflags', '+faststart', path.join(OUT, `${epId}.mp4`)], 'final level');
 fs.rmSync(path.join(OUT, 'pre.mp4'), { force: true });
 
 // ---------- package: srt, meta, thumbnail, vo archive ----------
