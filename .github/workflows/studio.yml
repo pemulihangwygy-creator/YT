@@ -1,38 +1,71 @@
 name: studio
+
 on:
   workflow_dispatch:
   push:
     paths:
       - "studio/src/**"
-      - "studio/episodes/**"
+      - "studio/episodes/**/meta.json"
+      - "studio/episodes/**/vo/**"
       - ".github/workflows/studio.yml"
+
 permissions:
   contents: write
+
+concurrency:
+  group: studio-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   render:
     runs-on: ubuntu-latest
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
-      - name: toolchain probe
+
+      - name: toolchain
         run: |
-          set -e
           sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core > /dev/null
+          sudo apt-get install -y -qq ffmpeg > /dev/null
           ffmpeg -version | head -1
           node -v
-      - name: canvas probe
+          npm -v
+
+      - name: deps
+        run: npm ci --no-audit --no-fund || npm i --no-audit --no-fund
+
+      - name: render ep-002
+        run: node studio/src/build.mjs ep-002
+
+      - name: package
         run: |
-          npm i --no-audit --no-fund @napi-rs/canvas
-          node -e "const {createCanvas}=require('@napi-rs/canvas');const c=createCanvas(32,32);c.getContext('2d').fillRect(0,0,9,9);console.log('canvas-bytes',c.toBuffer('image/png').length)"
-      - name: write-back probe
+          cd deliveries/ep-002
+          zip -q -9 "../Anakteladan28-ep002-youtube-package.zip" ep-002.mp4 ep-002.srt youtube-package.md thumb.jpg
+          cd ../..
+          ls -lh deliveries deliveries/ep-002
+          du -sh deliveries/*
+
+      - name: commit deliverables
         run: |
-          mkdir -p deliveries
-          printf 'probe ok %s\n' "$(date -u)" > deliveries/_probe.txt
-          git config user.name "anakteladan-studio"
+          git config user.name "anakteladan28-studio"
           git config user.email "studio@users.noreply.github.com"
-          git add deliveries
-          git commit -m "delivery probe" || true
-          git push
+          git add deliveries studio/voicebank studio/memory || true
+          git commit -m "delivery: ep-002 Lentera di Tengah Malam (video + paket youtube + voicebank)" || true
+          git pull --rebase origin "${GITHUB_REF_NAME}" || true
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+
+      - name: upload workflow artifact (backup)
+        uses: actions/upload-artifact@v4
+        with:
+          name: ep-002-package
+          path: |
+            deliveries/ep-002/ep-002.mp4
+            deliveries/ep-002/ep-002.srt
+            deliveries/ep-002/youtube-package.md
+            deliveries/ep-002/thumb.jpg
+          if-no-files-found: error
+          retention-days: 14

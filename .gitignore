@@ -1,0 +1,4 @@
+node_modules/
+deliveries/*.mp4
+deliveries/*.zip
+studio/.cache/
