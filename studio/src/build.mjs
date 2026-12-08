@@ -154,28 +154,40 @@ run('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', ...ffIn, '-filter_com
 function buildSrt(duration) {
   const cues = meta.srt || [];
   const parts = voFiles.map((f) => probeDuration(path.join(EP, 'vo', f)));
-  let cursor = leadIn;
-  const out = [];
-  let n = 1;
-  parts.forEach((pd, pi) => {
-    const lines = cues.filter((c) => c.part === pi + 1);
-    const weights = lines.map((c) => 0.45 + c.text.length / 38);
-    const totalChars = weights.reduce((a, b) => a + b, 0) || 1;
-    let t = cursor;
-    for (let li = 0; li < lines.length; li++) {
-      const line = lines[li];
-      const dur = (weights[li] / totalChars) * pd;
-      const a = t, b = Math.min(t + dur, duration - 0.4);
-      const fmt = (x) => {
-        const hh = String(Math.floor(x / 3600)).padStart(2, '0');
-        const mm = String(Math.floor((x % 3600) / 60)).padStart(2, '0');
-        const ss = String(Math.floor(x % 60)).padStart(2, '0');
-        const ms = String(Math.round((x - Math.floor(x)) * 1000)).padStart(3, '0');
-        return `${hh}:${mm}:${ss},${ms}`;
-      };
-      out.push(`${n++}\n${fmt(a)} --> ${fmt(b)}\n${line.text}\n`);
-      t += dur;
+  const fmt = (x) => {
+    const hh = String(Math.floor(x / 3600)).padStart(2, '0');
+    const mm = String(Math.floor((x % 3600) / 60)).padStart(2, '0');
+    const ss = String(Math.floor(x % 60)).padStart(2, '0');
+    const ms = String(Math.round((x - Math.floor(x)) * 1000)).padStart(3, '0');
+    return `${hh}:${mm}:${ss},${ms}`;
+  };
+  // split long cues at ", " so each subtitle stays readable (max ~52 chars)
+  const chunks = [];
+  for (const c of cues) {
+    const text = c.text.trim();
+    if (text.length <= 52) { chunks.push({ part: c.part, text }); continue; }
+    const words = text.split(' ');
+    let line = '';
+    for (const w of words) {
+      if ((line + ' ' + w).trim().length > 48) { chunks.push({ part: c.part, text: line.trim() }); line = w; }
+      else line += ' ' + w;
     }
+    if (line.trim()) chunks.push({ part: c.part, text: line.trim() });
+  }
+  let n = 1, cursor = leadIn;
+  const out = [];
+  parts.forEach((pd, pi) => {
+    const lines = chunks.filter((c) => c.part === pi + 1);
+    const weights = lines.map((c) => 0.6 + c.text.length / 40 + (c.text.match(/[,.]/g) ? 0.35 : 0));
+    const total = weights.reduce((a, b) => a + b, 0) || 1;
+    let t = cursor;
+    lines.forEach((line, li) => {
+      const dur = (weights[li] / total) * pd;
+      const a = t + 0.05;
+      const b = Math.min(t + dur - 0.08, duration - 0.4);
+      if (b > a) out.push(`${n++}\n${fmt(a)} --> ${fmt(b)}\n${line.text}\n`);
+      t += dur;
+    });
     cursor += pd;
   });
   return out.join('\n');
@@ -294,25 +306,29 @@ if (segs.length === 1) {
   segFiles.forEach((f) => fs.rmSync(f, { force: true }));
 }
 
-// mux + two-pass loudness normalisation (-14 LUFS) + faststart
-run('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', '-i', path.join(OUT, 'audio.m4a'),
-  '-af', `loudnorm=I=-14:TP=-1.0:LRA=11:print_format=json`, '-f', 'null', '-'], 'loudness measure (pass 1)');
-const meas = spawnSync('ffmpeg', ['-hide_banner', '-i', path.join(OUT, 'audio.m4a'), '-af',
-  'loudnorm=I=-14:TP=-1.0:LRA=11:print_format=json', '-f', 'null', '-'], { encoding: 'utf8' });
-let normArgs = ['loudnorm=I=-14:TP=-1.0:LRA=11'];
-const jm = (meas.stderr || '').match(/\{[\s\S]*?\}[^{]*$/);
-if (jm) {
-  try {
-    const j = JSON.parse(jm[0]);
-    normArgs = [`loudnorm=I=-14:TP=-1.0:LRA=11:measured_I=${j.input_i}:measured_TP=${j.input_tp}:measured_LRA=${j.input_lra}:measured_thresh=${j.input_thresh}:offset=${j.target_offset}:linear=true`];
-  } catch (e) { /* keep single pass */ }
-}
+// mux, then measure and apply an exact linear gain to hit -14 LUFS / -1.0 dBTP
 run('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', '-i', path.join(OUT, 'video.mp4'), '-i', path.join(OUT, 'audio.m4a'),
   '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-ar', '48000', '-b:a', '192k',
-  '-af', `${normArgs[0]},aresample=48000`,
   '-shortest', '-movflags', '+faststart', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709',
-  '-r', String(FPS), path.join(OUT, `${epId}.mp4`)], 'mux+loudnorm');
-fs.rmSync(path.join(OUT, 'video.mp4'), { force: true });
+  '-r', String(FPS), path.join(OUT, 'pre.mp4')], 'mux');
+
+const measure = spawnSync('ffmpeg', ['-hide_banner', '-i', path.join(OUT, 'pre.mp4'), '-af',
+  'loudnorm=I=-14:TP=-1.0:LRA=11:print_format=json', '-f', 'null', '-'], { encoding: 'utf8' });
+let gain = 0;
+const jm = (measure.stderr || '').match(/\{[\s\S]*?\}/g);
+if (jm) {
+  try {
+    const j = JSON.parse(jm[jm.length - 1]);
+    const i = parseFloat(j.input_i);
+    const tp = parseFloat(j.input_tp);
+    gain = Math.min(-14 - i, -1.0 - tp - 0.1);
+    console.log(`loudness: I=${i} TP=${tp} -> gain ${gain.toFixed(2)} dB`);
+  } catch (e) { console.log('loudness parse failed, gain 0'); }
+}
+run('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', '-i', path.join(OUT, 'pre.mp4'),
+  '-c:v', 'copy', '-af', `volume=${gain.toFixed(2)}dB,alimiter=limit=0.891:level=false`,
+  '-c:a', 'aac', '-ar', '48000', '-b:a', '192k', '-movflags', '+faststart', path.join(OUT, `${epId}.mp4`)], 'final gain');
+fs.rmSync(path.join(OUT, 'pre.mp4'), { force: true });
 
 // ---------- package: srt, meta, thumbnail, vo archive ----------
 fs.writeFileSync(path.join(OUT, `${epId}.srt`), buildSrt(duration));
