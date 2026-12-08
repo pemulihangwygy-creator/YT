@@ -30,8 +30,11 @@ const canvas = createCanvas(W, H);
 const ctx = canvas.getContext('2d');
 
 function probeDuration(file) {
-  const r = spawnSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'default=nw=1:nk=1', file], { encoding: 'utf8' });
-  return parseFloat((r.stdout || '0').trim()) || 0;
+  // robust in both environments: parse ffmpeg's banner (ffprobe may be absent)
+  const r = spawnSync('ffmpeg', ['-hide_banner', '-i', file], { encoding: 'utf8' });
+  const m = (r.stderr || '').match(/Duration:\s*(\d+):(\d+):(\d+(?:\.\d+)?)/);
+  if (!m) return 0;
+  return (+m[1]) * 3600 + (+m[2]) * 60 + parseFloat(m[3]);
 }
 function run(cmd, argv, label) {
   const r = spawnSync(cmd, argv, { stdio: ['ignore', 'inherit', 'inherit'] });
@@ -111,21 +114,25 @@ const voFiles = fs.readdirSync(path.join(EP, 'vo')).filter((f) => f.endsWith('.m
 const voDur = voFiles.reduce((a, f) => a + probeDuration(path.join(EP, 'vo', f)), 0);
 const leadIn = meta.leadIn ?? 1.2;
 const tail = meta.tail ?? 3.0;
-const duration = Math.ceil((voDur + leadIn + tail) * 10) / 10;
+let duration = Math.ceil((voDur + leadIn + tail) * 10) / 10;
+const limit = opt('limit', null);
+if (limit) duration = Math.min(duration, parseFloat(limit));
 console.log(`VO ${voDur.toFixed(2)}s  video ${duration}s  shots ${SHOTS.map(s => s.dur).join('+')}`);
 
 // music bed: soft pad + sparse plucked "santur" notes, generated as audio
 const music = path.join(OUT, 'bed.wav');
+// twelve plucked notes (santur-like) over a soft pad; commas escaped for the filter parser
 const notes = [220, 261.63, 329.63, 392, 293.66, 349.23];
 const expr = [];
-for (let i = 0; i < 40; i++) {
+for (let i = 0; i < 12; i++) {
   const f = notes[i % notes.length] / 2;
-  const start = i * 2.6;
-  expr.push(`if(gte(t,${start.toFixed(2)}),${f.toFixed(2)}*0.09*exp(-(t-${start.toFixed(2)})*1.6)*sin(2*PI*${f.toFixed(2)}*(t-${start.toFixed(2)})),0)`);
+  const start = (i * 2.6 + 1.0).toFixed(2);
+  expr.push(`if(gte(t\\,${start})\\,${f.toFixed(2)}*0.09*exp(-(t-${start})*1.6)*sin(2*PI*${f.toFixed(2)}*(t-${start}))\\,0)`);
 }
 const pluck = expr.join('+');
+const pad = `0.030*(0.65+0.35*sin(2*PI*0.04*t))*sin(2*PI*110*t)+0.020*(0.6+0.4*cos(2*PI*0.031*t))*sin(2*PI*164.81*t)+0.010*sin(2*PI*329.63*t)`;
 run('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', '-f', 'lavfi',
-  '-i', `aevalsrc=0.030*(0.65+0.35*sin(2*PI*0.04*t))*sin(2*PI*110*t)+0.020*(0.6+0.4*cos(2*PI*0.031*t))*sin(2*PI*164.81*t)+0.010*sin(2*PI*329.63*t)+0.5*(${pluck}):s=48000:d=${duration}`,
+  '-i', `aevalsrc=${pad}+0.5*(${pluck}):s=48000:d=${duration}`,
   '-af', 'lowpass=f=2600,aecho=0.7:0.6:220|380:0.25|0.18',
   '-c:a', 'pcm_s16le', music], 'music');
 
@@ -180,11 +187,12 @@ function buildPackage(duration) {
     return `${mm}:${ss}`;
   };
   const chapters = [];
+  const names = meta.chapters || [];
   let acc = 0;
-  for (const s of SHOTS) {
+  for (let i = 0; i < SHOTS.length; i++) {
     if (acc > duration - 6) break;
-    chapters.push(`${stamp(acc)} ${s.chapter}`);
-    acc += s.dur;
+    chapters.push(`${stamp(acc)} ${names[i] || SHOTS[i].id}`);
+    acc += SHOTS[i].dur;
   }
   const body = `# ${meta.youtubeTitle}
 

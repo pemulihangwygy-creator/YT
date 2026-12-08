@@ -39,7 +39,24 @@ jobs:
         run: npm ci --no-audit --no-fund || npm i --no-audit --no-fund
 
       - name: render ep-002
-        run: node studio/src/build.mjs ep-002
+        run: |
+          set -o pipefail
+          node studio/src/build.mjs ep-002 2>&1 | tee render.log
+
+      - name: publish log (on failure)
+        if: failure()
+        run: |
+          git config user.name "anakteladan28-studio"
+          git config user.email "studio@users.noreply.github.com"
+          node -e '
+            const fs=require("fs");
+            const log=fs.existsSync("render.log")?fs.readFileSync("render.log","utf8"):"no render.log";
+            fs.writeFileSync("deliveries/RENDER-ERROR.log", log.slice(-20000));
+          '
+          git add deliveries/RENDER-ERROR.log
+          git commit -m "render log: failure" || true
+          git pull --rebase origin "${GITHUB_REF_NAME}" || true
+          git push origin "HEAD:${GITHUB_REF_NAME}" || true
 
       - name: package
         run: |
