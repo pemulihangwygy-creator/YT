@@ -36,3 +36,14 @@
 - Cakrawala kota: campur rumah atap miring + crenel + kubah supaya tidak seperti kombinasi/gerigi.
 - Palet siang harus lebih dalam/berwarna (bukan biru pucat) agar konsisten dengan identitas kanal.
 - Tipografi judul selalu di area gelap (scrim) supaya kontras aman.
+
+## Pelajaran pipeline (ep-002, final)
+- **Loudness**: jangan andalkan `loudnorm` filter di encode AKHIR (mode dynamic = hasil -20 LUFS). Ukur dengan `ebur128=peak=true`, ambil nilai `I:` terakhir & `TPK:` terakhir, lalu satu pass `volume=XdB,alimiter=limit=0.84`. Target: **-16 LUFS, TP ≥ -1.5 dBFS** → YouTube tidak menurunkan volume, tidak clipping.
+- **`ffprobe` boleh tidak ada** di runner: pakai `ffmpeg -i` + regex Duration (sudah dipakai `probeDuration`).
+- **aevalsrc di `-i`**: koma di dalam ekspresi wajib `\\,`.
+- **SRT**: potong cue per ±48 karakter di batas kata, bobot durasi per panjang teks → sinkron tanpa alat ASR.
+- **XFade**: offset `dur - FADE/2` supaya puncak cerita tiap shot jatuh tepat setelah cue-nya.
+- **Self-triggering**: `paths` filter harus ketat (jangan `studio/episodes/**`) agar commit hasil render tidak memicu render ulang. Scratch render (`out/`) masuk `.gitignore`.
+- **Diagnostik CI**: log host kadang tak terjangkau dari luar; tulis log terakhir ke `deliveries/RENDER-ERROR.log` lewat handler exit.
+- **Workflow publish**: commit `deliveries/` dari dalam Actions + `upload-artifact` sebagai cadangan.
+- **Drive**: upload pakai connector google_drive (video mp4, zip paket, thumb, srt, md). VO ke folder "Voice Bank".
