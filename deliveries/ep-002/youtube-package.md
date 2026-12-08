@@ -24,6 +24,12 @@ kisah islami, kisah sahabat nabi, umar bin khattab, lentera di tengah malam, cer
 
 ## CHAPTER
 0:00 Pembuka: kota yang tertidur
+0:34 Tangis di balik pintu
+1:06 Memikul gandum di tengah malam
+1:25 Memasak untuk anak yang lapar
+1:41 Fajar: rakyat bersaksi
+2:10 Pagi di pasar Madinah
+2:28 Penutup dan pesan
 
 ## THUMBNAIL
 thumb.jpg (720x1280, vertikal)

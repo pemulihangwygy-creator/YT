@@ -2,4 +2,4 @@
 
 | episode | tanggal | durasi | ukuran | status |
 |---|---|---|---|---|
-| ep-002 | 2026-12-08 | 25.0 s | 4.0 MB | siap upload |
+| ep-002 | 2026-12-08 | 162.0 s | 23.6 MB | siap upload |
