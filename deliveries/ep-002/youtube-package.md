@@ -23,8 +23,13 @@ Semua ilustrasi dibuat original (animasi 2D) dan narasi direkam khusus untuk kan
 kisah islami, kisah sahabat nabi, umar bin khattab, lentera di tengah malam, cerita islami, kisah teladan, kisah inspiratif islam, dakwah islam, cerita sebelum tidur islami, anakteladan28, kisah khalifah, amirul mukminin, kisah tentang sedekah, kepemimpinan islami, hikmah kehidupan, kisah nyata islami, kajian singkat, motivasi islami, kisah anak shaleh, kisah penuh hikmah
 
 ## CHAPTER
-0:00 undefined
-0:34 undefined
+0:00 Pembuka: kota yang tertidur
+0:34 Tangis di balik pintu
+1:06 Memikul gandum di tengah malam
+1:25 Memasak untuk anak yang lapar
+1:42 Fajar: rakyat bersaksi
+2:11 Pagi di pasar Madinah
+2:29 Penutup dan pesan
 
 ## THUMBNAIL
 thumb.jpg (720x1280, vertikal)
