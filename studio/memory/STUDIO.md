@@ -1,15 +1,38 @@
 # ANAKTELADAN28 — STUDIO MEMORY
 
-## Identitas kanal
-- Nama kanal (watermark): **Anakteladan28** — selalu di pojok kanan atas, setiap frame.
-- Genre: kisah islami / keteladanan, narasi hangat untuk keluarga.
-- Format: vertikal 720x1280, H.264 + AAC, 30 fps, durasi 70-95 detik.
-- Bahasa: Indonesia. VO pria, aksen Indonesia, tempo tenang, hangat, tidak teatrikal.
+> Dibaca dan diperbarui setiap episode. Ini "otak" studio: aturan, identitas, dan pelajaran teknis.
 
-## Aturan produksi
-1. Setiap episode WAJIB punya identitas visual sendiri (palet, motif, tipografi, framing, gerak kamera).
-2. Tidak boleh memakai template visual episode sebelumnya.
-3. Visual 2D: layered parallax, cahaya termotivasi, rim light, grain halus, vignette.
-4. Audio: VO mp3 (bukan wav) + musik bed sintetis + sfx halus, mix ~-14 LUFS.
-5. Deliverable ke Drive: mp4 final, paket upload (judul/deskripsi/hashtag/tag/thumbnail/srt), VO mp3.
-6. Repo = mesin produksi (Actions), bukan tempat tutorial.
+## Identitas kanal
+- Watermark: **Anakteladan28** — selalu di pojok kanan atas, setiap frame, semua episode.
+- Genre: kisah islami / keteladanan, narasi tenang, cocok untuk keluarga.
+- Output: vertikal **720x1280**, 30 fps, H.264 High + AAC 48 kHz, loudness **-14 LUFS**, durasi 2–3 menit.
+- Nada: hangat, tidak teatrikal, tanpa musik berisik. Fokus pada cerita.
+
+## Aturan keras (jangan dilanggar)
+1. **Setiap episode wajib punya identitas visual sendiri**: palet, motif ornamen, gaya bayangan, tipografi judul, komposisi shot. Tidak boleh memakai kembali template episode sebelumnya.
+2. Semua visual **digambar dari kode** (no stock, no aset pihak ketiga, no AI raster). Library: `@napi-rs/canvas` + `studio/src/lib/art.mjs`.
+3. Font dari google/fonts (OFL) diambil via GitHub API saat setup, disimpan di `studio/fonts/`.
+4. VO pria Indonesia, aksen Indonesia, gaya bercerita — disimpan permanen di `studio/voicebank/` dan dipakai ulang di semua episode.
+5. Audio tidak boleh `.wav` untuk kiriman; deliverable VO = `.mp3` (192k).
+6. Repo = mesin produksi, bukan dokumentasi/tutorial. Hanya kode studio, memori, voicebank, dan hasil delivery.
+7. Semua proses berat (render) di **GitHub Actions**, bukan di workspace chat.
+8. Deliverable: `deliveries/<ep>/` berisi mp4, srt, youtube-package.md, thumb.jpg + zip paket.
+
+## Pipeline teknis (2026-12)
+- `node studio/src/build.mjs ep-XXX` → audio mix → frame concat per shot → xfade → mux + loudnorm 2-pass → paket.
+- Mode bantu: `--still <t>`, `--times a,b,c`, `--sheet n`, `--thumb`, `--limit <sec>` (untuk smoke test).
+- Render 2m37s ≈ 4 menit di runner GitHub (2 core). ~18–22 fps render.
+- `ffprobe` tidak selalu ada → pakai parsing banner `ffmpeg -i` (lihat `probeDuration`).
+- Filter `aevalsrc` di `-i` : **koma wajib di-escape** (`\\,`) jika ekspresi memakai `if(gte(...))`.
+- JPEG quality di @napi-rs/canvas = skala **1–100**, bukan 0–1.
+- Font family name HARUS sama persis dengan isi TTF (Marcellus / Poppins), kalau tidak jatuh ke font default.
+- SRT dibangun dari `meta.srt` (cue per bagian), bobot durasi = panjang teks → sinkron dengan VO.
+- Commit hasil render memicu run baru (paths `studio/episodes/**/vo/**`). Jika VO diganti → 2 run; run kedua render ulang dari source terbaru.
+
+## Pelajaran visual (dari ep-002)
+- Siluet tokoh: harus punya **leher, kepala, pundak, lipatan** — kalau tidak, terbaca seperti batu.
+- Jangan taruh sumber cahaya tepat di belakang siluet (kontras hilang). Geser 10–15° agar rim light terbaca.
+- Kalau shot gelap dan subjek gelap: naikkan fill/rim dulu, jangan naikkan exposure global (bikin flat).
+- Cakrawala kota: campur rumah atap miring + crenel + kubah supaya tidak seperti kombinasi/gerigi.
+- Palet siang harus lebih dalam/berwarna (bukan biru pucat) agar konsisten dengan identitas kanal.
+- Tipografi judul selalu di area gelap (scrim) supaya kontras aman.
