@@ -352,7 +352,7 @@ if (voFiles.length > 1) {
   const fcv = [];
   voFiles.forEach((_, i) => fcv.push(`[${i}:a]`));
   run('ffmpeg', [...voList, '-filter_complex', `${fcv.join('')}concat=n=${voFiles.length}:v=0:a=1[o]`, '-map', '[o]',
-    '-c:a', 'libmp3lame', '-b:a', '192k', path.join(vb, 'vo-anakteladan28-ep002.mp3')], 'vo archive');
+    '-c:a', 'libmp3lame', '-b:a', '192k', '-ar', '48000', path.join(vb, 'vo-anakteladan28-ep002.mp3')], 'vo archive');
 } else if (voFiles.length === 1) {
   fs.copyFileSync(path.join(EP, 'vo', voFiles[0]), path.join(vb, 'vo-anakteladan28-ep002.mp3'));
 }
