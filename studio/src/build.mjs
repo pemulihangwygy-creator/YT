@@ -12,6 +12,17 @@ import { renderFrame, shotAt, SHOTS, FADE, renderThumb } from './art/ep002.mjs';
 globalThis.__canvas = { createCanvas };
 const ROOT = process.cwd();
 const args = process.argv.slice(2);
+const logLines = [];
+const log = (...a) => { const line = a.map(String).join(" "); logLines.push(line); console.log(line); };
+const writeLog = () => {
+  try {
+    const dir = path.join(process.cwd(), 'deliveries');
+    fs.mkdirSync(dir, { recursive: true });
+    fs.writeFileSync(path.join(dir, 'RENDER-ERROR.log'), logLines.slice(-500).join('\n'));
+  } catch (e) { /* ignore */ }
+};
+process.on('uncaughtException', (e) => { log('FATAL', e && e.stack ? e.stack : e); writeLog(); process.exit(1); });
+process.on('exit', (code) => { if (code !== 0) writeLog(); });
 const epId = args.find((a) => a.startsWith('ep-')) || 'ep-002';
 const opt = (n, d) => { const i = args.indexOf(`--${n}`); return i >= 0 ? args[i + 1] : d; };
 const EP = path.join(ROOT, 'studio', 'episodes', epId);
@@ -37,8 +48,11 @@ function probeDuration(file) {
   return (+m[1]) * 3600 + (+m[2]) * 60 + parseFloat(m[3]);
 }
 function run(cmd, argv, label) {
-  const r = spawnSync(cmd, argv, { stdio: ['ignore', 'inherit', 'inherit'] });
-  if (r.status !== 0) { console.error(`${label} failed`); process.exit(1); }
+  log('>', label);
+  const r = spawnSync(cmd, argv, { encoding: 'utf8' });
+  if (r.stdout) log(r.stdout.trim().split('\n').slice(-3).join('\n'));
+  if (r.stderr) log(r.stderr.trim().split('\n').slice(-6).join('\n'));
+  if (r.status !== 0) { log(`${label} FAILED (exit ${r.status})`); process.exit(1); }
 }
 
 // ---------- preview modes ----------
@@ -49,7 +63,7 @@ if (still !== null) {
   const { shot, local } = shotAt(t);
   const p = path.join(OUT, `still-${shot.id}-${local.toFixed(1)}.jpg`);
   fs.writeFileSync(p, canvas.toBuffer('image/jpeg', 94));
-  console.log('wrote', p);
+  log('wrote', p);
   process.exit(0);
 }
 const thumb = opt('thumb', null);
@@ -57,7 +71,7 @@ if (thumb !== null) {
   renderThumb(ctx, { fonts });
   const p = path.join(EP, 'thumb.jpg');
   fs.writeFileSync(p, canvas.toBuffer('image/jpeg', 95));
-  console.log('wrote', p);
+  log('wrote', p);
   process.exit(0);
 }
 const times = opt('times', null);
@@ -75,7 +89,7 @@ if (times !== null) {
     sx.fillStyle = '#fff'; sx.font = '600 16px "PopS"'; sx.fillText(`t=${t}`, col * tw + 8, row * th + 19);
   });
   fs.writeFileSync(path.join(OUT, 'times.jpg'), sc.toBuffer('image/jpeg', 92));
-  console.log('times sheet written');
+  log('times sheet written');
   process.exit(0);
 }
 const sheet = opt('sheet', null);
@@ -100,7 +114,7 @@ if (sheet !== null) {
     sx.fillStyle = '#fff'; sx.font = '600 16px "Poppins"'; sx.fillText(`t=${t.toFixed(1)}`, col * tw + 8, row * th + 19);
   }
   fs.writeFileSync(path.join(OUT, 'sheet.jpg'), sc.toBuffer('image/jpeg', 92));
-  console.log('sheet written');
+  log('sheet written');
   process.exit(0);
 }
 function totalDurationEstimate() {
@@ -117,7 +131,7 @@ const tail = meta.tail ?? 3.0;
 let duration = Math.ceil((voDur + leadIn + tail) * 10) / 10;
 const limit = opt('limit', null);
 if (limit) duration = Math.min(duration, parseFloat(limit));
-console.log(`VO ${voDur.toFixed(2)}s  video ${duration}s  shots ${SHOTS.map(s => s.dur).join('+')}`);
+log(`VO ${voDur.toFixed(2)}s  video ${duration}s  shots ${SHOTS.map(s => s.dur).join('+')}`);
 
 // music bed: soft pad + sparse plucked "santur" notes, generated as audio
 const music = path.join(OUT, 'bed.wav');
@@ -260,7 +274,7 @@ if (acc < duration) {
   const lastShot = SHOTS[SHOTS.length - 1];
   segs.push({ id: lastShot.id, start: acc, dur: extra + 0.001, frames: Math.round(extra * FPS), index: segs.length, draw: lastShot.draw });
 }
-console.log('segments', segs.map((s) => `${s.id}:${s.frames}f`).join(' '));
+log('segments', segs.map((s) => `${s.id}:${s.frames}f`).join(' '));
 
 for (const seg of segs) {
   const listPath = path.join(OUT, `seg-${seg.id}-${seg.index}.txt`);
@@ -282,7 +296,7 @@ for (const seg of segs) {
     '-x264-params', 'keyint=60:min-keyint=30', path.join(OUT, `seg-${seg.id}-${seg.index}.mp4`)], `seg ${seg.id}`);
   for (let i = 0; i < seg.frames; i++) fs.rmSync(path.join(OUT, `f${String(i).padStart(5, '0')}.jpg`), { force: true });
   fs.rmSync(listPath);
-  console.log(`segment ${seg.id} done (${seg.frames} frames)`);
+  log(`segment ${seg.id} done (${seg.frames} frames)`);
 }
 
 const segFiles = segs.map((s) => path.join(OUT, `seg-${s.id}-${s.index}.mp4`));
@@ -328,9 +342,9 @@ if (iMatch) {
   const tp = tpMatch ? parseFloat(tpMatch[1]) : -2;
   gainDb = Math.min(TARGET_I - I, MAX_TP - tp);
   gainDb = Math.max(-12, Math.min(12, gainDb));
-  console.log(`loudness: I=${I.toFixed(2)} LUFS TP=${tp.toFixed(2)} dBFS -> gain ${gainDb.toFixed(2)} dB`);
+  log(`loudness: I=${I.toFixed(2)} LUFS TP=${tp.toFixed(2)} dBFS -> gain ${gainDb.toFixed(2)} dB`);
 } else {
-  console.log('loudness: measurement unavailable, writing as-is');
+  log('loudness: measurement unavailable, writing as-is');
 }
 run('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', '-i', path.join(OUT, 'pre.mp4'),
   '-c:v', 'copy', '-af', `volume=${gainDb.toFixed(2)}dB,alimiter=limit=0.84:attack=0.5:release=60:level=false`,
@@ -366,4 +380,4 @@ for (const f of [`${epId}.mp4`, `${epId}.srt`, 'youtube-package.md', 'thumb.jpg'
 const size = (fs.statSync(path.join(del, `${epId}.mp4`)).size / 1048576).toFixed(1);
 fs.writeFileSync(path.join(ROOT, 'deliveries', 'DELIVERY-LOG.md'),
   `# DELIVERY LOG\n\n| episode | tanggal | durasi | ukuran | status |\n|---|---|---|---|---|\n| ${epId} | ${new Date().toISOString().slice(0, 10)} | ${duration.toFixed(1)} s | ${size} MB | siap upload |\n`);
-console.log(`DONE ${epId}.mp4 ${size} MB, ${duration.toFixed(1)}s`);
+log(`DONE ${epId}.mp4 ${size} MB, ${duration.toFixed(1)}s`);
