@@ -159,10 +159,12 @@ function buildSrt(duration) {
   let n = 1;
   parts.forEach((pd, pi) => {
     const lines = cues.filter((c) => c.part === pi + 1);
-    const totalChars = lines.reduce((a, c) => a + c.text.length, 0) || 1;
+    const weights = lines.map((c) => 0.45 + c.text.length / 38);
+    const totalChars = weights.reduce((a, b) => a + b, 0) || 1;
     let t = cursor;
-    for (const line of lines) {
-      const dur = (line.text.length / totalChars) * pd;
+    for (let li = 0; li < lines.length; li++) {
+      const line = lines[li];
+      const dur = (weights[li] / totalChars) * pd;
       const a = t, b = Math.min(t + dur, duration - 0.4);
       const fmt = (x) => {
         const hh = String(Math.floor(x / 3600)).padStart(2, '0');
@@ -281,7 +283,7 @@ if (segs.length === 1) {
   let v = '[0:v]';
   let offset = 0;
   for (let i = 1; i < segs.length; i++) {
-    offset += segs[i - 1].dur - FADE;
+    offset += segs[i - 1].dur - FADE / 2;
     const out = i === segs.length - 1 ? '[vout]' : `[vx${i}]`;
     fc2.push(`${v}[${i}:v]xfade=transition=fade:duration=${FADE}:offset=${offset.toFixed(3)}${out}`);
     v = out;
@@ -292,10 +294,24 @@ if (segs.length === 1) {
   segFiles.forEach((f) => fs.rmSync(f, { force: true }));
 }
 
-// mux + loudness normalisation pass + faststart
+// mux + two-pass loudness normalisation (-14 LUFS) + faststart
+run('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', '-i', path.join(OUT, 'audio.m4a'),
+  '-af', `loudnorm=I=-14:TP=-1.0:LRA=11:print_format=json`, '-f', 'null', '-'], 'loudness measure (pass 1)');
+const meas = spawnSync('ffmpeg', ['-hide_banner', '-i', path.join(OUT, 'audio.m4a'), '-af',
+  'loudnorm=I=-14:TP=-1.0:LRA=11:print_format=json', '-f', 'null', '-'], { encoding: 'utf8' });
+let normArgs = ['loudnorm=I=-14:TP=-1.0:LRA=11'];
+const jm = (meas.stderr || '').match(/\{[\s\S]*?\}[^{]*$/);
+if (jm) {
+  try {
+    const j = JSON.parse(jm[0]);
+    normArgs = [`loudnorm=I=-14:TP=-1.0:LRA=11:measured_I=${j.input_i}:measured_TP=${j.input_tp}:measured_LRA=${j.input_lra}:measured_thresh=${j.input_thresh}:offset=${j.target_offset}:linear=true`];
+  } catch (e) { /* keep single pass */ }
+}
 run('ffmpeg', ['-hide_banner', '-loglevel', 'error', '-y', '-i', path.join(OUT, 'video.mp4'), '-i', path.join(OUT, 'audio.m4a'),
-  '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-af', 'loudnorm=I=-14:TP=-1.0:LRA=11',
-  '-shortest', '-movflags', '+faststart', path.join(OUT, `${epId}.mp4`)], 'mux+loudnorm');
+  '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-ar', '48000', '-b:a', '192k',
+  '-af', `${normArgs[0]},aresample=48000`,
+  '-shortest', '-movflags', '+faststart', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709',
+  '-r', String(FPS), path.join(OUT, `${epId}.mp4`)], 'mux+loudnorm');
 fs.rmSync(path.join(OUT, 'video.mp4'), { force: true });
 
 // ---------- package: srt, meta, thumbnail, vo archive ----------

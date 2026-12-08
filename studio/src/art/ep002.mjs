@@ -889,9 +889,9 @@ function shotC1(ctx, t, fonts) {
 // ============ SHOT C2 — cooking at the hearth ============
 function shotC2(ctx, t, fonts) {
   const flicker = 0.8 + 0.2 * Math.sin(t * 7.3) * Math.sin(t * 2.9 + 0.4);
-  const push = 1.01 + 0.05 * easeInOut(clamp(t / 17));
+  const push = 1.01 + 0.05 * easeInOut(clamp(t / 16));
   ctx.save();
-  ctx.translate(W * 0.5, H * 0.58); ctx.scale(push, push); ctx.translate(-W * 0.5, -H * 0.58);
+  ctx.translate(W * 0.5, H * 0.585); ctx.scale(push, push); ctx.translate(-W * 0.5, -H * 0.585);
 
   skyGrad(ctx, [[0, '#0c0809'], [0.5, '#171010'], [1, '#211512']], H);
   // clay wall + soft arch of darker plaster behind the hearth
@@ -948,9 +948,9 @@ function shotC2(ctx, t, fonts) {
   fl.addColorStop(0, '#2a1a12'); fl.addColorStop(1, '#0b0706');
   ctx.fillStyle = fl; ctx.fillRect(0, 1000, W, H - 1000);
   ctx.fillStyle = '#170f0b';
-  ctx.beginPath(); ctx.ellipse(420, 1140, 350, 82, 0, 0, TAU); ctx.fill();
+  ctx.beginPath(); ctx.ellipse(400, 1200, 380, 76, 0, 0, TAU); ctx.fill();
   ctx.strokeStyle = 'rgba(140,92,58,0.18)'; ctx.lineWidth = 1;
-  for (let i = 0; i < 4; i++) { ctx.beginPath(); ctx.ellipse(420, 1140, 288 - i * 60, 66 - i * 12, 0, 0, TAU); ctx.stroke(); }
+  for (let i = 0; i < 4; i++) { ctx.beginPath(); ctx.ellipse(400, 1200, 310 - i * 64, 62 - i * 11, 0, 0, TAU); ctx.stroke(); }
 
   // ---- hearth ----
   const px = 452, gy = 1014;           // hearth centre / ground
@@ -1002,10 +1002,10 @@ function shotC2(ctx, t, fonts) {
   ctx.restore();
 
   // Umar: back view, three-quarter, leaning in to stir
-  const kx = 268, ky = 1112;
+  const kx = 258, ky = 1150;
   ctx.save();
   ctx.translate(kx, ky);
-  ctx.scale(1.12, 1.12);
+  ctx.scale(1.28, 1.28);
   ctx.fillStyle = PAL.figure;
   ctx.globalAlpha = 0.5;
   ctx.beginPath(); ctx.ellipse(6, 2, 74, 15, 0, 0, TAU); ctx.fill();
@@ -1020,23 +1020,47 @@ function shotC2(ctx, t, fonts) {
   ctx.quadraticCurveTo(58, -112, 56, -74);
   ctx.quadraticCurveTo(54, -32, 64, 0);
   ctx.closePath(); ctx.fill();
-  // neck
-  ctx.fillRect(2, -158, 18, 24);
-  // head with head cloth (clear silhouette: rounded crown, soft wrap)
+  // neck (with a small gap so the head reads separately)
   ctx.beginPath();
-  ctx.moveTo(-6, -178);
-  ctx.quadraticCurveTo(-8, -200, 12, -204);
-  ctx.quadraticCurveTo(32, -206, 34, -188);
-  ctx.quadraticCurveTo(36, -172, 26, -162);
-  ctx.quadraticCurveTo(18, -158, 12, -164);
-  ctx.quadraticCurveTo(0, -166, -6, -178);
+  ctx.moveTo(4, -160);
+  ctx.quadraticCurveTo(6, -150, 4, -138);
+  ctx.lineTo(20, -138);
+  ctx.quadraticCurveTo(18, -152, 22, -160);
   ctx.closePath(); ctx.fill();
-  // headcloth tail
+  // head turned three-quarter away
   ctx.beginPath();
-  ctx.moveTo(26, -164);
-  ctx.quadraticCurveTo(34, -142, 28, -122);
-  ctx.quadraticCurveTo(18, -140, 16, -160);
+  ctx.ellipse(14, -178, 16, 15, -0.1, 0, TAU);
+  ctx.fill();
+  // headcloth: crown + tail, slightly pointed (Nabati style)
+  ctx.beginPath();
+  ctx.moveTo(-2, -184);
+  ctx.quadraticCurveTo(-2, -202, 16, -206);
+  ctx.quadraticCurveTo(34, -204, 35, -186);
+  ctx.quadraticCurveTo(36, -174, 28, -168);
+  ctx.quadraticCurveTo(24, -180, -2, -184);
   ctx.closePath(); ctx.fill();
+  ctx.beginPath();
+  ctx.moveTo(30, -172);
+  ctx.quadraticCurveTo(38, -152, 32, -134);
+  ctx.quadraticCurveTo(22, -150, 20, -168);
+  ctx.closePath(); ctx.fill();
+  // beard tip on the far side
+  ctx.beginPath();
+  ctx.moveTo(-1, -176);
+  ctx.quadraticCurveTo(-8, -168, 0, -164);
+  ctx.quadraticCurveTo(6, -170, 6, -175);
+  ctx.closePath(); ctx.fill();
+  // shoulder seam + back fold (breaks the smooth dome)
+  ctx.strokeStyle = 'rgba(26,38,70,0.55)';
+  ctx.lineWidth = 1.4;
+  ctx.beginPath();
+  ctx.moveTo(-30, -128);
+  ctx.quadraticCurveTo(-6, -146, 24, -132);
+  ctx.stroke();
+  ctx.beginPath();
+  ctx.moveTo(-46, -58);
+  ctx.quadraticCurveTo(-24, -44, 18, -52);
+  ctx.stroke();
   // near arm to the pot + spoon
   ctx.beginPath();
   ctx.moveTo(34, -128);
@@ -1064,6 +1088,21 @@ function shotC2(ctx, t, fonts) {
   ctx.stroke();
   ctx.restore();
   ctx.restore();
+
+  // small prep board with a sliced onion and a knife (he is cooking, not just sitting)
+  const bx = 636, by = 1136;
+  ctx.fillStyle = '#2a1a10';
+  roundRect(ctx, bx - 52, by - 8, 104, 18, 4); ctx.fill();
+  ctx.fillStyle = '#e8d7b4';
+  for (let i = 0; i < 3; i++) {
+    ctx.beginPath();
+    ctx.ellipse(bx - 26 + i * 20, by - 12, 12, 6, 0, 0, TAU);
+    ctx.fill();
+  }
+  ctx.strokeStyle = '#d8ccb6'; ctx.lineWidth = 3; ctx.lineCap = 'round';
+  ctx.beginPath(); ctx.moveTo(bx + 8, by - 3); ctx.lineTo(bx + 46, by - 13); ctx.stroke();
+  ctx.strokeStyle = '#3a2a1c'; ctx.lineWidth = 5;
+  ctx.beginPath(); ctx.moveTo(bx + 44, by - 13); ctx.lineTo(bx + 56, by - 16); ctx.stroke();
 
   // embers drifting
   ctx.save();
@@ -1626,7 +1665,7 @@ export const SHOTS = [
   { id: 'A', dur: 34, draw: shotA },
   { id: 'B', dur: 32, draw: shotB },
   { id: 'C1', dur: 19, draw: shotC1 },
-  { id: 'C2', dur: 17, draw: shotC2 },
+  { id: 'C2', dur: 16, draw: shotC2 },
   { id: 'D', dur: 29, draw: shotD },
   { id: 'M', dur: 18, draw: shotM },
   { id: 'E', dur: 999, draw: shotE },

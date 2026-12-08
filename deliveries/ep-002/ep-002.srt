@@ -1,25 +1,25 @@
 1
-00:00:01,200 --> 00:00:04,665
+00:00:01,200 --> 00:00:05,197
 Malam itu, langit Madinah gelap tanpa bulan.
 
 2
-00:00:04,665 --> 00:00:11,674
+00:00:05,197 --> 00:00:12,137
 Ketika kota sudah tertidur, seorang lelaki tua berjalan pelan menyusuri jalan yang sunyi.
 
 3
-00:00:11,674 --> 00:00:15,532
+00:00:12,137 --> 00:00:16,461
 Ia tidak membawa pengawal, tidak membawa bendera.
 
 4
-00:00:15,532 --> 00:00:23,879
+00:00:16,461 --> 00:00:24,513
 Hanya sehelai selimut lusuh, seuntai tasbih di tangan, dan sebuah lentera kecil yang menerangi langkahnya.
 
 5
-00:00:23,879 --> 00:00:30,022
+00:00:24,513 --> 00:00:29,600
 Namanya Umar. Orang-orang memanggilnya Amirul Mukminin, pemimpin kaum beriman.
 
 6
-00:00:30,022 --> 00:00:38,527
+00:00:30,734 --> 00:00:29,600
 Tetapi malam itu, ia hanyalah seorang hamba yang tidak bisa memejamkan mata, karena teringat pada rakyatnya.
 
 7
