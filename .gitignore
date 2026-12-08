@@ -1,4 +1,4 @@
 node_modules/
-deliveries/*.mp4
-deliveries/*.zip
 studio/.cache/
+studio/episodes/*/out/
+deliveries/_probe.txt
