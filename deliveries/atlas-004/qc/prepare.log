@@ -1,19 +1,10 @@
-[prepare] y1: whisper fallback (open() got an unexpected keyword argument 'metadata_errors')
-[prepare] y1: 15.20s · 456f VO · start 9f (00:00) · syllable-fallback
-[prepare] y2: whisper fallback (open() got an unexpected keyword argument 'metadata_errors')
-[prepare] y2: 17.88s · 537f VO · start 483f (00:16) · syllable-fallback
-[prepare] y3: whisper fallback (open() got an unexpected keyword argument 'metadata_errors')
-[prepare] y3: 21.32s · 640f VO · start 1038f (00:34) · syllable-fallback
-[prepare] y4: whisper fallback (open() got an unexpected keyword argument 'metadata_errors')
-[prepare] y4: 18.28s · 549f VO · start 1696f (00:56) · syllable-fallback
-[prepare] y5: whisper fallback (open() got an unexpected keyword argument 'metadata_errors')
-[prepare] y5: 17.64s · 530f VO · start 2263f (01:15) · syllable-fallback
-[prepare] y6: whisper fallback (open() got an unexpected keyword argument 'metadata_errors')
-[prepare] y6: 18.68s · 561f VO · start 2811f (01:33) · syllable-fallback
-[prepare] y7: whisper fallback (open() got an unexpected keyword argument 'metadata_errors')
-[prepare] y7: 20.40s · 612f VO · start 3390f (01:53) · syllable-fallback
-[prepare] y8: whisper fallback (open() got an unexpected keyword argument 'metadata_errors')
-[prepare] y8: 21.88s · 657f VO · start 4020f (02:14) · syllable-fallback
-[prepare] y9: whisper fallback (open() got an unexpected keyword argument 'metadata_errors')
-[prepare] y9: 29.28s · 879f VO · start 4695f (02:36) · syllable-fallback
+[prepare] y1: 15.20s · 456f VO · start 9f (00:00) · faster-whisper-base
+[prepare] y2: 17.88s · 537f VO · start 483f (00:16) · faster-whisper-base
+[prepare] y3: 21.32s · 640f VO · start 1038f (00:34) · faster-whisper-base
+[prepare] y4: 18.28s · 549f VO · start 1696f (00:56) · faster-whisper-base
+[prepare] y5: 17.64s · 530f VO · start 2263f (01:15) · faster-whisper-base
+[prepare] y6: 18.68s · 561f VO · start 2811f (01:33) · faster-whisper-base
+[prepare] y7: 20.40s · 612f VO · start 3390f (01:53) · faster-whisper-base
+[prepare] y8: 21.88s · 657f VO · start 4020f (02:14) · faster-whisper-base
+[prepare] y9: 29.28s · 879f VO · start 4695f (02:36) · faster-whisper-base
 [prepare] TOTAL 5636 frame (187.87 dtk) -> src/generated/timeline.json
