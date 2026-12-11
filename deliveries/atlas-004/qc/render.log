@@ -38,10 +38,3 @@ Downloading Chrome Headless Shell - 108.9 Mb/108.9 Mb
 [preflight] frame 5612 OK
 [render] Thumbnail PNG selesai.
 [render] Mode preflight selesai.
-[render] Remotion headless browser siap (local-puppeteer-browser).
-[render] Bundling src/index.ts ...
-[bundle] 100%
-[render] Bundle siap: /home/runner/work/YT/YT/out/bundle
-[render] Komposisi RuteRahasiaHijrah: 1080x1920 @30fps · 5636 frame
-[render] Memulai render penuh · concurrency=4
-[render] 0% (0/5636 frame) · 0 fps · elapsed 1s
