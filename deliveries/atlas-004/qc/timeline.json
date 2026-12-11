@@ -1,0 +1,7594 @@
+{
+  "episode": "ATLAS-004",
+  "slug": "rute-rahasia-hijrah",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "leadFrames": 9,
+  "gapFrames": 10,
+  "tailFrames": 54,
+  "totalFrames": 5636,
+  "totalSeconds": 187.87,
+  "generatedAt": "2026-12-11T04:42:30.395Z",
+  "engines": [
+    {
+      "id": "y1",
+      "engine": "syllable-fallback"
+    },
+    {
+      "id": "y2",
+      "engine": "syllable-fallback"
+    },
+    {
+      "id": "y3",
+      "engine": "syllable-fallback"
+    },
+    {
+      "id": "y4",
+      "engine": "syllable-fallback"
+    },
+    {
+      "id": "y5",
+      "engine": "syllable-fallback"
+    },
+    {
+      "id": "y6",
+      "engine": "syllable-fallback"
+    },
+    {
+      "id": "y7",
+      "engine": "syllable-fallback"
+    },
+    {
+      "id": "y8",
+      "engine": "syllable-fallback"
+    },
+    {
+      "id": "y9",
+      "engine": "syllable-fallback"
+    }
+  ],
+  "segments": [
+    {
+      "id": "y1",
+      "index": 0,
+      "numeral": "I",
+      "kicker": "ARAH YANG JANGGAL",
+      "chapter": "Paradoks arah hijrah",
+      "source": "Bukhari 3905 · Geografi Hijaz",
+      "accent": "verdigris",
+      "file": "vo/y1.mp3",
+      "text": "Madinah terletak ratusan kilometer di utara Makkah. Namun saat hijrah, Rasulullah justru bergerak ke selatan menuju Gua Tsur. Bukan salah arah: jalur utara justru sudah menjadi sasaran utama pencarian Quraisy.",
+      "audioDurationSec": 15.2,
+      "speechStartSec": 0.285,
+      "speechEndSec": 15.002,
+      "audioFrames": 456,
+      "startFrame": 9,
+      "durationInFrames": 464,
+      "endFrame": 473,
+      "startSec": 0.3,
+      "timestamp": "00:00",
+      "alignEngine": "syllable-fallback",
+      "words": [
+        {
+          "w": "Madinah",
+          "start": 0.285,
+          "end": 0.763,
+          "sf": 9,
+          "ef": 23
+        },
+        {
+          "w": "terletak",
+          "start": 0.816,
+          "end": 1.294,
+          "sf": 24,
+          "ef": 39
+        },
+        {
+          "w": "ratusan",
+          "start": 1.347,
+          "end": 1.824,
+          "sf": 40,
+          "ef": 55
+        },
+        {
+          "w": "kilometer",
+          "start": 1.877,
+          "end": 2.478,
+          "sf": 56,
+          "ef": 74
+        },
+        {
+          "w": "di",
+          "start": 2.545,
+          "end": 2.777,
+          "sf": 76,
+          "ef": 83
+        },
+        {
+          "w": "utara",
+          "start": 2.802,
+          "end": 3.28,
+          "sf": 84,
+          "ef": 98
+        },
+        {
+          "w": "Makkah.",
+          "start": 3.333,
+          "end": 3.985,
+          "sf": 100,
+          "ef": 120
+        },
+        {
+          "w": "Namun",
+          "start": 4.058,
+          "end": 4.413,
+          "sf": 122,
+          "ef": 132
+        },
+        {
+          "w": "saat",
+          "start": 4.452,
+          "end": 4.684,
+          "sf": 134,
+          "ef": 141
+        },
+        {
+          "w": "hijrah,",
+          "start": 4.71,
+          "end": 5.243,
+          "sf": 141,
+          "ef": 157
+        },
+        {
+          "w": "Rasulullah",
+          "start": 5.302,
+          "end": 5.903,
+          "sf": 159,
+          "ef": 177
+        },
+        {
+          "w": "justru",
+          "start": 5.97,
+          "end": 6.324,
+          "sf": 179,
+          "ef": 190
+        },
+        {
+          "w": "bergerak",
+          "start": 6.364,
+          "end": 6.842,
+          "sf": 191,
+          "ef": 205
+        },
+        {
+          "w": "ke",
+          "start": 6.895,
+          "end": 7.127,
+          "sf": 207,
+          "ef": 214
+        },
+        {
+          "w": "selatan",
+          "start": 7.152,
+          "end": 7.63,
+          "sf": 215,
+          "ef": 229
+        },
+        {
+          "w": "menuju",
+          "start": 7.683,
+          "end": 8.161,
+          "sf": 230,
+          "ef": 245
+        },
+        {
+          "w": "Gua",
+          "start": 8.214,
+          "end": 8.446,
+          "sf": 246,
+          "ef": 253
+        },
+        {
+          "w": "Tsur.",
+          "start": 8.472,
+          "end": 9.001,
+          "sf": 254,
+          "ef": 270
+        },
+        {
+          "w": "Bukan",
+          "start": 9.06,
+          "end": 9.415,
+          "sf": 272,
+          "ef": 282
+        },
+        {
+          "w": "salah",
+          "start": 9.454,
+          "end": 9.809,
+          "sf": 284,
+          "ef": 294
+        },
+        {
+          "w": "arah:",
+          "start": 9.848,
+          "end": 10.381,
+          "sf": 295,
+          "ef": 311
+        },
+        {
+          "w": "jalur",
+          "start": 10.441,
+          "end": 10.795,
+          "sf": 313,
+          "ef": 324
+        },
+        {
+          "w": "utara",
+          "start": 10.835,
+          "end": 11.313,
+          "sf": 325,
+          "ef": 339
+        },
+        {
+          "w": "justru",
+          "start": 11.366,
+          "end": 11.721,
+          "sf": 341,
+          "ef": 352
+        },
+        {
+          "w": "sudah",
+          "start": 11.76,
+          "end": 12.115,
+          "sf": 353,
+          "ef": 363
+        },
+        {
+          "w": "menjadi",
+          "start": 12.154,
+          "end": 12.632,
+          "sf": 365,
+          "ef": 379
+        },
+        {
+          "w": "sasaran",
+          "start": 12.685,
+          "end": 13.163,
+          "sf": 381,
+          "ef": 395
+        },
+        {
+          "w": "utama",
+          "start": 13.216,
+          "end": 13.694,
+          "sf": 396,
+          "ef": 411
+        },
+        {
+          "w": "pencarian",
+          "start": 13.747,
+          "end": 14.224,
+          "sf": 412,
+          "ef": 427
+        },
+        {
+          "w": "Quraisy.",
+          "start": 14.277,
+          "end": 14.93,
+          "sf": 428,
+          "ef": 448
+        }
+      ],
+      "cues": [
+        {
+          "id": "y1-c1",
+          "text": "Madinah terletak ratusan kilometer",
+          "w0": 0,
+          "w1": 3,
+          "hi": [
+            0
+          ],
+          "start": 0.255,
+          "end": 2.515,
+          "nextStart": 2.515,
+          "sf": 8,
+          "ef": 75,
+          "words": [
+            {
+              "w": "Madinah",
+              "globalIndex": 0,
+              "localIndex": 0,
+              "start": 0.285,
+              "end": 0.763,
+              "sf": 9,
+              "ef": 23
+            },
+            {
+              "w": "terletak",
+              "globalIndex": 1,
+              "localIndex": 1,
+              "start": 0.816,
+              "end": 1.294,
+              "sf": 24,
+              "ef": 39
+            },
+            {
+              "w": "ratusan",
+              "globalIndex": 2,
+              "localIndex": 2,
+              "start": 1.347,
+              "end": 1.824,
+              "sf": 40,
+              "ef": 55
+            },
+            {
+              "w": "kilometer",
+              "globalIndex": 3,
+              "localIndex": 3,
+              "start": 1.877,
+              "end": 2.478,
+              "sf": 56,
+              "ef": 74
+            }
+          ]
+        },
+        {
+          "id": "y1-c2",
+          "text": "di utara Makkah.",
+          "w0": 4,
+          "w1": 6,
+          "hi": [
+            1,
+            2
+          ],
+          "start": 2.515,
+          "end": 4.028,
+          "nextStart": 4.028,
+          "sf": 75,
+          "ef": 120,
+          "words": [
+            {
+              "w": "di",
+              "globalIndex": 4,
+              "localIndex": 0,
+              "start": 2.545,
+              "end": 2.777,
+              "sf": 76,
+              "ef": 83
+            },
+            {
+              "w": "utara",
+              "globalIndex": 5,
+              "localIndex": 1,
+              "start": 2.802,
+              "end": 3.28,
+              "sf": 84,
+              "ef": 98
+            },
+            {
+              "w": "Makkah.",
+              "globalIndex": 6,
+              "localIndex": 2,
+              "start": 3.333,
+              "end": 3.985,
+              "sf": 100,
+              "ef": 120
+            }
+          ]
+        },
+        {
+          "id": "y1-c3",
+          "text": "Namun saat hijrah,",
+          "w0": 7,
+          "w1": 9,
+          "hi": [
+            2
+          ],
+          "start": 4.028,
+          "end": 5.272,
+          "nextStart": 5.272,
+          "sf": 121,
+          "ef": 158,
+          "words": [
+            {
+              "w": "Namun",
+              "globalIndex": 7,
+              "localIndex": 0,
+              "start": 4.058,
+              "end": 4.413,
+              "sf": 122,
+              "ef": 132
+            },
+            {
+              "w": "saat",
+              "globalIndex": 8,
+              "localIndex": 1,
+              "start": 4.452,
+              "end": 4.684,
+              "sf": 134,
+              "ef": 141
+            },
+            {
+              "w": "hijrah,",
+              "globalIndex": 9,
+              "localIndex": 2,
+              "start": 4.71,
+              "end": 5.243,
+              "sf": 141,
+              "ef": 157
+            }
+          ]
+        },
+        {
+          "id": "y1-c4",
+          "text": "Rasulullah justru bergerak",
+          "w0": 10,
+          "w1": 12,
+          "hi": [
+            1
+          ],
+          "start": 5.272,
+          "end": 6.865,
+          "nextStart": 6.865,
+          "sf": 158,
+          "ef": 205,
+          "words": [
+            {
+              "w": "Rasulullah",
+              "globalIndex": 10,
+              "localIndex": 0,
+              "start": 5.302,
+              "end": 5.903,
+              "sf": 159,
+              "ef": 177
+            },
+            {
+              "w": "justru",
+              "globalIndex": 11,
+              "localIndex": 1,
+              "start": 5.97,
+              "end": 6.324,
+              "sf": 179,
+              "ef": 190
+            },
+            {
+              "w": "bergerak",
+              "globalIndex": 12,
+              "localIndex": 2,
+              "start": 6.364,
+              "end": 6.842,
+              "sf": 191,
+              "ef": 205
+            }
+          ]
+        },
+        {
+          "id": "y1-c5",
+          "text": "ke selatan menuju Gua Tsur.",
+          "w0": 13,
+          "w1": 17,
+          "hi": [
+            1,
+            3,
+            4
+          ],
+          "start": 6.865,
+          "end": 9.03,
+          "nextStart": 9.03,
+          "sf": 206,
+          "ef": 270,
+          "words": [
+            {
+              "w": "ke",
+              "globalIndex": 13,
+              "localIndex": 0,
+              "start": 6.895,
+              "end": 7.127,
+              "sf": 207,
+              "ef": 214
+            },
+            {
+              "w": "selatan",
+              "globalIndex": 14,
+              "localIndex": 1,
+              "start": 7.152,
+              "end": 7.63,
+              "sf": 215,
+              "ef": 229
+            },
+            {
+              "w": "menuju",
+              "globalIndex": 15,
+              "localIndex": 2,
+              "start": 7.683,
+              "end": 8.161,
+              "sf": 230,
+              "ef": 245
+            },
+            {
+              "w": "Gua",
+              "globalIndex": 16,
+              "localIndex": 3,
+              "start": 8.214,
+              "end": 8.446,
+              "sf": 246,
+              "ef": 253
+            },
+            {
+              "w": "Tsur.",
+              "globalIndex": 17,
+              "localIndex": 4,
+              "start": 8.472,
+              "end": 9.001,
+              "sf": 254,
+              "ef": 270
+            }
+          ]
+        },
+        {
+          "id": "y1-c6",
+          "text": "Bukan salah arah:",
+          "w0": 18,
+          "w1": 20,
+          "hi": [
+            0,
+            1,
+            2
+          ],
+          "start": 9.03,
+          "end": 10.411,
+          "nextStart": 10.411,
+          "sf": 271,
+          "ef": 312,
+          "words": [
+            {
+              "w": "Bukan",
+              "globalIndex": 18,
+              "localIndex": 0,
+              "start": 9.06,
+              "end": 9.415,
+              "sf": 272,
+              "ef": 282
+            },
+            {
+              "w": "salah",
+              "globalIndex": 19,
+              "localIndex": 1,
+              "start": 9.454,
+              "end": 9.809,
+              "sf": 284,
+              "ef": 294
+            },
+            {
+              "w": "arah:",
+              "globalIndex": 20,
+              "localIndex": 2,
+              "start": 9.848,
+              "end": 10.381,
+              "sf": 295,
+              "ef": 311
+            }
+          ]
+        },
+        {
+          "id": "y1-c7",
+          "text": "jalur utara justru sudah menjadi",
+          "w0": 21,
+          "w1": 25,
+          "hi": [
+            0,
+            1
+          ],
+          "start": 10.411,
+          "end": 12.655,
+          "nextStart": 12.655,
+          "sf": 312,
+          "ef": 379,
+          "words": [
+            {
+              "w": "jalur",
+              "globalIndex": 21,
+              "localIndex": 0,
+              "start": 10.441,
+              "end": 10.795,
+              "sf": 313,
+              "ef": 324
+            },
+            {
+              "w": "utara",
+              "globalIndex": 22,
+              "localIndex": 1,
+              "start": 10.835,
+              "end": 11.313,
+              "sf": 325,
+              "ef": 339
+            },
+            {
+              "w": "justru",
+              "globalIndex": 23,
+              "localIndex": 2,
+              "start": 11.366,
+              "end": 11.721,
+              "sf": 341,
+              "ef": 352
+            },
+            {
+              "w": "sudah",
+              "globalIndex": 24,
+              "localIndex": 3,
+              "start": 11.76,
+              "end": 12.115,
+              "sf": 353,
+              "ef": 363
+            },
+            {
+              "w": "menjadi",
+              "globalIndex": 25,
+              "localIndex": 4,
+              "start": 12.154,
+              "end": 12.632,
+              "sf": 365,
+              "ef": 379
+            }
+          ]
+        },
+        {
+          "id": "y1-c8",
+          "text": "sasaran utama pencarian Quraisy.",
+          "w0": 26,
+          "w1": 29,
+          "hi": [
+            2,
+            3
+          ],
+          "start": 12.655,
+          "end": 15.162,
+          "nextStart": 15.182,
+          "sf": 380,
+          "ef": 455,
+          "words": [
+            {
+              "w": "sasaran",
+              "globalIndex": 26,
+              "localIndex": 0,
+              "start": 12.685,
+              "end": 13.163,
+              "sf": 381,
+              "ef": 395
+            },
+            {
+              "w": "utama",
+              "globalIndex": 27,
+              "localIndex": 1,
+              "start": 13.216,
+              "end": 13.694,
+              "sf": 396,
+              "ef": 411
+            },
+            {
+              "w": "pencarian",
+              "globalIndex": 28,
+              "localIndex": 2,
+              "start": 13.747,
+              "end": 14.224,
+              "sf": 412,
+              "ef": 427
+            },
+            {
+              "w": "Quraisy.",
+              "globalIndex": 29,
+              "localIndex": 3,
+              "start": 14.277,
+              "end": 14.93,
+              "sf": 428,
+              "ef": 448
+            }
+          ]
+        }
+      ],
+      "beats": {
+        "north": 84,
+        "hijrah": 141,
+        "south": 215,
+        "cave": 254,
+        "notWrong": 272,
+        "hunt": 412
+      }
+    },
+    {
+      "id": "y2",
+      "index": 1,
+      "numeral": "II",
+      "kicker": "PERSIAPAN KENDARAAN",
+      "chapter": "Dua unta & daun samur",
+      "source": "HR. al-Bukhari no. 3905",
+      "accent": "olive",
+      "file": "vo/y2.mp3",
+      "text": "Persiapannya tidak mendadak. Aisyah meriwayatkan dalam Shahih Al-Bukhari: Abu Bakar menyiapkan dua unta betina dan memberinya makan daun samur selama empat bulan. Saat menawarkan salah satunya kepada Rasulullah, jawaban beliau: dengan bayaran.",
+      "audioDurationSec": 17.88,
+      "speechStartSec": 0.283,
+      "speechEndSec": 17.572,
+      "audioFrames": 537,
+      "startFrame": 483,
+      "durationInFrames": 545,
+      "endFrame": 1028,
+      "startSec": 16.1,
+      "timestamp": "00:16",
+      "alignEngine": "syllable-fallback",
+      "words": [
+        {
+          "w": "Persiapannya",
+          "start": 0.283,
+          "end": 0.911,
+          "sf": 8,
+          "ef": 27
+        },
+        {
+          "w": "tidak",
+          "start": 0.981,
+          "end": 1.353,
+          "sf": 29,
+          "ef": 41
+        },
+        {
+          "w": "mendadak.",
+          "start": 1.394,
+          "end": 2.205,
+          "sf": 42,
+          "ef": 66
+        },
+        {
+          "w": "Aisyah",
+          "start": 2.295,
+          "end": 2.666,
+          "sf": 69,
+          "ef": 80
+        },
+        {
+          "w": "meriwayatkan",
+          "start": 2.707,
+          "end": 3.464,
+          "sf": 81,
+          "ef": 104
+        },
+        {
+          "w": "dalam",
+          "start": 3.549,
+          "end": 3.92,
+          "sf": 106,
+          "ef": 118
+        },
+        {
+          "w": "Shahih",
+          "start": 3.961,
+          "end": 4.332,
+          "sf": 119,
+          "ef": 130
+        },
+        {
+          "w": "Al-Bukhari:",
+          "start": 4.374,
+          "end": 5.189,
+          "sf": 131,
+          "ef": 156
+        },
+        {
+          "w": "Abu",
+          "start": 5.279,
+          "end": 5.651,
+          "sf": 158,
+          "ef": 170
+        },
+        {
+          "w": "Bakar",
+          "start": 5.692,
+          "end": 6.063,
+          "sf": 171,
+          "ef": 182
+        },
+        {
+          "w": "menyiapkan",
+          "start": 6.104,
+          "end": 6.604,
+          "sf": 183,
+          "ef": 198
+        },
+        {
+          "w": "dua",
+          "start": 6.66,
+          "end": 6.902,
+          "sf": 200,
+          "ef": 207
+        },
+        {
+          "w": "unta",
+          "start": 6.929,
+          "end": 7.301,
+          "sf": 208,
+          "ef": 219
+        },
+        {
+          "w": "betina",
+          "start": 7.342,
+          "end": 7.842,
+          "sf": 220,
+          "ef": 235
+        },
+        {
+          "w": "dan",
+          "start": 7.897,
+          "end": 8.14,
+          "sf": 237,
+          "ef": 244
+        },
+        {
+          "w": "memberinya",
+          "start": 8.167,
+          "end": 8.795,
+          "sf": 245,
+          "ef": 264
+        },
+        {
+          "w": "makan",
+          "start": 8.865,
+          "end": 9.237,
+          "sf": 266,
+          "ef": 277
+        },
+        {
+          "w": "daun",
+          "start": 9.278,
+          "end": 9.52,
+          "sf": 278,
+          "ef": 286
+        },
+        {
+          "w": "samur",
+          "start": 9.547,
+          "end": 9.919,
+          "sf": 286,
+          "ef": 298
+        },
+        {
+          "w": "selama",
+          "start": 9.96,
+          "end": 10.46,
+          "sf": 299,
+          "ef": 314
+        },
+        {
+          "w": "empat",
+          "start": 10.515,
+          "end": 10.887,
+          "sf": 315,
+          "ef": 327
+        },
+        {
+          "w": "bulan.",
+          "start": 10.928,
+          "end": 11.61,
+          "sf": 328,
+          "ef": 348
+        },
+        {
+          "w": "Saat",
+          "start": 11.686,
+          "end": 11.929,
+          "sf": 351,
+          "ef": 358
+        },
+        {
+          "w": "menawarkan",
+          "start": 11.956,
+          "end": 12.584,
+          "sf": 359,
+          "ef": 378
+        },
+        {
+          "w": "salah",
+          "start": 12.654,
+          "end": 13.025,
+          "sf": 380,
+          "ef": 391
+        },
+        {
+          "w": "satunya",
+          "start": 13.067,
+          "end": 13.566,
+          "sf": 392,
+          "ef": 407
+        },
+        {
+          "w": "kepada",
+          "start": 13.622,
+          "end": 14.122,
+          "sf": 409,
+          "ef": 424
+        },
+        {
+          "w": "Rasulullah,",
+          "start": 14.177,
+          "end": 14.992,
+          "sf": 425,
+          "ef": 450
+        },
+        {
+          "w": "jawaban",
+          "start": 15.083,
+          "end": 15.583,
+          "sf": 452,
+          "ef": 467
+        },
+        {
+          "w": "beliau:",
+          "start": 15.638,
+          "end": 16.196,
+          "sf": 469,
+          "ef": 486
+        },
+        {
+          "w": "dengan",
+          "start": 16.258,
+          "end": 16.63,
+          "sf": 488,
+          "ef": 499
+        },
+        {
+          "w": "bayaran.",
+          "start": 16.671,
+          "end": 17.482,
+          "sf": 500,
+          "ef": 524
+        }
+      ],
+      "cues": [
+        {
+          "id": "y2-c1",
+          "text": "Persiapannya tidak mendadak.",
+          "w0": 0,
+          "w1": 2,
+          "hi": [
+            1,
+            2
+          ],
+          "start": 0.253,
+          "end": 2.265,
+          "nextStart": 2.265,
+          "sf": 8,
+          "ef": 67,
+          "words": [
+            {
+              "w": "Persiapannya",
+              "globalIndex": 0,
+              "localIndex": 0,
+              "start": 0.283,
+              "end": 0.911,
+              "sf": 8,
+              "ef": 27
+            },
+            {
+              "w": "tidak",
+              "globalIndex": 1,
+              "localIndex": 1,
+              "start": 0.981,
+              "end": 1.353,
+              "sf": 29,
+              "ef": 41
+            },
+            {
+              "w": "mendadak.",
+              "globalIndex": 2,
+              "localIndex": 2,
+              "start": 1.394,
+              "end": 2.205,
+              "sf": 42,
+              "ef": 66
+            }
+          ]
+        },
+        {
+          "id": "y2-c2",
+          "text": "Aisyah meriwayatkan",
+          "w0": 3,
+          "w1": 4,
+          "hi": [
+            0
+          ],
+          "start": 2.265,
+          "end": 3.519,
+          "nextStart": 3.519,
+          "sf": 68,
+          "ef": 105,
+          "words": [
+            {
+              "w": "Aisyah",
+              "globalIndex": 3,
+              "localIndex": 0,
+              "start": 2.295,
+              "end": 2.666,
+              "sf": 69,
+              "ef": 80
+            },
+            {
+              "w": "meriwayatkan",
+              "globalIndex": 4,
+              "localIndex": 1,
+              "start": 2.707,
+              "end": 3.464,
+              "sf": 81,
+              "ef": 104
+            }
+          ]
+        },
+        {
+          "id": "y2-c3",
+          "text": "dalam Shahih Al-Bukhari:",
+          "w0": 5,
+          "w1": 7,
+          "hi": [
+            1,
+            2
+          ],
+          "start": 3.519,
+          "end": 5.249,
+          "nextStart": 5.249,
+          "sf": 106,
+          "ef": 157,
+          "words": [
+            {
+              "w": "dalam",
+              "globalIndex": 5,
+              "localIndex": 0,
+              "start": 3.549,
+              "end": 3.92,
+              "sf": 106,
+              "ef": 118
+            },
+            {
+              "w": "Shahih",
+              "globalIndex": 6,
+              "localIndex": 1,
+              "start": 3.961,
+              "end": 4.332,
+              "sf": 119,
+              "ef": 130
+            },
+            {
+              "w": "Al-Bukhari:",
+              "globalIndex": 7,
+              "localIndex": 2,
+              "start": 4.374,
+              "end": 5.189,
+              "sf": 131,
+              "ef": 156
+            }
+          ]
+        },
+        {
+          "id": "y2-c4",
+          "text": "Abu Bakar menyiapkan dua unta betina",
+          "w0": 8,
+          "w1": 13,
+          "hi": [
+            3,
+            4,
+            5
+          ],
+          "start": 5.249,
+          "end": 7.867,
+          "nextStart": 7.867,
+          "sf": 157,
+          "ef": 235,
+          "words": [
+            {
+              "w": "Abu",
+              "globalIndex": 8,
+              "localIndex": 0,
+              "start": 5.279,
+              "end": 5.651,
+              "sf": 158,
+              "ef": 170
+            },
+            {
+              "w": "Bakar",
+              "globalIndex": 9,
+              "localIndex": 1,
+              "start": 5.692,
+              "end": 6.063,
+              "sf": 171,
+              "ef": 182
+            },
+            {
+              "w": "menyiapkan",
+              "globalIndex": 10,
+              "localIndex": 2,
+              "start": 6.104,
+              "end": 6.604,
+              "sf": 183,
+              "ef": 198
+            },
+            {
+              "w": "dua",
+              "globalIndex": 11,
+              "localIndex": 3,
+              "start": 6.66,
+              "end": 6.902,
+              "sf": 200,
+              "ef": 207
+            },
+            {
+              "w": "unta",
+              "globalIndex": 12,
+              "localIndex": 4,
+              "start": 6.929,
+              "end": 7.301,
+              "sf": 208,
+              "ef": 219
+            },
+            {
+              "w": "betina",
+              "globalIndex": 13,
+              "localIndex": 5,
+              "start": 7.342,
+              "end": 7.842,
+              "sf": 220,
+              "ef": 235
+            }
+          ]
+        },
+        {
+          "id": "y2-c5",
+          "text": "dan memberinya makan daun samur",
+          "w0": 14,
+          "w1": 18,
+          "hi": [
+            3,
+            4
+          ],
+          "start": 7.867,
+          "end": 9.93,
+          "nextStart": 9.93,
+          "sf": 236,
+          "ef": 297,
+          "words": [
+            {
+              "w": "dan",
+              "globalIndex": 14,
+              "localIndex": 0,
+              "start": 7.897,
+              "end": 8.14,
+              "sf": 237,
+              "ef": 244
+            },
+            {
+              "w": "memberinya",
+              "globalIndex": 15,
+              "localIndex": 1,
+              "start": 8.167,
+              "end": 8.795,
+              "sf": 245,
+              "ef": 264
+            },
+            {
+              "w": "makan",
+              "globalIndex": 16,
+              "localIndex": 2,
+              "start": 8.865,
+              "end": 9.237,
+              "sf": 266,
+              "ef": 277
+            },
+            {
+              "w": "daun",
+              "globalIndex": 17,
+              "localIndex": 3,
+              "start": 9.278,
+              "end": 9.52,
+              "sf": 278,
+              "ef": 286
+            },
+            {
+              "w": "samur",
+              "globalIndex": 18,
+              "localIndex": 4,
+              "start": 9.547,
+              "end": 9.919,
+              "sf": 286,
+              "ef": 298
+            }
+          ]
+        },
+        {
+          "id": "y2-c6",
+          "text": "selama empat bulan.",
+          "w0": 19,
+          "w1": 21,
+          "hi": [
+            1,
+            2
+          ],
+          "start": 9.93,
+          "end": 11.656,
+          "nextStart": 11.656,
+          "sf": 298,
+          "ef": 349,
+          "words": [
+            {
+              "w": "selama",
+              "globalIndex": 19,
+              "localIndex": 0,
+              "start": 9.96,
+              "end": 10.46,
+              "sf": 299,
+              "ef": 314
+            },
+            {
+              "w": "empat",
+              "globalIndex": 20,
+              "localIndex": 1,
+              "start": 10.515,
+              "end": 10.887,
+              "sf": 315,
+              "ef": 327
+            },
+            {
+              "w": "bulan.",
+              "globalIndex": 21,
+              "localIndex": 2,
+              "start": 10.928,
+              "end": 11.61,
+              "sf": 328,
+              "ef": 348
+            }
+          ]
+        },
+        {
+          "id": "y2-c7",
+          "text": "Saat menawarkan salah satunya",
+          "w0": 22,
+          "w1": 25,
+          "hi": [
+            1
+          ],
+          "start": 11.656,
+          "end": 13.592,
+          "nextStart": 13.592,
+          "sf": 350,
+          "ef": 407,
+          "words": [
+            {
+              "w": "Saat",
+              "globalIndex": 22,
+              "localIndex": 0,
+              "start": 11.686,
+              "end": 11.929,
+              "sf": 351,
+              "ef": 358
+            },
+            {
+              "w": "menawarkan",
+              "globalIndex": 23,
+              "localIndex": 1,
+              "start": 11.956,
+              "end": 12.584,
+              "sf": 359,
+              "ef": 378
+            },
+            {
+              "w": "salah",
+              "globalIndex": 24,
+              "localIndex": 2,
+              "start": 12.654,
+              "end": 13.025,
+              "sf": 380,
+              "ef": 391
+            },
+            {
+              "w": "satunya",
+              "globalIndex": 25,
+              "localIndex": 3,
+              "start": 13.067,
+              "end": 13.566,
+              "sf": 392,
+              "ef": 407
+            }
+          ]
+        },
+        {
+          "id": "y2-c8",
+          "text": "kepada Rasulullah, jawaban beliau:",
+          "w0": 26,
+          "w1": 29,
+          "hi": [
+            2,
+            3
+          ],
+          "start": 13.592,
+          "end": 16.228,
+          "nextStart": 16.228,
+          "sf": 408,
+          "ef": 486,
+          "words": [
+            {
+              "w": "kepada",
+              "globalIndex": 26,
+              "localIndex": 0,
+              "start": 13.622,
+              "end": 14.122,
+              "sf": 409,
+              "ef": 424
+            },
+            {
+              "w": "Rasulullah,",
+              "globalIndex": 27,
+              "localIndex": 1,
+              "start": 14.177,
+              "end": 14.992,
+              "sf": 425,
+              "ef": 450
+            },
+            {
+              "w": "jawaban",
+              "globalIndex": 28,
+              "localIndex": 2,
+              "start": 15.083,
+              "end": 15.583,
+              "sf": 452,
+              "ef": 467
+            },
+            {
+              "w": "beliau:",
+              "globalIndex": 29,
+              "localIndex": 3,
+              "start": 15.638,
+              "end": 16.196,
+              "sf": 469,
+              "ef": 486
+            }
+          ]
+        },
+        {
+          "id": "y2-c9",
+          "text": "dengan bayaran.",
+          "w0": 30,
+          "w1": 31,
+          "hi": [
+            0,
+            1
+          ],
+          "start": 16.228,
+          "end": 17.732,
+          "nextStart": 17.752,
+          "sf": 487,
+          "ef": 532,
+          "words": [
+            {
+              "w": "dengan",
+              "globalIndex": 30,
+              "localIndex": 0,
+              "start": 16.258,
+              "end": 16.63,
+              "sf": 488,
+              "ef": 499
+            },
+            {
+              "w": "bayaran.",
+              "globalIndex": 31,
+              "localIndex": 1,
+              "start": 16.671,
+              "end": 17.482,
+              "sf": 500,
+              "ef": 524
+            }
+          ]
+        }
+      ],
+      "beats": {
+        "bukhari": 131,
+        "camels": 208,
+        "samur": 286,
+        "months": 315,
+        "offer": 359,
+        "pay": 500
+      }
+    },
+    {
+      "id": "y3",
+      "index": 2,
+      "numeral": "III",
+      "kicker": "TIGA MALAM DI TSUR",
+      "chapter": "Gua & ketenangan",
+      "source": "Bukhari 3653 · Muslim 2381 · QS 9:40",
+      "accent": "verdigris",
+      "file": "vo/y3.mp3",
+      "text": "Di Jabal Tsur, sekitar enam sampai tujuh kilometer di selatan Makkah, keduanya berlindung tiga malam. Saat pengejar sangat dekat, Abu Bakar khawatir terlihat bila seseorang menoleh ke kakinya. Rasulullah menenangkan: bagaimana pendapatmu tentang dua orang yang ketiganya adalah Allah?",
+      "audioDurationSec": 21.32,
+      "speechStartSec": 0.283,
+      "speechEndSec": 21.112,
+      "audioFrames": 640,
+      "startFrame": 1038,
+      "durationInFrames": 648,
+      "endFrame": 1686,
+      "startSec": 34.6,
+      "timestamp": "00:34",
+      "alignEngine": "syllable-fallback",
+      "words": [
+        {
+          "w": "Di",
+          "start": 0.283,
+          "end": 0.533,
+          "sf": 8,
+          "ef": 16
+        },
+        {
+          "w": "Jabal",
+          "start": 0.56,
+          "end": 0.943,
+          "sf": 17,
+          "ef": 28
+        },
+        {
+          "w": "Tsur,",
+          "start": 0.985,
+          "end": 1.427,
+          "sf": 30,
+          "ef": 43
+        },
+        {
+          "w": "sekitar",
+          "start": 1.476,
+          "end": 1.99,
+          "sf": 44,
+          "ef": 60
+        },
+        {
+          "w": "enam",
+          "start": 2.047,
+          "end": 2.429,
+          "sf": 61,
+          "ef": 73
+        },
+        {
+          "w": "sampai",
+          "start": 2.472,
+          "end": 2.854,
+          "sf": 74,
+          "ef": 86
+        },
+        {
+          "w": "tujuh",
+          "start": 2.896,
+          "end": 3.278,
+          "sf": 87,
+          "ef": 98
+        },
+        {
+          "w": "kilometer",
+          "start": 3.321,
+          "end": 3.968,
+          "sf": 100,
+          "ef": 119
+        },
+        {
+          "w": "di",
+          "start": 4.039,
+          "end": 4.289,
+          "sf": 121,
+          "ef": 129
+        },
+        {
+          "w": "selatan",
+          "start": 4.317,
+          "end": 4.831,
+          "sf": 130,
+          "ef": 145
+        },
+        {
+          "w": "Makkah,",
+          "start": 4.888,
+          "end": 5.463,
+          "sf": 147,
+          "ef": 164
+        },
+        {
+          "w": "keduanya",
+          "start": 5.526,
+          "end": 6.041,
+          "sf": 166,
+          "ef": 181
+        },
+        {
+          "w": "berlindung",
+          "start": 6.098,
+          "end": 6.612,
+          "sf": 183,
+          "ef": 198
+        },
+        {
+          "w": "tiga",
+          "start": 6.669,
+          "end": 7.052,
+          "sf": 200,
+          "ef": 212
+        },
+        {
+          "w": "malam.",
+          "start": 7.094,
+          "end": 7.796,
+          "sf": 213,
+          "ef": 234
+        },
+        {
+          "w": "Saat",
+          "start": 7.874,
+          "end": 8.124,
+          "sf": 236,
+          "ef": 244
+        },
+        {
+          "w": "pengejar",
+          "start": 8.152,
+          "end": 8.666,
+          "sf": 245,
+          "ef": 260
+        },
+        {
+          "w": "sangat",
+          "start": 8.723,
+          "end": 9.105,
+          "sf": 262,
+          "ef": 273
+        },
+        {
+          "w": "dekat,",
+          "start": 9.148,
+          "end": 9.722,
+          "sf": 274,
+          "ef": 292
+        },
+        {
+          "w": "Abu",
+          "start": 9.786,
+          "end": 10.168,
+          "sf": 294,
+          "ef": 305
+        },
+        {
+          "w": "Bakar",
+          "start": 10.21,
+          "end": 10.592,
+          "sf": 306,
+          "ef": 318
+        },
+        {
+          "w": "khawatir",
+          "start": 10.635,
+          "end": 11.149,
+          "sf": 319,
+          "ef": 334
+        },
+        {
+          "w": "terlihat",
+          "start": 11.206,
+          "end": 11.721,
+          "sf": 336,
+          "ef": 352
+        },
+        {
+          "w": "bila",
+          "start": 11.778,
+          "end": 12.16,
+          "sf": 353,
+          "ef": 365
+        },
+        {
+          "w": "seseorang",
+          "start": 12.202,
+          "end": 12.717,
+          "sf": 366,
+          "ef": 382
+        },
+        {
+          "w": "menoleh",
+          "start": 12.774,
+          "end": 13.288,
+          "sf": 383,
+          "ef": 399
+        },
+        {
+          "w": "ke",
+          "start": 13.345,
+          "end": 13.595,
+          "sf": 400,
+          "ef": 408
+        },
+        {
+          "w": "kakinya.",
+          "start": 13.623,
+          "end": 14.457,
+          "sf": 409,
+          "ef": 434
+        },
+        {
+          "w": "Rasulullah",
+          "start": 14.55,
+          "end": 15.197,
+          "sf": 437,
+          "ef": 456
+        },
+        {
+          "w": "menenangkan:",
+          "start": 15.269,
+          "end": 16.107,
+          "sf": 458,
+          "ef": 483
+        },
+        {
+          "w": "bagaimana",
+          "start": 16.201,
+          "end": 16.847,
+          "sf": 486,
+          "ef": 505
+        },
+        {
+          "w": "pendapatmu",
+          "start": 16.919,
+          "end": 17.566,
+          "sf": 508,
+          "ef": 527
+        },
+        {
+          "w": "tentang",
+          "start": 17.638,
+          "end": 18.02,
+          "sf": 529,
+          "ef": 541
+        },
+        {
+          "w": "dua",
+          "start": 18.062,
+          "end": 18.312,
+          "sf": 542,
+          "ef": 549
+        },
+        {
+          "w": "orang",
+          "start": 18.34,
+          "end": 18.722,
+          "sf": 550,
+          "ef": 562
+        },
+        {
+          "w": "yang",
+          "start": 18.764,
+          "end": 19.014,
+          "sf": 563,
+          "ef": 570
+        },
+        {
+          "w": "ketiganya",
+          "start": 19.042,
+          "end": 19.688,
+          "sf": 571,
+          "ef": 591
+        },
+        {
+          "w": "adalah",
+          "start": 19.76,
+          "end": 20.275,
+          "sf": 593,
+          "ef": 608
+        },
+        {
+          "w": "Allah?",
+          "start": 20.332,
+          "end": 21.034,
+          "sf": 610,
+          "ef": 631
+        }
+      ],
+      "cues": [
+        {
+          "id": "y3-c1",
+          "text": "Di Jabal Tsur,",
+          "w0": 0,
+          "w1": 2,
+          "hi": [
+            1,
+            2
+          ],
+          "start": 0.253,
+          "end": 1.446,
+          "nextStart": 1.446,
+          "sf": 8,
+          "ef": 43,
+          "words": [
+            {
+              "w": "Di",
+              "globalIndex": 0,
+              "localIndex": 0,
+              "start": 0.283,
+              "end": 0.533,
+              "sf": 8,
+              "ef": 16
+            },
+            {
+              "w": "Jabal",
+              "globalIndex": 1,
+              "localIndex": 1,
+              "start": 0.56,
+              "end": 0.943,
+              "sf": 17,
+              "ef": 28
+            },
+            {
+              "w": "Tsur,",
+              "globalIndex": 2,
+              "localIndex": 2,
+              "start": 0.985,
+              "end": 1.427,
+              "sf": 30,
+              "ef": 43
+            }
+          ]
+        },
+        {
+          "id": "y3-c2",
+          "text": "sekitar enam sampai tujuh kilometer",
+          "w0": 3,
+          "w1": 7,
+          "hi": [
+            1,
+            3,
+            4
+          ],
+          "start": 1.446,
+          "end": 4.009,
+          "nextStart": 4.009,
+          "sf": 43,
+          "ef": 120,
+          "words": [
+            {
+              "w": "sekitar",
+              "globalIndex": 3,
+              "localIndex": 0,
+              "start": 1.476,
+              "end": 1.99,
+              "sf": 44,
+              "ef": 60
+            },
+            {
+              "w": "enam",
+              "globalIndex": 4,
+              "localIndex": 1,
+              "start": 2.047,
+              "end": 2.429,
+              "sf": 61,
+              "ef": 73
+            },
+            {
+              "w": "sampai",
+              "globalIndex": 5,
+              "localIndex": 2,
+              "start": 2.472,
+              "end": 2.854,
+              "sf": 74,
+              "ef": 86
+            },
+            {
+              "w": "tujuh",
+              "globalIndex": 6,
+              "localIndex": 3,
+              "start": 2.896,
+              "end": 3.278,
+              "sf": 87,
+              "ef": 98
+            },
+            {
+              "w": "kilometer",
+              "globalIndex": 7,
+              "localIndex": 4,
+              "start": 3.321,
+              "end": 3.968,
+              "sf": 100,
+              "ef": 119
+            }
+          ]
+        },
+        {
+          "id": "y3-c3",
+          "text": "di selatan Makkah,",
+          "w0": 8,
+          "w1": 10,
+          "hi": [
+            1
+          ],
+          "start": 4.009,
+          "end": 5.496,
+          "nextStart": 5.496,
+          "sf": 120,
+          "ef": 164,
+          "words": [
+            {
+              "w": "di",
+              "globalIndex": 8,
+              "localIndex": 0,
+              "start": 4.039,
+              "end": 4.289,
+              "sf": 121,
+              "ef": 129
+            },
+            {
+              "w": "selatan",
+              "globalIndex": 9,
+              "localIndex": 1,
+              "start": 4.317,
+              "end": 4.831,
+              "sf": 130,
+              "ef": 145
+            },
+            {
+              "w": "Makkah,",
+              "globalIndex": 10,
+              "localIndex": 2,
+              "start": 4.888,
+              "end": 5.463,
+              "sf": 147,
+              "ef": 164
+            }
+          ]
+        },
+        {
+          "id": "y3-c4",
+          "text": "keduanya berlindung tiga malam.",
+          "w0": 11,
+          "w1": 14,
+          "hi": [
+            2,
+            3
+          ],
+          "start": 5.496,
+          "end": 7.844,
+          "nextStart": 7.844,
+          "sf": 165,
+          "ef": 235,
+          "words": [
+            {
+              "w": "keduanya",
+              "globalIndex": 11,
+              "localIndex": 0,
+              "start": 5.526,
+              "end": 6.041,
+              "sf": 166,
+              "ef": 181
+            },
+            {
+              "w": "berlindung",
+              "globalIndex": 12,
+              "localIndex": 1,
+              "start": 6.098,
+              "end": 6.612,
+              "sf": 183,
+              "ef": 198
+            },
+            {
+              "w": "tiga",
+              "globalIndex": 13,
+              "localIndex": 2,
+              "start": 6.669,
+              "end": 7.052,
+              "sf": 200,
+              "ef": 212
+            },
+            {
+              "w": "malam.",
+              "globalIndex": 14,
+              "localIndex": 3,
+              "start": 7.094,
+              "end": 7.796,
+              "sf": 213,
+              "ef": 234
+            }
+          ]
+        },
+        {
+          "id": "y3-c5",
+          "text": "Saat pengejar sangat dekat,",
+          "w0": 15,
+          "w1": 18,
+          "hi": [
+            1,
+            3
+          ],
+          "start": 7.844,
+          "end": 9.756,
+          "nextStart": 9.756,
+          "sf": 235,
+          "ef": 292,
+          "words": [
+            {
+              "w": "Saat",
+              "globalIndex": 15,
+              "localIndex": 0,
+              "start": 7.874,
+              "end": 8.124,
+              "sf": 236,
+              "ef": 244
+            },
+            {
+              "w": "pengejar",
+              "globalIndex": 16,
+              "localIndex": 1,
+              "start": 8.152,
+              "end": 8.666,
+              "sf": 245,
+              "ef": 260
+            },
+            {
+              "w": "sangat",
+              "globalIndex": 17,
+              "localIndex": 2,
+              "start": 8.723,
+              "end": 9.105,
+              "sf": 262,
+              "ef": 273
+            },
+            {
+              "w": "dekat,",
+              "globalIndex": 18,
+              "localIndex": 3,
+              "start": 9.148,
+              "end": 9.722,
+              "sf": 274,
+              "ef": 292
+            }
+          ]
+        },
+        {
+          "id": "y3-c6",
+          "text": "Abu Bakar khawatir terlihat",
+          "w0": 19,
+          "w1": 22,
+          "hi": [
+            0,
+            1,
+            2
+          ],
+          "start": 9.756,
+          "end": 11.748,
+          "nextStart": 11.748,
+          "sf": 293,
+          "ef": 352,
+          "words": [
+            {
+              "w": "Abu",
+              "globalIndex": 19,
+              "localIndex": 0,
+              "start": 9.786,
+              "end": 10.168,
+              "sf": 294,
+              "ef": 305
+            },
+            {
+              "w": "Bakar",
+              "globalIndex": 20,
+              "localIndex": 1,
+              "start": 10.21,
+              "end": 10.592,
+              "sf": 306,
+              "ef": 318
+            },
+            {
+              "w": "khawatir",
+              "globalIndex": 21,
+              "localIndex": 2,
+              "start": 10.635,
+              "end": 11.149,
+              "sf": 319,
+              "ef": 334
+            },
+            {
+              "w": "terlihat",
+              "globalIndex": 22,
+              "localIndex": 3,
+              "start": 11.206,
+              "end": 11.721,
+              "sf": 336,
+              "ef": 352
+            }
+          ]
+        },
+        {
+          "id": "y3-c7",
+          "text": "bila seseorang menoleh ke kakinya.",
+          "w0": 23,
+          "w1": 27,
+          "hi": [
+            4
+          ],
+          "start": 11.748,
+          "end": 14.52,
+          "nextStart": 14.52,
+          "sf": 352,
+          "ef": 435,
+          "words": [
+            {
+              "w": "bila",
+              "globalIndex": 23,
+              "localIndex": 0,
+              "start": 11.778,
+              "end": 12.16,
+              "sf": 353,
+              "ef": 365
+            },
+            {
+              "w": "seseorang",
+              "globalIndex": 24,
+              "localIndex": 1,
+              "start": 12.202,
+              "end": 12.717,
+              "sf": 366,
+              "ef": 382
+            },
+            {
+              "w": "menoleh",
+              "globalIndex": 25,
+              "localIndex": 2,
+              "start": 12.774,
+              "end": 13.288,
+              "sf": 383,
+              "ef": 399
+            },
+            {
+              "w": "ke",
+              "globalIndex": 26,
+              "localIndex": 3,
+              "start": 13.345,
+              "end": 13.595,
+              "sf": 400,
+              "ef": 408
+            },
+            {
+              "w": "kakinya.",
+              "globalIndex": 27,
+              "localIndex": 4,
+              "start": 13.623,
+              "end": 14.457,
+              "sf": 409,
+              "ef": 434
+            }
+          ]
+        },
+        {
+          "id": "y3-c8",
+          "text": "Rasulullah menenangkan:",
+          "w0": 28,
+          "w1": 29,
+          "hi": [
+            1
+          ],
+          "start": 14.52,
+          "end": 16.171,
+          "nextStart": 16.171,
+          "sf": 436,
+          "ef": 485,
+          "words": [
+            {
+              "w": "Rasulullah",
+              "globalIndex": 28,
+              "localIndex": 0,
+              "start": 14.55,
+              "end": 15.197,
+              "sf": 437,
+              "ef": 456
+            },
+            {
+              "w": "menenangkan:",
+              "globalIndex": 29,
+              "localIndex": 1,
+              "start": 15.269,
+              "end": 16.107,
+              "sf": 458,
+              "ef": 483
+            }
+          ]
+        },
+        {
+          "id": "y3-c9",
+          "text": "bagaimana pendapatmu tentang dua orang",
+          "w0": 30,
+          "w1": 34,
+          "hi": [
+            3,
+            4
+          ],
+          "start": 16.171,
+          "end": 18.734,
+          "nextStart": 18.734,
+          "sf": 485,
+          "ef": 561,
+          "words": [
+            {
+              "w": "bagaimana",
+              "globalIndex": 30,
+              "localIndex": 0,
+              "start": 16.201,
+              "end": 16.847,
+              "sf": 486,
+              "ef": 505
+            },
+            {
+              "w": "pendapatmu",
+              "globalIndex": 31,
+              "localIndex": 1,
+              "start": 16.919,
+              "end": 17.566,
+              "sf": 508,
+              "ef": 527
+            },
+            {
+              "w": "tentang",
+              "globalIndex": 32,
+              "localIndex": 2,
+              "start": 17.638,
+              "end": 18.02,
+              "sf": 529,
+              "ef": 541
+            },
+            {
+              "w": "dua",
+              "globalIndex": 33,
+              "localIndex": 3,
+              "start": 18.062,
+              "end": 18.312,
+              "sf": 542,
+              "ef": 549
+            },
+            {
+              "w": "orang",
+              "globalIndex": 34,
+              "localIndex": 4,
+              "start": 18.34,
+              "end": 18.722,
+              "sf": 550,
+              "ef": 562
+            }
+          ]
+        },
+        {
+          "id": "y3-c10",
+          "text": "yang ketiganya adalah Allah?",
+          "w0": 35,
+          "w1": 38,
+          "hi": [
+            1,
+            3
+          ],
+          "start": 18.734,
+          "end": 21.272,
+          "nextStart": 21.292,
+          "sf": 562,
+          "ef": 638,
+          "words": [
+            {
+              "w": "yang",
+              "globalIndex": 35,
+              "localIndex": 0,
+              "start": 18.764,
+              "end": 19.014,
+              "sf": 563,
+              "ef": 570
+            },
+            {
+              "w": "ketiganya",
+              "globalIndex": 36,
+              "localIndex": 1,
+              "start": 19.042,
+              "end": 19.688,
+              "sf": 571,
+              "ef": 591
+            },
+            {
+              "w": "adalah",
+              "globalIndex": 37,
+              "localIndex": 2,
+              "start": 19.76,
+              "end": 20.275,
+              "sf": 593,
+              "ef": 608
+            },
+            {
+              "w": "Allah?",
+              "globalIndex": 38,
+              "localIndex": 3,
+              "start": 20.332,
+              "end": 21.034,
+              "sf": 610,
+              "ef": 631
+            }
+          ]
+        }
+      ],
+      "beats": {
+        "dist": 61,
+        "south": 130,
+        "tiga": 200,
+        "near": 274,
+        "worry": 319,
+        "feet": 409,
+        "calm": 458,
+        "third": 571,
+        "allah": 610
+      }
+    },
+    {
+      "id": "y4",
+      "index": 3,
+      "numeral": "IV",
+      "kicker": "INFORMASI MALAM",
+      "chapter": "Abdullah bin Abu Bakar",
+      "source": "HR. al-Bukhari no. 3905",
+      "accent": "brass",
+      "file": "vo/y4.mp3",
+      "text": "Jaringan kecil di sekitar gua bekerja disiplin. Siang hari, Abdullah bin Abu Bakar berbaur di Makkah menyimak rencana Quraisy. Malamnya ia menyampaikan kabar ke gua, lalu turun sebelum fajar agar pagi harinya tampak berada di kota seperti biasa.",
+      "audioDurationSec": 18.28,
+      "speechStartSec": 0.276,
+      "speechEndSec": 18.142,
+      "audioFrames": 549,
+      "startFrame": 1696,
+      "durationInFrames": 557,
+      "endFrame": 2253,
+      "startSec": 56.53,
+      "timestamp": "00:56",
+      "alignEngine": "syllable-fallback",
+      "words": [
+        {
+          "w": "Jaringan",
+          "start": 0.276,
+          "end": 0.777,
+          "sf": 8,
+          "ef": 23
+        },
+        {
+          "w": "kecil",
+          "start": 0.832,
+          "end": 1.204,
+          "sf": 25,
+          "ef": 36
+        },
+        {
+          "w": "di",
+          "start": 1.245,
+          "end": 1.488,
+          "sf": 37,
+          "ef": 45
+        },
+        {
+          "w": "sekitar",
+          "start": 1.515,
+          "end": 2.016,
+          "sf": 45,
+          "ef": 60
+        },
+        {
+          "w": "gua",
+          "start": 2.071,
+          "end": 2.314,
+          "sf": 62,
+          "ef": 69
+        },
+        {
+          "w": "bekerja",
+          "start": 2.341,
+          "end": 2.842,
+          "sf": 70,
+          "ef": 85
+        },
+        {
+          "w": "disiplin.",
+          "start": 2.898,
+          "end": 3.71,
+          "sf": 87,
+          "ef": 111
+        },
+        {
+          "w": "Siang",
+          "start": 3.8,
+          "end": 4.043,
+          "sf": 114,
+          "ef": 121
+        },
+        {
+          "w": "hari,",
+          "start": 4.07,
+          "end": 4.629,
+          "sf": 122,
+          "ef": 139
+        },
+        {
+          "w": "Abdullah",
+          "start": 4.691,
+          "end": 5.191,
+          "sf": 141,
+          "ef": 156
+        },
+        {
+          "w": "bin",
+          "start": 5.247,
+          "end": 5.49,
+          "sf": 157,
+          "ef": 165
+        },
+        {
+          "w": "Abu",
+          "start": 5.517,
+          "end": 5.888,
+          "sf": 166,
+          "ef": 177
+        },
+        {
+          "w": "Bakar",
+          "start": 5.93,
+          "end": 6.302,
+          "sf": 178,
+          "ef": 189
+        },
+        {
+          "w": "berbaur",
+          "start": 6.343,
+          "end": 6.715,
+          "sf": 190,
+          "ef": 201
+        },
+        {
+          "w": "di",
+          "start": 6.756,
+          "end": 6.999,
+          "sf": 203,
+          "ef": 210
+        },
+        {
+          "w": "Makkah",
+          "start": 7.026,
+          "end": 7.398,
+          "sf": 211,
+          "ef": 222
+        },
+        {
+          "w": "menyimak",
+          "start": 7.439,
+          "end": 7.94,
+          "sf": 223,
+          "ef": 238
+        },
+        {
+          "w": "rencana",
+          "start": 7.995,
+          "end": 8.496,
+          "sf": 240,
+          "ef": 255
+        },
+        {
+          "w": "Quraisy.",
+          "start": 8.551,
+          "end": 9.235,
+          "sf": 257,
+          "ef": 277
+        },
+        {
+          "w": "Malamnya",
+          "start": 9.311,
+          "end": 9.811,
+          "sf": 279,
+          "ef": 294
+        },
+        {
+          "w": "ia",
+          "start": 9.867,
+          "end": 10.11,
+          "sf": 296,
+          "ef": 303
+        },
+        {
+          "w": "menyampaikan",
+          "start": 10.137,
+          "end": 10.766,
+          "sf": 304,
+          "ef": 323
+        },
+        {
+          "w": "kabar",
+          "start": 10.836,
+          "end": 11.208,
+          "sf": 325,
+          "ef": 336
+        },
+        {
+          "w": "ke",
+          "start": 11.249,
+          "end": 11.492,
+          "sf": 337,
+          "ef": 345
+        },
+        {
+          "w": "gua,",
+          "start": 11.519,
+          "end": 11.949,
+          "sf": 346,
+          "ef": 358
+        },
+        {
+          "w": "lalu",
+          "start": 11.997,
+          "end": 12.368,
+          "sf": 360,
+          "ef": 371
+        },
+        {
+          "w": "turun",
+          "start": 12.41,
+          "end": 12.782,
+          "sf": 372,
+          "ef": 383
+        },
+        {
+          "w": "sebelum",
+          "start": 12.823,
+          "end": 13.323,
+          "sf": 385,
+          "ef": 400
+        },
+        {
+          "w": "fajar",
+          "start": 13.379,
+          "end": 13.751,
+          "sf": 401,
+          "ef": 413
+        },
+        {
+          "w": "agar",
+          "start": 13.792,
+          "end": 14.164,
+          "sf": 414,
+          "ef": 425
+        },
+        {
+          "w": "pagi",
+          "start": 14.205,
+          "end": 14.577,
+          "sf": 426,
+          "ef": 437
+        },
+        {
+          "w": "harinya",
+          "start": 14.618,
+          "end": 15.119,
+          "sf": 439,
+          "ef": 454
+        },
+        {
+          "w": "tampak",
+          "start": 15.174,
+          "end": 15.546,
+          "sf": 455,
+          "ef": 466
+        },
+        {
+          "w": "berada",
+          "start": 15.587,
+          "end": 16.088,
+          "sf": 468,
+          "ef": 483
+        },
+        {
+          "w": "di",
+          "start": 16.144,
+          "end": 16.387,
+          "sf": 484,
+          "ef": 492
+        },
+        {
+          "w": "kota",
+          "start": 16.414,
+          "end": 16.785,
+          "sf": 492,
+          "ef": 504
+        },
+        {
+          "w": "seperti",
+          "start": 16.827,
+          "end": 17.327,
+          "sf": 505,
+          "ef": 520
+        },
+        {
+          "w": "biasa.",
+          "start": 17.383,
+          "end": 18.066,
+          "sf": 521,
+          "ef": 542
+        }
+      ],
+      "cues": [
+        {
+          "id": "y4-c1",
+          "text": "Jaringan kecil di sekitar gua",
+          "w0": 0,
+          "w1": 4,
+          "hi": [
+            0,
+            1
+          ],
+          "start": 0.246,
+          "end": 2.311,
+          "nextStart": 2.311,
+          "sf": 7,
+          "ef": 69,
+          "words": [
+            {
+              "w": "Jaringan",
+              "globalIndex": 0,
+              "localIndex": 0,
+              "start": 0.276,
+              "end": 0.777,
+              "sf": 8,
+              "ef": 23
+            },
+            {
+              "w": "kecil",
+              "globalIndex": 1,
+              "localIndex": 1,
+              "start": 0.832,
+              "end": 1.204,
+              "sf": 25,
+              "ef": 36
+            },
+            {
+              "w": "di",
+              "globalIndex": 2,
+              "localIndex": 2,
+              "start": 1.245,
+              "end": 1.488,
+              "sf": 37,
+              "ef": 45
+            },
+            {
+              "w": "sekitar",
+              "globalIndex": 3,
+              "localIndex": 3,
+              "start": 1.515,
+              "end": 2.016,
+              "sf": 45,
+              "ef": 60
+            },
+            {
+              "w": "gua",
+              "globalIndex": 4,
+              "localIndex": 4,
+              "start": 2.071,
+              "end": 2.314,
+              "sf": 62,
+              "ef": 69
+            }
+          ]
+        },
+        {
+          "id": "y4-c2",
+          "text": "bekerja disiplin.",
+          "w0": 5,
+          "w1": 6,
+          "hi": [
+            1
+          ],
+          "start": 2.311,
+          "end": 3.77,
+          "nextStart": 3.77,
+          "sf": 69,
+          "ef": 113,
+          "words": [
+            {
+              "w": "bekerja",
+              "globalIndex": 5,
+              "localIndex": 0,
+              "start": 2.341,
+              "end": 2.842,
+              "sf": 70,
+              "ef": 85
+            },
+            {
+              "w": "disiplin.",
+              "globalIndex": 6,
+              "localIndex": 1,
+              "start": 2.898,
+              "end": 3.71,
+              "sf": 87,
+              "ef": 111
+            }
+          ]
+        },
+        {
+          "id": "y4-c3",
+          "text": "Siang hari, Abdullah bin Abu Bakar",
+          "w0": 7,
+          "w1": 12,
+          "hi": [
+            0,
+            2
+          ],
+          "start": 3.77,
+          "end": 6.313,
+          "nextStart": 6.313,
+          "sf": 113,
+          "ef": 189,
+          "words": [
+            {
+              "w": "Siang",
+              "globalIndex": 7,
+              "localIndex": 0,
+              "start": 3.8,
+              "end": 4.043,
+              "sf": 114,
+              "ef": 121
+            },
+            {
+              "w": "hari,",
+              "globalIndex": 8,
+              "localIndex": 1,
+              "start": 4.07,
+              "end": 4.629,
+              "sf": 122,
+              "ef": 139
+            },
+            {
+              "w": "Abdullah",
+              "globalIndex": 9,
+              "localIndex": 2,
+              "start": 4.691,
+              "end": 5.191,
+              "sf": 141,
+              "ef": 156
+            },
+            {
+              "w": "bin",
+              "globalIndex": 10,
+              "localIndex": 3,
+              "start": 5.247,
+              "end": 5.49,
+              "sf": 157,
+              "ef": 165
+            },
+            {
+              "w": "Abu",
+              "globalIndex": 11,
+              "localIndex": 4,
+              "start": 5.517,
+              "end": 5.888,
+              "sf": 166,
+              "ef": 177
+            },
+            {
+              "w": "Bakar",
+              "globalIndex": 12,
+              "localIndex": 5,
+              "start": 5.93,
+              "end": 6.302,
+              "sf": 178,
+              "ef": 189
+            }
+          ]
+        },
+        {
+          "id": "y4-c4",
+          "text": "berbaur di Makkah",
+          "w0": 13,
+          "w1": 15,
+          "hi": [
+            0
+          ],
+          "start": 6.313,
+          "end": 7.409,
+          "nextStart": 7.409,
+          "sf": 189,
+          "ef": 222,
+          "words": [
+            {
+              "w": "berbaur",
+              "globalIndex": 13,
+              "localIndex": 0,
+              "start": 6.343,
+              "end": 6.715,
+              "sf": 190,
+              "ef": 201
+            },
+            {
+              "w": "di",
+              "globalIndex": 14,
+              "localIndex": 1,
+              "start": 6.756,
+              "end": 6.999,
+              "sf": 203,
+              "ef": 210
+            },
+            {
+              "w": "Makkah",
+              "globalIndex": 15,
+              "localIndex": 2,
+              "start": 7.026,
+              "end": 7.398,
+              "sf": 211,
+              "ef": 222
+            }
+          ]
+        },
+        {
+          "id": "y4-c5",
+          "text": "menyimak rencana Quraisy.",
+          "w0": 16,
+          "w1": 18,
+          "hi": [
+            0,
+            2
+          ],
+          "start": 7.409,
+          "end": 9.281,
+          "nextStart": 9.281,
+          "sf": 222,
+          "ef": 278,
+          "words": [
+            {
+              "w": "menyimak",
+              "globalIndex": 16,
+              "localIndex": 0,
+              "start": 7.439,
+              "end": 7.94,
+              "sf": 223,
+              "ef": 238
+            },
+            {
+              "w": "rencana",
+              "globalIndex": 17,
+              "localIndex": 1,
+              "start": 7.995,
+              "end": 8.496,
+              "sf": 240,
+              "ef": 255
+            },
+            {
+              "w": "Quraisy.",
+              "globalIndex": 18,
+              "localIndex": 2,
+              "start": 8.551,
+              "end": 9.235,
+              "sf": 257,
+              "ef": 277
+            }
+          ]
+        },
+        {
+          "id": "y4-c6",
+          "text": "Malamnya ia menyampaikan kabar ke gua,",
+          "w0": 19,
+          "w1": 24,
+          "hi": [
+            0,
+            3
+          ],
+          "start": 9.281,
+          "end": 11.967,
+          "nextStart": 11.967,
+          "sf": 278,
+          "ef": 358,
+          "words": [
+            {
+              "w": "Malamnya",
+              "globalIndex": 19,
+              "localIndex": 0,
+              "start": 9.311,
+              "end": 9.811,
+              "sf": 279,
+              "ef": 294
+            },
+            {
+              "w": "ia",
+              "globalIndex": 20,
+              "localIndex": 1,
+              "start": 9.867,
+              "end": 10.11,
+              "sf": 296,
+              "ef": 303
+            },
+            {
+              "w": "menyampaikan",
+              "globalIndex": 21,
+              "localIndex": 2,
+              "start": 10.137,
+              "end": 10.766,
+              "sf": 304,
+              "ef": 323
+            },
+            {
+              "w": "kabar",
+              "globalIndex": 22,
+              "localIndex": 3,
+              "start": 10.836,
+              "end": 11.208,
+              "sf": 325,
+              "ef": 336
+            },
+            {
+              "w": "ke",
+              "globalIndex": 23,
+              "localIndex": 4,
+              "start": 11.249,
+              "end": 11.492,
+              "sf": 337,
+              "ef": 345
+            },
+            {
+              "w": "gua,",
+              "globalIndex": 24,
+              "localIndex": 5,
+              "start": 11.519,
+              "end": 11.949,
+              "sf": 346,
+              "ef": 358
+            }
+          ]
+        },
+        {
+          "id": "y4-c7",
+          "text": "lalu turun sebelum fajar",
+          "w0": 25,
+          "w1": 28,
+          "hi": [
+            2,
+            3
+          ],
+          "start": 11.967,
+          "end": 13.762,
+          "nextStart": 13.762,
+          "sf": 359,
+          "ef": 412,
+          "words": [
+            {
+              "w": "lalu",
+              "globalIndex": 25,
+              "localIndex": 0,
+              "start": 11.997,
+              "end": 12.368,
+              "sf": 360,
+              "ef": 371
+            },
+            {
+              "w": "turun",
+              "globalIndex": 26,
+              "localIndex": 1,
+              "start": 12.41,
+              "end": 12.782,
+              "sf": 372,
+              "ef": 383
+            },
+            {
+              "w": "sebelum",
+              "globalIndex": 27,
+              "localIndex": 2,
+              "start": 12.823,
+              "end": 13.323,
+              "sf": 385,
+              "ef": 400
+            },
+            {
+              "w": "fajar",
+              "globalIndex": 28,
+              "localIndex": 3,
+              "start": 13.379,
+              "end": 13.751,
+              "sf": 401,
+              "ef": 413
+            }
+          ]
+        },
+        {
+          "id": "y4-c8",
+          "text": "agar pagi harinya tampak",
+          "w0": 29,
+          "w1": 32,
+          "hi": [
+            1
+          ],
+          "start": 13.762,
+          "end": 15.557,
+          "nextStart": 15.557,
+          "sf": 413,
+          "ef": 466,
+          "words": [
+            {
+              "w": "agar",
+              "globalIndex": 29,
+              "localIndex": 0,
+              "start": 13.792,
+              "end": 14.164,
+              "sf": 414,
+              "ef": 425
+            },
+            {
+              "w": "pagi",
+              "globalIndex": 30,
+              "localIndex": 1,
+              "start": 14.205,
+              "end": 14.577,
+              "sf": 426,
+              "ef": 437
+            },
+            {
+              "w": "harinya",
+              "globalIndex": 31,
+              "localIndex": 2,
+              "start": 14.618,
+              "end": 15.119,
+              "sf": 439,
+              "ef": 454
+            },
+            {
+              "w": "tampak",
+              "globalIndex": 32,
+              "localIndex": 3,
+              "start": 15.174,
+              "end": 15.546,
+              "sf": 455,
+              "ef": 466
+            }
+          ]
+        },
+        {
+          "id": "y4-c9",
+          "text": "berada di kota seperti biasa.",
+          "w0": 33,
+          "w1": 37,
+          "hi": [
+            3,
+            4
+          ],
+          "start": 15.557,
+          "end": 18.302,
+          "nextStart": 18.322,
+          "sf": 467,
+          "ef": 549,
+          "words": [
+            {
+              "w": "berada",
+              "globalIndex": 33,
+              "localIndex": 0,
+              "start": 15.587,
+              "end": 16.088,
+              "sf": 468,
+              "ef": 483
+            },
+            {
+              "w": "di",
+              "globalIndex": 34,
+              "localIndex": 1,
+              "start": 16.144,
+              "end": 16.387,
+              "sf": 484,
+              "ef": 492
+            },
+            {
+              "w": "kota",
+              "globalIndex": 35,
+              "localIndex": 2,
+              "start": 16.414,
+              "end": 16.785,
+              "sf": 492,
+              "ef": 504
+            },
+            {
+              "w": "seperti",
+              "globalIndex": 36,
+              "localIndex": 3,
+              "start": 16.827,
+              "end": 17.327,
+              "sf": 505,
+              "ef": 520
+            },
+            {
+              "w": "biasa.",
+              "globalIndex": 37,
+              "localIndex": 4,
+              "start": 17.383,
+              "end": 18.066,
+              "sf": 521,
+              "ef": 542
+            }
+          ]
+        }
+      ],
+      "beats": {
+        "network": 87,
+        "day": 114,
+        "abdullah": 141,
+        "listen": 223,
+        "night": 279,
+        "report": 325,
+        "predawn": 401,
+        "city": 492
+      }
+    },
+    {
+      "id": "y5",
+      "index": 4,
+      "numeral": "V",
+      "kicker": "LOGISTIK & JEJAK",
+      "chapter": "Amir bin Fuhairah",
+      "source": "HR. al-Bukhari no. 3905 & syarahnya",
+      "accent": "olive",
+      "file": "vo/y5.mp3",
+      "text": "Amir bin Fuhairah mengurus kebutuhan harian. Selepas malam tiba, ia membawa kambing perah agar tersedia susu segar, yang dihangatkan dengan batu panas. Sebelum fajar, kawanan itu digiring melewati jalur yang sama sehingga jejak kaki di lereng ikut tersamarkan.",
+      "audioDurationSec": 17.64,
+      "speechStartSec": 0.133,
+      "speechEndSec": 17.36,
+      "audioFrames": 530,
+      "startFrame": 2263,
+      "durationInFrames": 538,
+      "endFrame": 2801,
+      "startSec": 75.43,
+      "timestamp": "01:15",
+      "alignEngine": "syllable-fallback",
+      "words": [
+        {
+          "w": "Amir",
+          "start": 0.133,
+          "end": 0.469,
+          "sf": 4,
+          "ef": 14
+        },
+        {
+          "w": "bin",
+          "start": 0.506,
+          "end": 0.726,
+          "sf": 15,
+          "ef": 22
+        },
+        {
+          "w": "Fuhairah",
+          "start": 0.75,
+          "end": 1.202,
+          "sf": 23,
+          "ef": 36
+        },
+        {
+          "w": "mengurus",
+          "start": 1.252,
+          "end": 1.704,
+          "sf": 38,
+          "ef": 51
+        },
+        {
+          "w": "kebutuhan",
+          "start": 1.754,
+          "end": 2.323,
+          "sf": 53,
+          "ef": 70
+        },
+        {
+          "w": "harian.",
+          "start": 2.386,
+          "end": 3.003,
+          "sf": 72,
+          "ef": 90
+        },
+        {
+          "w": "Selepas",
+          "start": 3.072,
+          "end": 3.524,
+          "sf": 92,
+          "ef": 106
+        },
+        {
+          "w": "malam",
+          "start": 3.574,
+          "end": 3.91,
+          "sf": 107,
+          "ef": 117
+        },
+        {
+          "w": "tiba,",
+          "start": 3.947,
+          "end": 4.451,
+          "sf": 118,
+          "ef": 134
+        },
+        {
+          "w": "ia",
+          "start": 4.507,
+          "end": 4.727,
+          "sf": 135,
+          "ef": 142
+        },
+        {
+          "w": "membawa",
+          "start": 4.751,
+          "end": 5.203,
+          "sf": 143,
+          "ef": 156
+        },
+        {
+          "w": "kambing",
+          "start": 5.254,
+          "end": 5.589,
+          "sf": 158,
+          "ef": 168
+        },
+        {
+          "w": "perah",
+          "start": 5.627,
+          "end": 5.962,
+          "sf": 169,
+          "ef": 179
+        },
+        {
+          "w": "agar",
+          "start": 6,
+          "end": 6.335,
+          "sf": 180,
+          "ef": 190
+        },
+        {
+          "w": "tersedia",
+          "start": 6.373,
+          "end": 6.825,
+          "sf": 191,
+          "ef": 205
+        },
+        {
+          "w": "susu",
+          "start": 6.875,
+          "end": 7.211,
+          "sf": 206,
+          "ef": 216
+        },
+        {
+          "w": "segar,",
+          "start": 7.248,
+          "end": 7.753,
+          "sf": 217,
+          "ef": 233
+        },
+        {
+          "w": "yang",
+          "start": 7.809,
+          "end": 8.028,
+          "sf": 234,
+          "ef": 241
+        },
+        {
+          "w": "dihangatkan",
+          "start": 8.053,
+          "end": 8.621,
+          "sf": 242,
+          "ef": 259
+        },
+        {
+          "w": "dengan",
+          "start": 8.684,
+          "end": 9.02,
+          "sf": 261,
+          "ef": 271
+        },
+        {
+          "w": "batu",
+          "start": 9.057,
+          "end": 9.393,
+          "sf": 272,
+          "ef": 282
+        },
+        {
+          "w": "panas.",
+          "start": 9.43,
+          "end": 10.047,
+          "sf": 283,
+          "ef": 301
+        },
+        {
+          "w": "Sebelum",
+          "start": 10.116,
+          "end": 10.568,
+          "sf": 303,
+          "ef": 317
+        },
+        {
+          "w": "fajar,",
+          "start": 10.618,
+          "end": 11.123,
+          "sf": 319,
+          "ef": 334
+        },
+        {
+          "w": "kawanan",
+          "start": 11.179,
+          "end": 11.631,
+          "sf": 335,
+          "ef": 349
+        },
+        {
+          "w": "itu",
+          "start": 11.681,
+          "end": 12.017,
+          "sf": 350,
+          "ef": 361
+        },
+        {
+          "w": "digiring",
+          "start": 12.054,
+          "end": 12.506,
+          "sf": 362,
+          "ef": 375
+        },
+        {
+          "w": "melewati",
+          "start": 12.556,
+          "end": 13.125,
+          "sf": 377,
+          "ef": 394
+        },
+        {
+          "w": "jalur",
+          "start": 13.188,
+          "end": 13.523,
+          "sf": 396,
+          "ef": 406
+        },
+        {
+          "w": "yang",
+          "start": 13.561,
+          "end": 13.78,
+          "sf": 407,
+          "ef": 413
+        },
+        {
+          "w": "sama",
+          "start": 13.805,
+          "end": 14.14,
+          "sf": 414,
+          "ef": 424
+        },
+        {
+          "w": "sehingga",
+          "start": 14.178,
+          "end": 14.63,
+          "sf": 425,
+          "ef": 439
+        },
+        {
+          "w": "jejak",
+          "start": 14.68,
+          "end": 15.016,
+          "sf": 440,
+          "ef": 450
+        },
+        {
+          "w": "kaki",
+          "start": 15.053,
+          "end": 15.389,
+          "sf": 452,
+          "ef": 462
+        },
+        {
+          "w": "di",
+          "start": 15.426,
+          "end": 15.645,
+          "sf": 463,
+          "ef": 469
+        },
+        {
+          "w": "lereng",
+          "start": 15.67,
+          "end": 16.006,
+          "sf": 470,
+          "ef": 480
+        },
+        {
+          "w": "ikut",
+          "start": 16.043,
+          "end": 16.379,
+          "sf": 481,
+          "ef": 491
+        },
+        {
+          "w": "tersamarkan.",
+          "start": 16.416,
+          "end": 17.266,
+          "sf": 492,
+          "ef": 518
+        }
+      ],
+      "cues": [
+        {
+          "id": "y5-c1",
+          "text": "Amir bin Fuhairah",
+          "w0": 0,
+          "w1": 2,
+          "hi": [
+            0,
+            1,
+            2
+          ],
+          "start": 0.103,
+          "end": 1.222,
+          "nextStart": 1.222,
+          "sf": 3,
+          "ef": 36,
+          "words": [
+            {
+              "w": "Amir",
+              "globalIndex": 0,
+              "localIndex": 0,
+              "start": 0.133,
+              "end": 0.469,
+              "sf": 4,
+              "ef": 14
+            },
+            {
+              "w": "bin",
+              "globalIndex": 1,
+              "localIndex": 1,
+              "start": 0.506,
+              "end": 0.726,
+              "sf": 15,
+              "ef": 22
+            },
+            {
+              "w": "Fuhairah",
+              "globalIndex": 2,
+              "localIndex": 2,
+              "start": 0.75,
+              "end": 1.202,
+              "sf": 23,
+              "ef": 36
+            }
+          ]
+        },
+        {
+          "id": "y5-c2",
+          "text": "mengurus kebutuhan harian.",
+          "w0": 3,
+          "w1": 5,
+          "hi": [
+            2
+          ],
+          "start": 1.222,
+          "end": 3.042,
+          "nextStart": 3.042,
+          "sf": 37,
+          "ef": 91,
+          "words": [
+            {
+              "w": "mengurus",
+              "globalIndex": 3,
+              "localIndex": 0,
+              "start": 1.252,
+              "end": 1.704,
+              "sf": 38,
+              "ef": 51
+            },
+            {
+              "w": "kebutuhan",
+              "globalIndex": 4,
+              "localIndex": 1,
+              "start": 1.754,
+              "end": 2.323,
+              "sf": 53,
+              "ef": 70
+            },
+            {
+              "w": "harian.",
+              "globalIndex": 5,
+              "localIndex": 2,
+              "start": 2.386,
+              "end": 3.003,
+              "sf": 72,
+              "ef": 90
+            }
+          ]
+        },
+        {
+          "id": "y5-c3",
+          "text": "Selepas malam tiba,",
+          "w0": 6,
+          "w1": 8,
+          "hi": [
+            1
+          ],
+          "start": 3.042,
+          "end": 4.477,
+          "nextStart": 4.477,
+          "sf": 91,
+          "ef": 134,
+          "words": [
+            {
+              "w": "Selepas",
+              "globalIndex": 6,
+              "localIndex": 0,
+              "start": 3.072,
+              "end": 3.524,
+              "sf": 92,
+              "ef": 106
+            },
+            {
+              "w": "malam",
+              "globalIndex": 7,
+              "localIndex": 1,
+              "start": 3.574,
+              "end": 3.91,
+              "sf": 107,
+              "ef": 117
+            },
+            {
+              "w": "tiba,",
+              "globalIndex": 8,
+              "localIndex": 2,
+              "start": 3.947,
+              "end": 4.451,
+              "sf": 118,
+              "ef": 134
+            }
+          ]
+        },
+        {
+          "id": "y5-c4",
+          "text": "ia membawa kambing perah",
+          "w0": 9,
+          "w1": 12,
+          "hi": [
+            2,
+            3
+          ],
+          "start": 4.477,
+          "end": 5.97,
+          "nextStart": 5.97,
+          "sf": 134,
+          "ef": 179,
+          "words": [
+            {
+              "w": "ia",
+              "globalIndex": 9,
+              "localIndex": 0,
+              "start": 4.507,
+              "end": 4.727,
+              "sf": 135,
+              "ef": 142
+            },
+            {
+              "w": "membawa",
+              "globalIndex": 10,
+              "localIndex": 1,
+              "start": 4.751,
+              "end": 5.203,
+              "sf": 143,
+              "ef": 156
+            },
+            {
+              "w": "kambing",
+              "globalIndex": 11,
+              "localIndex": 2,
+              "start": 5.254,
+              "end": 5.589,
+              "sf": 158,
+              "ef": 168
+            },
+            {
+              "w": "perah",
+              "globalIndex": 12,
+              "localIndex": 3,
+              "start": 5.627,
+              "end": 5.962,
+              "sf": 169,
+              "ef": 179
+            }
+          ]
+        },
+        {
+          "id": "y5-c5",
+          "text": "agar tersedia susu segar,",
+          "w0": 13,
+          "w1": 16,
+          "hi": [
+            2,
+            3
+          ],
+          "start": 5.97,
+          "end": 7.779,
+          "nextStart": 7.779,
+          "sf": 179,
+          "ef": 233,
+          "words": [
+            {
+              "w": "agar",
+              "globalIndex": 13,
+              "localIndex": 0,
+              "start": 6,
+              "end": 6.335,
+              "sf": 180,
+              "ef": 190
+            },
+            {
+              "w": "tersedia",
+              "globalIndex": 14,
+              "localIndex": 1,
+              "start": 6.373,
+              "end": 6.825,
+              "sf": 191,
+              "ef": 205
+            },
+            {
+              "w": "susu",
+              "globalIndex": 15,
+              "localIndex": 2,
+              "start": 6.875,
+              "end": 7.211,
+              "sf": 206,
+              "ef": 216
+            },
+            {
+              "w": "segar,",
+              "globalIndex": 16,
+              "localIndex": 3,
+              "start": 7.248,
+              "end": 7.753,
+              "sf": 217,
+              "ef": 233
+            }
+          ]
+        },
+        {
+          "id": "y5-c6",
+          "text": "yang dihangatkan dengan batu panas.",
+          "w0": 17,
+          "w1": 21,
+          "hi": [
+            3,
+            4
+          ],
+          "start": 7.779,
+          "end": 10.086,
+          "nextStart": 10.086,
+          "sf": 233,
+          "ef": 302,
+          "words": [
+            {
+              "w": "yang",
+              "globalIndex": 17,
+              "localIndex": 0,
+              "start": 7.809,
+              "end": 8.028,
+              "sf": 234,
+              "ef": 241
+            },
+            {
+              "w": "dihangatkan",
+              "globalIndex": 18,
+              "localIndex": 1,
+              "start": 8.053,
+              "end": 8.621,
+              "sf": 242,
+              "ef": 259
+            },
+            {
+              "w": "dengan",
+              "globalIndex": 19,
+              "localIndex": 2,
+              "start": 8.684,
+              "end": 9.02,
+              "sf": 261,
+              "ef": 271
+            },
+            {
+              "w": "batu",
+              "globalIndex": 20,
+              "localIndex": 3,
+              "start": 9.057,
+              "end": 9.393,
+              "sf": 272,
+              "ef": 282
+            },
+            {
+              "w": "panas.",
+              "globalIndex": 21,
+              "localIndex": 4,
+              "start": 9.43,
+              "end": 10.047,
+              "sf": 283,
+              "ef": 301
+            }
+          ]
+        },
+        {
+          "id": "y5-c7",
+          "text": "Sebelum fajar, kawanan itu digiring",
+          "w0": 22,
+          "w1": 26,
+          "hi": [
+            0,
+            1
+          ],
+          "start": 10.086,
+          "end": 12.526,
+          "nextStart": 12.526,
+          "sf": 303,
+          "ef": 375,
+          "words": [
+            {
+              "w": "Sebelum",
+              "globalIndex": 22,
+              "localIndex": 0,
+              "start": 10.116,
+              "end": 10.568,
+              "sf": 303,
+              "ef": 317
+            },
+            {
+              "w": "fajar,",
+              "globalIndex": 23,
+              "localIndex": 1,
+              "start": 10.618,
+              "end": 11.123,
+              "sf": 319,
+              "ef": 334
+            },
+            {
+              "w": "kawanan",
+              "globalIndex": 24,
+              "localIndex": 2,
+              "start": 11.179,
+              "end": 11.631,
+              "sf": 335,
+              "ef": 349
+            },
+            {
+              "w": "itu",
+              "globalIndex": 25,
+              "localIndex": 3,
+              "start": 11.681,
+              "end": 12.017,
+              "sf": 350,
+              "ef": 361
+            },
+            {
+              "w": "digiring",
+              "globalIndex": 26,
+              "localIndex": 4,
+              "start": 12.054,
+              "end": 12.506,
+              "sf": 362,
+              "ef": 375
+            }
+          ]
+        },
+        {
+          "id": "y5-c8",
+          "text": "melewati jalur yang sama",
+          "w0": 27,
+          "w1": 30,
+          "hi": [
+            1,
+            3
+          ],
+          "start": 12.526,
+          "end": 14.148,
+          "nextStart": 14.148,
+          "sf": 376,
+          "ef": 424,
+          "words": [
+            {
+              "w": "melewati",
+              "globalIndex": 27,
+              "localIndex": 0,
+              "start": 12.556,
+              "end": 13.125,
+              "sf": 377,
+              "ef": 394
+            },
+            {
+              "w": "jalur",
+              "globalIndex": 28,
+              "localIndex": 1,
+              "start": 13.188,
+              "end": 13.523,
+              "sf": 396,
+              "ef": 406
+            },
+            {
+              "w": "yang",
+              "globalIndex": 29,
+              "localIndex": 2,
+              "start": 13.561,
+              "end": 13.78,
+              "sf": 407,
+              "ef": 413
+            },
+            {
+              "w": "sama",
+              "globalIndex": 30,
+              "localIndex": 3,
+              "start": 13.805,
+              "end": 14.14,
+              "sf": 414,
+              "ef": 424
+            }
+          ]
+        },
+        {
+          "id": "y5-c9",
+          "text": "sehingga jejak kaki di lereng",
+          "w0": 31,
+          "w1": 35,
+          "hi": [
+            1,
+            2
+          ],
+          "start": 14.148,
+          "end": 16.013,
+          "nextStart": 16.013,
+          "sf": 424,
+          "ef": 480,
+          "words": [
+            {
+              "w": "sehingga",
+              "globalIndex": 31,
+              "localIndex": 0,
+              "start": 14.178,
+              "end": 14.63,
+              "sf": 425,
+              "ef": 439
+            },
+            {
+              "w": "jejak",
+              "globalIndex": 32,
+              "localIndex": 1,
+              "start": 14.68,
+              "end": 15.016,
+              "sf": 440,
+              "ef": 450
+            },
+            {
+              "w": "kaki",
+              "globalIndex": 33,
+              "localIndex": 2,
+              "start": 15.053,
+              "end": 15.389,
+              "sf": 452,
+              "ef": 462
+            },
+            {
+              "w": "di",
+              "globalIndex": 34,
+              "localIndex": 3,
+              "start": 15.426,
+              "end": 15.645,
+              "sf": 463,
+              "ef": 469
+            },
+            {
+              "w": "lereng",
+              "globalIndex": 35,
+              "localIndex": 4,
+              "start": 15.67,
+              "end": 16.006,
+              "sf": 470,
+              "ef": 480
+            }
+          ]
+        },
+        {
+          "id": "y5-c10",
+          "text": "ikut tersamarkan.",
+          "w0": 36,
+          "w1": 37,
+          "hi": [
+            1
+          ],
+          "start": 16.013,
+          "end": 17.52,
+          "nextStart": 17.54,
+          "sf": 480,
+          "ef": 526,
+          "words": [
+            {
+              "w": "ikut",
+              "globalIndex": 36,
+              "localIndex": 0,
+              "start": 16.043,
+              "end": 16.379,
+              "sf": 481,
+              "ef": 491
+            },
+            {
+              "w": "tersamarkan.",
+              "globalIndex": 37,
+              "localIndex": 1,
+              "start": 16.416,
+              "end": 17.266,
+              "sf": 492,
+              "ef": 518
+            }
+          ]
+        }
+      ],
+      "beats": {
+        "amir": 23,
+        "night": 107,
+        "goats": 158,
+        "milk": 206,
+        "stones": 272,
+        "predawn": 319,
+        "samePath": 414,
+        "erase": 492
+      }
+    },
+    {
+      "id": "y6",
+      "index": 5,
+      "numeral": "VI",
+      "kicker": "BEKAL ASMA",
+      "chapter": "Satu ikat pinggang, dua fungsi",
+      "source": "HR. al-Bukhari no. 2979 & 3907",
+      "accent": "terra",
+      "file": "vo/y6.mp3",
+      "text": "Asma binti Abu Bakar menyiapkan bekal, tetapi tidak menemukan tali untuk wadah makanan dan kantong air. Abu Bakar memintanya membelah ikat pinggang menjadi dua: satu untuk kantong air, satu untuk wadah makanan. Ia pun dijuluki Dzatun Nithaqain, pemilik dua ikat pinggang.",
+      "audioDurationSec": 18.68,
+      "speechStartSec": 0.3,
+      "speechEndSec": 18.333,
+      "audioFrames": 561,
+      "startFrame": 2811,
+      "durationInFrames": 569,
+      "endFrame": 3380,
+      "startSec": 93.7,
+      "timestamp": "01:33",
+      "alignEngine": "syllable-fallback",
+      "words": [
+        {
+          "w": "Asma",
+          "start": 0.3,
+          "end": 0.638,
+          "sf": 9,
+          "ef": 19
+        },
+        {
+          "w": "binti",
+          "start": 0.676,
+          "end": 1.015,
+          "sf": 20,
+          "ef": 30
+        },
+        {
+          "w": "Abu",
+          "start": 1.052,
+          "end": 1.391,
+          "sf": 32,
+          "ef": 42
+        },
+        {
+          "w": "Bakar",
+          "start": 1.428,
+          "end": 1.767,
+          "sf": 43,
+          "ef": 53
+        },
+        {
+          "w": "menyiapkan",
+          "start": 1.804,
+          "end": 2.26,
+          "sf": 54,
+          "ef": 68
+        },
+        {
+          "w": "bekal,",
+          "start": 2.311,
+          "end": 2.819,
+          "sf": 69,
+          "ef": 85
+        },
+        {
+          "w": "tetapi",
+          "start": 2.876,
+          "end": 3.332,
+          "sf": 86,
+          "ef": 100
+        },
+        {
+          "w": "tidak",
+          "start": 3.382,
+          "end": 3.721,
+          "sf": 101,
+          "ef": 112
+        },
+        {
+          "w": "menemukan",
+          "start": 3.758,
+          "end": 4.331,
+          "sf": 113,
+          "ef": 130
+        },
+        {
+          "w": "tali",
+          "start": 4.395,
+          "end": 4.733,
+          "sf": 132,
+          "ef": 142
+        },
+        {
+          "w": "untuk",
+          "start": 4.771,
+          "end": 5.109,
+          "sf": 143,
+          "ef": 153
+        },
+        {
+          "w": "wadah",
+          "start": 5.147,
+          "end": 5.486,
+          "sf": 154,
+          "ef": 165
+        },
+        {
+          "w": "makanan",
+          "start": 5.523,
+          "end": 5.979,
+          "sf": 166,
+          "ef": 179
+        },
+        {
+          "w": "dan",
+          "start": 6.029,
+          "end": 6.251,
+          "sf": 181,
+          "ef": 188
+        },
+        {
+          "w": "kantong",
+          "start": 6.275,
+          "end": 6.614,
+          "sf": 188,
+          "ef": 198
+        },
+        {
+          "w": "air.",
+          "start": 6.651,
+          "end": 7.156,
+          "sf": 200,
+          "ef": 215
+        },
+        {
+          "w": "Abu",
+          "start": 7.212,
+          "end": 7.551,
+          "sf": 216,
+          "ef": 227
+        },
+        {
+          "w": "Bakar",
+          "start": 7.588,
+          "end": 7.927,
+          "sf": 228,
+          "ef": 238
+        },
+        {
+          "w": "memintanya",
+          "start": 7.964,
+          "end": 8.537,
+          "sf": 239,
+          "ef": 256
+        },
+        {
+          "w": "membelah",
+          "start": 8.601,
+          "end": 9.057,
+          "sf": 258,
+          "ef": 272
+        },
+        {
+          "w": "ikat",
+          "start": 9.107,
+          "end": 9.446,
+          "sf": 273,
+          "ef": 283
+        },
+        {
+          "w": "pinggang",
+          "start": 9.484,
+          "end": 9.822,
+          "sf": 285,
+          "ef": 295
+        },
+        {
+          "w": "menjadi",
+          "start": 9.86,
+          "end": 10.315,
+          "sf": 296,
+          "ef": 309
+        },
+        {
+          "w": "dua:",
+          "start": 10.366,
+          "end": 10.757,
+          "sf": 311,
+          "ef": 323
+        },
+        {
+          "w": "satu",
+          "start": 10.801,
+          "end": 11.139,
+          "sf": 324,
+          "ef": 334
+        },
+        {
+          "w": "untuk",
+          "start": 11.177,
+          "end": 11.515,
+          "sf": 335,
+          "ef": 345
+        },
+        {
+          "w": "kantong",
+          "start": 11.553,
+          "end": 11.892,
+          "sf": 347,
+          "ef": 357
+        },
+        {
+          "w": "air,",
+          "start": 11.929,
+          "end": 12.321,
+          "sf": 358,
+          "ef": 370
+        },
+        {
+          "w": "satu",
+          "start": 12.364,
+          "end": 12.702,
+          "sf": 371,
+          "ef": 381
+        },
+        {
+          "w": "untuk",
+          "start": 12.74,
+          "end": 13.079,
+          "sf": 382,
+          "ef": 392
+        },
+        {
+          "w": "wadah",
+          "start": 13.116,
+          "end": 13.455,
+          "sf": 393,
+          "ef": 404
+        },
+        {
+          "w": "makanan.",
+          "start": 13.492,
+          "end": 14.232,
+          "sf": 405,
+          "ef": 427
+        },
+        {
+          "w": "Ia",
+          "start": 14.314,
+          "end": 14.535,
+          "sf": 429,
+          "ef": 436
+        },
+        {
+          "w": "pun",
+          "start": 14.56,
+          "end": 14.781,
+          "sf": 437,
+          "ef": 443
+        },
+        {
+          "w": "dijuluki",
+          "start": 14.805,
+          "end": 15.378,
+          "sf": 444,
+          "ef": 461
+        },
+        {
+          "w": "Dzatun",
+          "start": 15.442,
+          "end": 15.78,
+          "sf": 463,
+          "ef": 473
+        },
+        {
+          "w": "Nithaqain,",
+          "start": 15.818,
+          "end": 16.444,
+          "sf": 475,
+          "ef": 493
+        },
+        {
+          "w": "pemilik",
+          "start": 16.514,
+          "end": 16.969,
+          "sf": 495,
+          "ef": 509
+        },
+        {
+          "w": "dua",
+          "start": 17.02,
+          "end": 17.241,
+          "sf": 511,
+          "ef": 517
+        },
+        {
+          "w": "ikat",
+          "start": 17.266,
+          "end": 17.604,
+          "sf": 518,
+          "ef": 528
+        },
+        {
+          "w": "pinggang.",
+          "start": 17.642,
+          "end": 18.264,
+          "sf": 529,
+          "ef": 548
+        }
+      ],
+      "cues": [
+        {
+          "id": "y6-c1",
+          "text": "Asma binti Abu Bakar menyiapkan bekal,",
+          "w0": 0,
+          "w1": 5,
+          "hi": [
+            0,
+            5
+          ],
+          "start": 0.27,
+          "end": 2.846,
+          "nextStart": 2.846,
+          "sf": 8,
+          "ef": 85,
+          "words": [
+            {
+              "w": "Asma",
+              "globalIndex": 0,
+              "localIndex": 0,
+              "start": 0.3,
+              "end": 0.638,
+              "sf": 9,
+              "ef": 19
+            },
+            {
+              "w": "binti",
+              "globalIndex": 1,
+              "localIndex": 1,
+              "start": 0.676,
+              "end": 1.015,
+              "sf": 20,
+              "ef": 30
+            },
+            {
+              "w": "Abu",
+              "globalIndex": 2,
+              "localIndex": 2,
+              "start": 1.052,
+              "end": 1.391,
+              "sf": 32,
+              "ef": 42
+            },
+            {
+              "w": "Bakar",
+              "globalIndex": 3,
+              "localIndex": 3,
+              "start": 1.428,
+              "end": 1.767,
+              "sf": 43,
+              "ef": 53
+            },
+            {
+              "w": "menyiapkan",
+              "globalIndex": 4,
+              "localIndex": 4,
+              "start": 1.804,
+              "end": 2.26,
+              "sf": 54,
+              "ef": 68
+            },
+            {
+              "w": "bekal,",
+              "globalIndex": 5,
+              "localIndex": 5,
+              "start": 2.311,
+              "end": 2.819,
+              "sf": 69,
+              "ef": 85
+            }
+          ]
+        },
+        {
+          "id": "y6-c2",
+          "text": "tetapi tidak menemukan tali",
+          "w0": 6,
+          "w1": 9,
+          "hi": [
+            1,
+            3
+          ],
+          "start": 2.846,
+          "end": 4.741,
+          "nextStart": 4.741,
+          "sf": 85,
+          "ef": 142,
+          "words": [
+            {
+              "w": "tetapi",
+              "globalIndex": 6,
+              "localIndex": 0,
+              "start": 2.876,
+              "end": 3.332,
+              "sf": 86,
+              "ef": 100
+            },
+            {
+              "w": "tidak",
+              "globalIndex": 7,
+              "localIndex": 1,
+              "start": 3.382,
+              "end": 3.721,
+              "sf": 101,
+              "ef": 112
+            },
+            {
+              "w": "menemukan",
+              "globalIndex": 8,
+              "localIndex": 2,
+              "start": 3.758,
+              "end": 4.331,
+              "sf": 113,
+              "ef": 130
+            },
+            {
+              "w": "tali",
+              "globalIndex": 9,
+              "localIndex": 3,
+              "start": 4.395,
+              "end": 4.733,
+              "sf": 132,
+              "ef": 142
+            }
+          ]
+        },
+        {
+          "id": "y6-c3",
+          "text": "untuk wadah makanan dan kantong air.",
+          "w0": 10,
+          "w1": 15,
+          "hi": [
+            2,
+            5
+          ],
+          "start": 4.741,
+          "end": 7.182,
+          "nextStart": 7.182,
+          "sf": 142,
+          "ef": 215,
+          "words": [
+            {
+              "w": "untuk",
+              "globalIndex": 10,
+              "localIndex": 0,
+              "start": 4.771,
+              "end": 5.109,
+              "sf": 143,
+              "ef": 153
+            },
+            {
+              "w": "wadah",
+              "globalIndex": 11,
+              "localIndex": 1,
+              "start": 5.147,
+              "end": 5.486,
+              "sf": 154,
+              "ef": 165
+            },
+            {
+              "w": "makanan",
+              "globalIndex": 12,
+              "localIndex": 2,
+              "start": 5.523,
+              "end": 5.979,
+              "sf": 166,
+              "ef": 179
+            },
+            {
+              "w": "dan",
+              "globalIndex": 13,
+              "localIndex": 3,
+              "start": 6.029,
+              "end": 6.251,
+              "sf": 181,
+              "ef": 188
+            },
+            {
+              "w": "kantong",
+              "globalIndex": 14,
+              "localIndex": 4,
+              "start": 6.275,
+              "end": 6.614,
+              "sf": 188,
+              "ef": 198
+            },
+            {
+              "w": "air.",
+              "globalIndex": 15,
+              "localIndex": 5,
+              "start": 6.651,
+              "end": 7.156,
+              "sf": 200,
+              "ef": 215
+            }
+          ]
+        },
+        {
+          "id": "y6-c4",
+          "text": "Abu Bakar memintanya",
+          "w0": 16,
+          "w1": 18,
+          "hi": [
+            0,
+            1
+          ],
+          "start": 7.182,
+          "end": 8.571,
+          "nextStart": 8.571,
+          "sf": 215,
+          "ef": 257,
+          "words": [
+            {
+              "w": "Abu",
+              "globalIndex": 16,
+              "localIndex": 0,
+              "start": 7.212,
+              "end": 7.551,
+              "sf": 216,
+              "ef": 227
+            },
+            {
+              "w": "Bakar",
+              "globalIndex": 17,
+              "localIndex": 1,
+              "start": 7.588,
+              "end": 7.927,
+              "sf": 228,
+              "ef": 238
+            },
+            {
+              "w": "memintanya",
+              "globalIndex": 18,
+              "localIndex": 2,
+              "start": 7.964,
+              "end": 8.537,
+              "sf": 239,
+              "ef": 256
+            }
+          ]
+        },
+        {
+          "id": "y6-c5",
+          "text": "membelah ikat pinggang menjadi dua:",
+          "w0": 19,
+          "w1": 23,
+          "hi": [
+            0,
+            4
+          ],
+          "start": 8.571,
+          "end": 10.771,
+          "nextStart": 10.771,
+          "sf": 257,
+          "ef": 323,
+          "words": [
+            {
+              "w": "membelah",
+              "globalIndex": 19,
+              "localIndex": 0,
+              "start": 8.601,
+              "end": 9.057,
+              "sf": 258,
+              "ef": 272
+            },
+            {
+              "w": "ikat",
+              "globalIndex": 20,
+              "localIndex": 1,
+              "start": 9.107,
+              "end": 9.446,
+              "sf": 273,
+              "ef": 283
+            },
+            {
+              "w": "pinggang",
+              "globalIndex": 21,
+              "localIndex": 2,
+              "start": 9.484,
+              "end": 9.822,
+              "sf": 285,
+              "ef": 295
+            },
+            {
+              "w": "menjadi",
+              "globalIndex": 22,
+              "localIndex": 3,
+              "start": 9.86,
+              "end": 10.315,
+              "sf": 296,
+              "ef": 309
+            },
+            {
+              "w": "dua:",
+              "globalIndex": 23,
+              "localIndex": 4,
+              "start": 10.366,
+              "end": 10.757,
+              "sf": 311,
+              "ef": 323
+            }
+          ]
+        },
+        {
+          "id": "y6-c6",
+          "text": "satu untuk kantong air,",
+          "w0": 24,
+          "w1": 27,
+          "hi": [
+            2,
+            3
+          ],
+          "start": 10.771,
+          "end": 12.334,
+          "nextStart": 12.334,
+          "sf": 323,
+          "ef": 369,
+          "words": [
+            {
+              "w": "satu",
+              "globalIndex": 24,
+              "localIndex": 0,
+              "start": 10.801,
+              "end": 11.139,
+              "sf": 324,
+              "ef": 334
+            },
+            {
+              "w": "untuk",
+              "globalIndex": 25,
+              "localIndex": 1,
+              "start": 11.177,
+              "end": 11.515,
+              "sf": 335,
+              "ef": 345
+            },
+            {
+              "w": "kantong",
+              "globalIndex": 26,
+              "localIndex": 2,
+              "start": 11.553,
+              "end": 11.892,
+              "sf": 347,
+              "ef": 357
+            },
+            {
+              "w": "air,",
+              "globalIndex": 27,
+              "localIndex": 3,
+              "start": 11.929,
+              "end": 12.321,
+              "sf": 358,
+              "ef": 370
+            }
+          ]
+        },
+        {
+          "id": "y6-c7",
+          "text": "satu untuk wadah makanan.",
+          "w0": 28,
+          "w1": 31,
+          "hi": [
+            2,
+            3
+          ],
+          "start": 12.334,
+          "end": 14.284,
+          "nextStart": 14.284,
+          "sf": 370,
+          "ef": 428,
+          "words": [
+            {
+              "w": "satu",
+              "globalIndex": 28,
+              "localIndex": 0,
+              "start": 12.364,
+              "end": 12.702,
+              "sf": 371,
+              "ef": 381
+            },
+            {
+              "w": "untuk",
+              "globalIndex": 29,
+              "localIndex": 1,
+              "start": 12.74,
+              "end": 13.079,
+              "sf": 382,
+              "ef": 392
+            },
+            {
+              "w": "wadah",
+              "globalIndex": 30,
+              "localIndex": 2,
+              "start": 13.116,
+              "end": 13.455,
+              "sf": 393,
+              "ef": 404
+            },
+            {
+              "w": "makanan.",
+              "globalIndex": 31,
+              "localIndex": 3,
+              "start": 13.492,
+              "end": 14.232,
+              "sf": 405,
+              "ef": 427
+            }
+          ]
+        },
+        {
+          "id": "y6-c8",
+          "text": "Ia pun dijuluki Dzatun Nithaqain,",
+          "w0": 32,
+          "w1": 36,
+          "hi": [
+            3,
+            4
+          ],
+          "start": 14.284,
+          "end": 16.484,
+          "nextStart": 16.484,
+          "sf": 429,
+          "ef": 494,
+          "words": [
+            {
+              "w": "Ia",
+              "globalIndex": 32,
+              "localIndex": 0,
+              "start": 14.314,
+              "end": 14.535,
+              "sf": 429,
+              "ef": 436
+            },
+            {
+              "w": "pun",
+              "globalIndex": 33,
+              "localIndex": 1,
+              "start": 14.56,
+              "end": 14.781,
+              "sf": 437,
+              "ef": 443
+            },
+            {
+              "w": "dijuluki",
+              "globalIndex": 34,
+              "localIndex": 2,
+              "start": 14.805,
+              "end": 15.378,
+              "sf": 444,
+              "ef": 461
+            },
+            {
+              "w": "Dzatun",
+              "globalIndex": 35,
+              "localIndex": 3,
+              "start": 15.442,
+              "end": 15.78,
+              "sf": 463,
+              "ef": 473
+            },
+            {
+              "w": "Nithaqain,",
+              "globalIndex": 36,
+              "localIndex": 4,
+              "start": 15.818,
+              "end": 16.444,
+              "sf": 475,
+              "ef": 493
+            }
+          ]
+        },
+        {
+          "id": "y6-c9",
+          "text": "pemilik dua ikat pinggang.",
+          "w0": 37,
+          "w1": 40,
+          "hi": [
+            1,
+            2,
+            3
+          ],
+          "start": 16.484,
+          "end": 18.493,
+          "nextStart": 18.513,
+          "sf": 495,
+          "ef": 555,
+          "words": [
+            {
+              "w": "pemilik",
+              "globalIndex": 37,
+              "localIndex": 0,
+              "start": 16.514,
+              "end": 16.969,
+              "sf": 495,
+              "ef": 509
+            },
+            {
+              "w": "dua",
+              "globalIndex": 38,
+              "localIndex": 1,
+              "start": 17.02,
+              "end": 17.241,
+              "sf": 511,
+              "ef": 517
+            },
+            {
+              "w": "ikat",
+              "globalIndex": 39,
+              "localIndex": 2,
+              "start": 17.266,
+              "end": 17.604,
+              "sf": 518,
+              "ef": 528
+            },
+            {
+              "w": "pinggang.",
+              "globalIndex": 40,
+              "localIndex": 3,
+              "start": 17.642,
+              "end": 18.264,
+              "sf": 529,
+              "ef": 548
+            }
+          ]
+        }
+      ],
+      "beats": {
+        "asma": 9,
+        "noRope": 132,
+        "split": 258,
+        "water": 200,
+        "food": 166,
+        "title": 475
+      }
+    },
+    {
+      "id": "y7",
+      "index": 6,
+      "numeral": "VII",
+      "kicker": "AHLI JALUR PESISIR",
+      "chapter": "Abdullah bin Uraiqit",
+      "source": "HR. al-Bukhari no. 2264 & 3905",
+      "accent": "verdigris",
+      "file": "vo/y7.mp3",
+      "text": "Selanjutnya diupahlah Abdullah bin Uraiqit dari Bani Dail, penunjuk jalan ahli yang menguasai medan meski saat itu belum beriman. Dua unta dipercayakan kepadanya untuk dibawa ke gua setelah tiga malam. Ia menepati janji, lalu memandu rombongan menyusuri pesisir, menjauhi jalur kafilah biasa.",
+      "audioDurationSec": 20.4,
+      "speechStartSec": 0.258,
+      "speechEndSec": 20.168,
+      "audioFrames": 612,
+      "startFrame": 3390,
+      "durationInFrames": 620,
+      "endFrame": 4010,
+      "startSec": 113,
+      "timestamp": "01:53",
+      "alignEngine": "syllable-fallback",
+      "words": [
+        {
+          "w": "Selanjutnya",
+          "start": 0.258,
+          "end": 0.846,
+          "sf": 8,
+          "ef": 25
+        },
+        {
+          "w": "diupahlah",
+          "start": 0.912,
+          "end": 1.379,
+          "sf": 27,
+          "ef": 41
+        },
+        {
+          "w": "Abdullah",
+          "start": 1.431,
+          "end": 1.899,
+          "sf": 43,
+          "ef": 57
+        },
+        {
+          "w": "bin",
+          "start": 1.951,
+          "end": 2.178,
+          "sf": 59,
+          "ef": 65
+        },
+        {
+          "w": "Uraiqit",
+          "start": 2.204,
+          "end": 2.672,
+          "sf": 66,
+          "ef": 80
+        },
+        {
+          "w": "dari",
+          "start": 2.724,
+          "end": 3.071,
+          "sf": 82,
+          "ef": 92
+        },
+        {
+          "w": "Bani",
+          "start": 3.11,
+          "end": 3.457,
+          "sf": 93,
+          "ef": 104
+        },
+        {
+          "w": "Dail,",
+          "start": 3.496,
+          "end": 3.898,
+          "sf": 105,
+          "ef": 117
+        },
+        {
+          "w": "penunjuk",
+          "start": 3.942,
+          "end": 4.41,
+          "sf": 118,
+          "ef": 132
+        },
+        {
+          "w": "jalan",
+          "start": 4.462,
+          "end": 4.81,
+          "sf": 134,
+          "ef": 144
+        },
+        {
+          "w": "ahli",
+          "start": 4.848,
+          "end": 5.196,
+          "sf": 145,
+          "ef": 156
+        },
+        {
+          "w": "yang",
+          "start": 5.234,
+          "end": 5.462,
+          "sf": 157,
+          "ef": 164
+        },
+        {
+          "w": "menguasai",
+          "start": 5.487,
+          "end": 5.955,
+          "sf": 165,
+          "ef": 179
+        },
+        {
+          "w": "medan",
+          "start": 6.007,
+          "end": 6.354,
+          "sf": 180,
+          "ef": 191
+        },
+        {
+          "w": "meski",
+          "start": 6.393,
+          "end": 6.74,
+          "sf": 192,
+          "ef": 202
+        },
+        {
+          "w": "saat",
+          "start": 6.779,
+          "end": 7.006,
+          "sf": 203,
+          "ef": 210
+        },
+        {
+          "w": "itu",
+          "start": 7.031,
+          "end": 7.379,
+          "sf": 211,
+          "ef": 221
+        },
+        {
+          "w": "belum",
+          "start": 7.417,
+          "end": 7.765,
+          "sf": 223,
+          "ef": 233
+        },
+        {
+          "w": "beriman.",
+          "start": 7.804,
+          "end": 8.563,
+          "sf": 234,
+          "ef": 257
+        },
+        {
+          "w": "Dua",
+          "start": 8.647,
+          "end": 8.874,
+          "sf": 259,
+          "ef": 266
+        },
+        {
+          "w": "unta",
+          "start": 8.899,
+          "end": 9.247,
+          "sf": 267,
+          "ef": 277
+        },
+        {
+          "w": "dipercayakan",
+          "start": 9.285,
+          "end": 9.994,
+          "sf": 279,
+          "ef": 300
+        },
+        {
+          "w": "kepadanya",
+          "start": 10.073,
+          "end": 10.661,
+          "sf": 302,
+          "ef": 320
+        },
+        {
+          "w": "untuk",
+          "start": 10.726,
+          "end": 11.074,
+          "sf": 322,
+          "ef": 332
+        },
+        {
+          "w": "dibawa",
+          "start": 11.113,
+          "end": 11.58,
+          "sf": 333,
+          "ef": 347
+        },
+        {
+          "w": "ke",
+          "start": 11.632,
+          "end": 11.86,
+          "sf": 349,
+          "ef": 356
+        },
+        {
+          "w": "gua",
+          "start": 11.885,
+          "end": 12.112,
+          "sf": 357,
+          "ef": 363
+        },
+        {
+          "w": "setelah",
+          "start": 12.137,
+          "end": 12.605,
+          "sf": 364,
+          "ef": 378
+        },
+        {
+          "w": "tiga",
+          "start": 12.657,
+          "end": 13.004,
+          "sf": 380,
+          "ef": 390
+        },
+        {
+          "w": "malam.",
+          "start": 13.043,
+          "end": 13.682,
+          "sf": 391,
+          "ef": 410
+        },
+        {
+          "w": "Ia",
+          "start": 13.753,
+          "end": 13.98,
+          "sf": 413,
+          "ef": 419
+        },
+        {
+          "w": "menepati",
+          "start": 14.005,
+          "end": 14.593,
+          "sf": 420,
+          "ef": 438
+        },
+        {
+          "w": "janji,",
+          "start": 14.659,
+          "end": 15.181,
+          "sf": 440,
+          "ef": 455
+        },
+        {
+          "w": "lalu",
+          "start": 15.239,
+          "end": 15.587,
+          "sf": 457,
+          "ef": 468
+        },
+        {
+          "w": "memandu",
+          "start": 15.625,
+          "end": 16.093,
+          "sf": 469,
+          "ef": 483
+        },
+        {
+          "w": "rombongan",
+          "start": 16.145,
+          "end": 16.613,
+          "sf": 484,
+          "ef": 498
+        },
+        {
+          "w": "menyusuri",
+          "start": 16.665,
+          "end": 17.253,
+          "sf": 500,
+          "ef": 518
+        },
+        {
+          "w": "pesisir,",
+          "start": 17.318,
+          "end": 17.961,
+          "sf": 520,
+          "ef": 539
+        },
+        {
+          "w": "menjauhi",
+          "start": 18.032,
+          "end": 18.5,
+          "sf": 541,
+          "ef": 555
+        },
+        {
+          "w": "jalur",
+          "start": 18.552,
+          "end": 18.9,
+          "sf": 557,
+          "ef": 567
+        },
+        {
+          "w": "kafilah",
+          "start": 18.938,
+          "end": 19.406,
+          "sf": 568,
+          "ef": 582
+        },
+        {
+          "w": "biasa.",
+          "start": 19.458,
+          "end": 20.097,
+          "sf": 584,
+          "ef": 603
+        }
+      ],
+      "cues": [
+        {
+          "id": "y7-c1",
+          "text": "Selanjutnya diupahlah Abdullah bin Uraiqit",
+          "w0": 0,
+          "w1": 4,
+          "hi": [
+            1,
+            4
+          ],
+          "start": 0.228,
+          "end": 2.694,
+          "nextStart": 2.694,
+          "sf": 7,
+          "ef": 80,
+          "words": [
+            {
+              "w": "Selanjutnya",
+              "globalIndex": 0,
+              "localIndex": 0,
+              "start": 0.258,
+              "end": 0.846,
+              "sf": 8,
+              "ef": 25
+            },
+            {
+              "w": "diupahlah",
+              "globalIndex": 1,
+              "localIndex": 1,
+              "start": 0.912,
+              "end": 1.379,
+              "sf": 27,
+              "ef": 41
+            },
+            {
+              "w": "Abdullah",
+              "globalIndex": 2,
+              "localIndex": 2,
+              "start": 1.431,
+              "end": 1.899,
+              "sf": 43,
+              "ef": 57
+            },
+            {
+              "w": "bin",
+              "globalIndex": 3,
+              "localIndex": 3,
+              "start": 1.951,
+              "end": 2.178,
+              "sf": 59,
+              "ef": 65
+            },
+            {
+              "w": "Uraiqit",
+              "globalIndex": 4,
+              "localIndex": 4,
+              "start": 2.204,
+              "end": 2.672,
+              "sf": 66,
+              "ef": 80
+            }
+          ]
+        },
+        {
+          "id": "y7-c2",
+          "text": "dari Bani Dail,",
+          "w0": 5,
+          "w1": 7,
+          "hi": [
+            1,
+            2
+          ],
+          "start": 2.694,
+          "end": 3.912,
+          "nextStart": 3.912,
+          "sf": 81,
+          "ef": 117,
+          "words": [
+            {
+              "w": "dari",
+              "globalIndex": 5,
+              "localIndex": 0,
+              "start": 2.724,
+              "end": 3.071,
+              "sf": 82,
+              "ef": 92
+            },
+            {
+              "w": "Bani",
+              "globalIndex": 6,
+              "localIndex": 1,
+              "start": 3.11,
+              "end": 3.457,
+              "sf": 93,
+              "ef": 104
+            },
+            {
+              "w": "Dail,",
+              "globalIndex": 7,
+              "localIndex": 2,
+              "start": 3.496,
+              "end": 3.898,
+              "sf": 105,
+              "ef": 117
+            }
+          ]
+        },
+        {
+          "id": "y7-c3",
+          "text": "penunjuk jalan ahli yang menguasai medan",
+          "w0": 8,
+          "w1": 13,
+          "hi": [
+            2,
+            5
+          ],
+          "start": 3.912,
+          "end": 6.363,
+          "nextStart": 6.363,
+          "sf": 117,
+          "ef": 190,
+          "words": [
+            {
+              "w": "penunjuk",
+              "globalIndex": 8,
+              "localIndex": 0,
+              "start": 3.942,
+              "end": 4.41,
+              "sf": 118,
+              "ef": 132
+            },
+            {
+              "w": "jalan",
+              "globalIndex": 9,
+              "localIndex": 1,
+              "start": 4.462,
+              "end": 4.81,
+              "sf": 134,
+              "ef": 144
+            },
+            {
+              "w": "ahli",
+              "globalIndex": 10,
+              "localIndex": 2,
+              "start": 4.848,
+              "end": 5.196,
+              "sf": 145,
+              "ef": 156
+            },
+            {
+              "w": "yang",
+              "globalIndex": 11,
+              "localIndex": 3,
+              "start": 5.234,
+              "end": 5.462,
+              "sf": 157,
+              "ef": 164
+            },
+            {
+              "w": "menguasai",
+              "globalIndex": 12,
+              "localIndex": 4,
+              "start": 5.487,
+              "end": 5.955,
+              "sf": 165,
+              "ef": 179
+            },
+            {
+              "w": "medan",
+              "globalIndex": 13,
+              "localIndex": 5,
+              "start": 6.007,
+              "end": 6.354,
+              "sf": 180,
+              "ef": 191
+            }
+          ]
+        },
+        {
+          "id": "y7-c4",
+          "text": "meski saat itu belum beriman.",
+          "w0": 14,
+          "w1": 18,
+          "hi": [
+            3,
+            4
+          ],
+          "start": 6.363,
+          "end": 8.617,
+          "nextStart": 8.617,
+          "sf": 191,
+          "ef": 258,
+          "words": [
+            {
+              "w": "meski",
+              "globalIndex": 14,
+              "localIndex": 0,
+              "start": 6.393,
+              "end": 6.74,
+              "sf": 192,
+              "ef": 202
+            },
+            {
+              "w": "saat",
+              "globalIndex": 15,
+              "localIndex": 1,
+              "start": 6.779,
+              "end": 7.006,
+              "sf": 203,
+              "ef": 210
+            },
+            {
+              "w": "itu",
+              "globalIndex": 16,
+              "localIndex": 2,
+              "start": 7.031,
+              "end": 7.379,
+              "sf": 211,
+              "ef": 221
+            },
+            {
+              "w": "belum",
+              "globalIndex": 17,
+              "localIndex": 3,
+              "start": 7.417,
+              "end": 7.765,
+              "sf": 223,
+              "ef": 233
+            },
+            {
+              "w": "beriman.",
+              "globalIndex": 18,
+              "localIndex": 4,
+              "start": 7.804,
+              "end": 8.563,
+              "sf": 234,
+              "ef": 257
+            }
+          ]
+        },
+        {
+          "id": "y7-c5",
+          "text": "Dua unta dipercayakan kepadanya",
+          "w0": 19,
+          "w1": 22,
+          "hi": [
+            2
+          ],
+          "start": 8.617,
+          "end": 10.696,
+          "nextStart": 10.696,
+          "sf": 259,
+          "ef": 320,
+          "words": [
+            {
+              "w": "Dua",
+              "globalIndex": 19,
+              "localIndex": 0,
+              "start": 8.647,
+              "end": 8.874,
+              "sf": 259,
+              "ef": 266
+            },
+            {
+              "w": "unta",
+              "globalIndex": 20,
+              "localIndex": 1,
+              "start": 8.899,
+              "end": 9.247,
+              "sf": 267,
+              "ef": 277
+            },
+            {
+              "w": "dipercayakan",
+              "globalIndex": 21,
+              "localIndex": 2,
+              "start": 9.285,
+              "end": 9.994,
+              "sf": 279,
+              "ef": 300
+            },
+            {
+              "w": "kepadanya",
+              "globalIndex": 22,
+              "localIndex": 3,
+              "start": 10.073,
+              "end": 10.661,
+              "sf": 302,
+              "ef": 320
+            }
+          ]
+        },
+        {
+          "id": "y7-c6",
+          "text": "untuk dibawa ke gua",
+          "w0": 23,
+          "w1": 26,
+          "hi": [
+            3
+          ],
+          "start": 10.696,
+          "end": 12.107,
+          "nextStart": 12.107,
+          "sf": 321,
+          "ef": 363,
+          "words": [
+            {
+              "w": "untuk",
+              "globalIndex": 23,
+              "localIndex": 0,
+              "start": 10.726,
+              "end": 11.074,
+              "sf": 322,
+              "ef": 332
+            },
+            {
+              "w": "dibawa",
+              "globalIndex": 24,
+              "localIndex": 1,
+              "start": 11.113,
+              "end": 11.58,
+              "sf": 333,
+              "ef": 347
+            },
+            {
+              "w": "ke",
+              "globalIndex": 25,
+              "localIndex": 2,
+              "start": 11.632,
+              "end": 11.86,
+              "sf": 349,
+              "ef": 356
+            },
+            {
+              "w": "gua",
+              "globalIndex": 26,
+              "localIndex": 3,
+              "start": 11.885,
+              "end": 12.112,
+              "sf": 357,
+              "ef": 363
+            }
+          ]
+        },
+        {
+          "id": "y7-c7",
+          "text": "setelah tiga malam.",
+          "w0": 27,
+          "w1": 29,
+          "hi": [
+            1,
+            2
+          ],
+          "start": 12.107,
+          "end": 13.723,
+          "nextStart": 13.723,
+          "sf": 363,
+          "ef": 411,
+          "words": [
+            {
+              "w": "setelah",
+              "globalIndex": 27,
+              "localIndex": 0,
+              "start": 12.137,
+              "end": 12.605,
+              "sf": 364,
+              "ef": 378
+            },
+            {
+              "w": "tiga",
+              "globalIndex": 28,
+              "localIndex": 1,
+              "start": 12.657,
+              "end": 13.004,
+              "sf": 380,
+              "ef": 390
+            },
+            {
+              "w": "malam.",
+              "globalIndex": 29,
+              "localIndex": 2,
+              "start": 13.043,
+              "end": 13.682,
+              "sf": 391,
+              "ef": 410
+            }
+          ]
+        },
+        {
+          "id": "y7-c8",
+          "text": "Ia menepati janji,",
+          "w0": 30,
+          "w1": 32,
+          "hi": [
+            1,
+            2
+          ],
+          "start": 13.723,
+          "end": 15.209,
+          "nextStart": 15.209,
+          "sf": 412,
+          "ef": 456,
+          "words": [
+            {
+              "w": "Ia",
+              "globalIndex": 30,
+              "localIndex": 0,
+              "start": 13.753,
+              "end": 13.98,
+              "sf": 413,
+              "ef": 419
+            },
+            {
+              "w": "menepati",
+              "globalIndex": 31,
+              "localIndex": 1,
+              "start": 14.005,
+              "end": 14.593,
+              "sf": 420,
+              "ef": 438
+            },
+            {
+              "w": "janji,",
+              "globalIndex": 32,
+              "localIndex": 2,
+              "start": 14.659,
+              "end": 15.181,
+              "sf": 440,
+              "ef": 455
+            }
+          ]
+        },
+        {
+          "id": "y7-c9",
+          "text": "lalu memandu rombongan menyusuri pesisir,",
+          "w0": 33,
+          "w1": 37,
+          "hi": [
+            4
+          ],
+          "start": 15.209,
+          "end": 18.002,
+          "nextStart": 18.002,
+          "sf": 456,
+          "ef": 539,
+          "words": [
+            {
+              "w": "lalu",
+              "globalIndex": 33,
+              "localIndex": 0,
+              "start": 15.239,
+              "end": 15.587,
+              "sf": 457,
+              "ef": 468
+            },
+            {
+              "w": "memandu",
+              "globalIndex": 34,
+              "localIndex": 1,
+              "start": 15.625,
+              "end": 16.093,
+              "sf": 469,
+              "ef": 483
+            },
+            {
+              "w": "rombongan",
+              "globalIndex": 35,
+              "localIndex": 2,
+              "start": 16.145,
+              "end": 16.613,
+              "sf": 484,
+              "ef": 498
+            },
+            {
+              "w": "menyusuri",
+              "globalIndex": 36,
+              "localIndex": 3,
+              "start": 16.665,
+              "end": 17.253,
+              "sf": 500,
+              "ef": 518
+            },
+            {
+              "w": "pesisir,",
+              "globalIndex": 37,
+              "localIndex": 4,
+              "start": 17.318,
+              "end": 17.961,
+              "sf": 520,
+              "ef": 539
+            }
+          ]
+        },
+        {
+          "id": "y7-c10",
+          "text": "menjauhi jalur kafilah biasa.",
+          "w0": 38,
+          "w1": 41,
+          "hi": [
+            0,
+            2
+          ],
+          "start": 18.002,
+          "end": 20.328,
+          "nextStart": 20.348,
+          "sf": 540,
+          "ef": 610,
+          "words": [
+            {
+              "w": "menjauhi",
+              "globalIndex": 38,
+              "localIndex": 0,
+              "start": 18.032,
+              "end": 18.5,
+              "sf": 541,
+              "ef": 555
+            },
+            {
+              "w": "jalur",
+              "globalIndex": 39,
+              "localIndex": 1,
+              "start": 18.552,
+              "end": 18.9,
+              "sf": 557,
+              "ef": 567
+            },
+            {
+              "w": "kafilah",
+              "globalIndex": 40,
+              "localIndex": 2,
+              "start": 18.938,
+              "end": 19.406,
+              "sf": 568,
+              "ef": 582
+            },
+            {
+              "w": "biasa.",
+              "globalIndex": 41,
+              "localIndex": 3,
+              "start": 19.458,
+              "end": 20.097,
+              "sf": 584,
+              "ef": 603
+            }
+          ]
+        }
+      ],
+      "beats": {
+        "guide": 66,
+        "skill": 145,
+        "faith": 234,
+        "entrust": 279,
+        "tigaMalam": 391,
+        "promise": 440,
+        "coast": 520,
+        "offRoad": 584
+      }
+    },
+    {
+      "id": "y8",
+      "index": 7,
+      "numeral": "VIII",
+      "kicker": "PENGEJAR BERUBAH ARAH",
+      "chapter": "Suraqah bin Malik",
+      "source": "Bukhari 3906 · Muslim 2009",
+      "accent": "terra",
+      "file": "vo/y8.mp3",
+      "text": "Suraqah bin Malik sempat mengejar demi hadiah Quraisy. Saat mendekat, kaki depan kudanya terperosok hingga lutut. Ia menyadari urusan Rasulullah akan menang, lalu menawarkan bekal dan harta. Tidak satu pun diambil; Rasulullah hanya meminta keberadaan mereka dirahasiakan, serta memberinya jaminan keamanan tertulis.",
+      "audioDurationSec": 21.88,
+      "speechStartSec": 0.272,
+      "speechEndSec": 21.651,
+      "audioFrames": 657,
+      "startFrame": 4020,
+      "durationInFrames": 665,
+      "endFrame": 4685,
+      "startSec": 134,
+      "timestamp": "02:14",
+      "alignEngine": "syllable-fallback",
+      "words": [
+        {
+          "w": "Suraqah",
+          "start": 0.272,
+          "end": 0.743,
+          "sf": 8,
+          "ef": 22
+        },
+        {
+          "w": "bin",
+          "start": 0.796,
+          "end": 1.024,
+          "sf": 24,
+          "ef": 31
+        },
+        {
+          "w": "Malik",
+          "start": 1.05,
+          "end": 1.4,
+          "sf": 32,
+          "ef": 42
+        },
+        {
+          "w": "sempat",
+          "start": 1.438,
+          "end": 1.788,
+          "sf": 43,
+          "ef": 54
+        },
+        {
+          "w": "mengejar",
+          "start": 1.827,
+          "end": 2.298,
+          "sf": 55,
+          "ef": 69
+        },
+        {
+          "w": "demi",
+          "start": 2.351,
+          "end": 2.701,
+          "sf": 71,
+          "ef": 81
+        },
+        {
+          "w": "hadiah",
+          "start": 2.74,
+          "end": 3.09,
+          "sf": 82,
+          "ef": 93
+        },
+        {
+          "w": "Quraisy.",
+          "start": 3.128,
+          "end": 3.772,
+          "sf": 94,
+          "ef": 113
+        },
+        {
+          "w": "Saat",
+          "start": 3.843,
+          "end": 4.072,
+          "sf": 115,
+          "ef": 122
+        },
+        {
+          "w": "mendekat,",
+          "start": 4.097,
+          "end": 4.744,
+          "sf": 123,
+          "ef": 142
+        },
+        {
+          "w": "kaki",
+          "start": 4.816,
+          "end": 5.166,
+          "sf": 144,
+          "ef": 155
+        },
+        {
+          "w": "depan",
+          "start": 5.205,
+          "end": 5.555,
+          "sf": 156,
+          "ef": 167
+        },
+        {
+          "w": "kudanya",
+          "start": 5.594,
+          "end": 6.065,
+          "sf": 168,
+          "ef": 182
+        },
+        {
+          "w": "terperosok",
+          "start": 6.117,
+          "end": 6.71,
+          "sf": 184,
+          "ef": 201
+        },
+        {
+          "w": "hingga",
+          "start": 6.776,
+          "end": 7.126,
+          "sf": 203,
+          "ef": 214
+        },
+        {
+          "w": "lutut.",
+          "start": 7.164,
+          "end": 7.808,
+          "sf": 215,
+          "ef": 234
+        },
+        {
+          "w": "Ia",
+          "start": 7.879,
+          "end": 8.108,
+          "sf": 236,
+          "ef": 243
+        },
+        {
+          "w": "menyadari",
+          "start": 8.133,
+          "end": 8.726,
+          "sf": 244,
+          "ef": 262
+        },
+        {
+          "w": "urusan",
+          "start": 8.791,
+          "end": 9.263,
+          "sf": 264,
+          "ef": 278
+        },
+        {
+          "w": "Rasulullah",
+          "start": 9.315,
+          "end": 9.907,
+          "sf": 279,
+          "ef": 297
+        },
+        {
+          "w": "akan",
+          "start": 9.973,
+          "end": 10.323,
+          "sf": 299,
+          "ef": 310
+        },
+        {
+          "w": "menang,",
+          "start": 10.362,
+          "end": 10.888,
+          "sf": 311,
+          "ef": 327
+        },
+        {
+          "w": "lalu",
+          "start": 10.946,
+          "end": 11.296,
+          "sf": 328,
+          "ef": 339
+        },
+        {
+          "w": "menawarkan",
+          "start": 11.335,
+          "end": 11.927,
+          "sf": 340,
+          "ef": 358
+        },
+        {
+          "w": "bekal",
+          "start": 11.993,
+          "end": 12.343,
+          "sf": 360,
+          "ef": 370
+        },
+        {
+          "w": "dan",
+          "start": 12.382,
+          "end": 12.611,
+          "sf": 371,
+          "ef": 378
+        },
+        {
+          "w": "harta.",
+          "start": 12.636,
+          "end": 13.279,
+          "sf": 379,
+          "ef": 398
+        },
+        {
+          "w": "Tidak",
+          "start": 13.351,
+          "end": 13.701,
+          "sf": 401,
+          "ef": 411
+        },
+        {
+          "w": "satu",
+          "start": 13.74,
+          "end": 14.09,
+          "sf": 412,
+          "ef": 423
+        },
+        {
+          "w": "pun",
+          "start": 14.129,
+          "end": 14.357,
+          "sf": 424,
+          "ef": 431
+        },
+        {
+          "w": "diambil;",
+          "start": 14.383,
+          "end": 14.909,
+          "sf": 431,
+          "ef": 447
+        },
+        {
+          "w": "Rasulullah",
+          "start": 14.967,
+          "end": 15.559,
+          "sf": 449,
+          "ef": 467
+        },
+        {
+          "w": "hanya",
+          "start": 15.625,
+          "end": 15.975,
+          "sf": 469,
+          "ef": 479
+        },
+        {
+          "w": "meminta",
+          "start": 16.014,
+          "end": 16.485,
+          "sf": 480,
+          "ef": 495
+        },
+        {
+          "w": "keberadaan",
+          "start": 16.538,
+          "end": 17.13,
+          "sf": 496,
+          "ef": 514
+        },
+        {
+          "w": "mereka",
+          "start": 17.196,
+          "end": 17.667,
+          "sf": 516,
+          "ef": 530
+        },
+        {
+          "w": "dirahasiakan,",
+          "start": 17.719,
+          "end": 18.609,
+          "sf": 532,
+          "ef": 558
+        },
+        {
+          "w": "serta",
+          "start": 18.708,
+          "end": 19.058,
+          "sf": 561,
+          "ef": 572
+        },
+        {
+          "w": "memberinya",
+          "start": 19.096,
+          "end": 19.689,
+          "sf": 573,
+          "ef": 591
+        },
+        {
+          "w": "jaminan",
+          "start": 19.755,
+          "end": 20.226,
+          "sf": 593,
+          "ef": 607
+        },
+        {
+          "w": "keamanan",
+          "start": 20.278,
+          "end": 20.749,
+          "sf": 608,
+          "ef": 622
+        },
+        {
+          "w": "tertulis.",
+          "start": 20.802,
+          "end": 21.566,
+          "sf": 624,
+          "ef": 647
+        }
+      ],
+      "cues": [
+        {
+          "id": "y8-c1",
+          "text": "Suraqah bin Malik sempat mengejar",
+          "w0": 0,
+          "w1": 4,
+          "hi": [
+            0,
+            4
+          ],
+          "start": 0.242,
+          "end": 2.321,
+          "nextStart": 2.321,
+          "sf": 7,
+          "ef": 69,
+          "words": [
+            {
+              "w": "Suraqah",
+              "globalIndex": 0,
+              "localIndex": 0,
+              "start": 0.272,
+              "end": 0.743,
+              "sf": 8,
+              "ef": 22
+            },
+            {
+              "w": "bin",
+              "globalIndex": 1,
+              "localIndex": 1,
+              "start": 0.796,
+              "end": 1.024,
+              "sf": 24,
+              "ef": 31
+            },
+            {
+              "w": "Malik",
+              "globalIndex": 2,
+              "localIndex": 2,
+              "start": 1.05,
+              "end": 1.4,
+              "sf": 32,
+              "ef": 42
+            },
+            {
+              "w": "sempat",
+              "globalIndex": 3,
+              "localIndex": 3,
+              "start": 1.438,
+              "end": 1.788,
+              "sf": 43,
+              "ef": 54
+            },
+            {
+              "w": "mengejar",
+              "globalIndex": 4,
+              "localIndex": 4,
+              "start": 1.827,
+              "end": 2.298,
+              "sf": 55,
+              "ef": 69
+            }
+          ]
+        },
+        {
+          "id": "y8-c2",
+          "text": "demi hadiah Quraisy.",
+          "w0": 5,
+          "w1": 7,
+          "hi": [
+            1,
+            2
+          ],
+          "start": 2.321,
+          "end": 3.813,
+          "nextStart": 3.813,
+          "sf": 70,
+          "ef": 114,
+          "words": [
+            {
+              "w": "demi",
+              "globalIndex": 5,
+              "localIndex": 0,
+              "start": 2.351,
+              "end": 2.701,
+              "sf": 71,
+              "ef": 81
+            },
+            {
+              "w": "hadiah",
+              "globalIndex": 6,
+              "localIndex": 1,
+              "start": 2.74,
+              "end": 3.09,
+              "sf": 82,
+              "ef": 93
+            },
+            {
+              "w": "Quraisy.",
+              "globalIndex": 7,
+              "localIndex": 2,
+              "start": 3.128,
+              "end": 3.772,
+              "sf": 94,
+              "ef": 113
+            }
+          ]
+        },
+        {
+          "id": "y8-c3",
+          "text": "Saat mendekat,",
+          "w0": 8,
+          "w1": 9,
+          "hi": [
+            1
+          ],
+          "start": 3.813,
+          "end": 4.786,
+          "nextStart": 4.786,
+          "sf": 114,
+          "ef": 143,
+          "words": [
+            {
+              "w": "Saat",
+              "globalIndex": 8,
+              "localIndex": 0,
+              "start": 3.843,
+              "end": 4.072,
+              "sf": 115,
+              "ef": 122
+            },
+            {
+              "w": "mendekat,",
+              "globalIndex": 9,
+              "localIndex": 1,
+              "start": 4.097,
+              "end": 4.744,
+              "sf": 123,
+              "ef": 142
+            }
+          ]
+        },
+        {
+          "id": "y8-c4",
+          "text": "kaki depan kudanya",
+          "w0": 10,
+          "w1": 12,
+          "hi": [
+            0,
+            1
+          ],
+          "start": 4.786,
+          "end": 6.087,
+          "nextStart": 6.087,
+          "sf": 144,
+          "ef": 182,
+          "words": [
+            {
+              "w": "kaki",
+              "globalIndex": 10,
+              "localIndex": 0,
+              "start": 4.816,
+              "end": 5.166,
+              "sf": 144,
+              "ef": 155
+            },
+            {
+              "w": "depan",
+              "globalIndex": 11,
+              "localIndex": 1,
+              "start": 5.205,
+              "end": 5.555,
+              "sf": 156,
+              "ef": 167
+            },
+            {
+              "w": "kudanya",
+              "globalIndex": 12,
+              "localIndex": 2,
+              "start": 5.594,
+              "end": 6.065,
+              "sf": 168,
+              "ef": 182
+            }
+          ]
+        },
+        {
+          "id": "y8-c5",
+          "text": "terperosok hingga lutut.",
+          "w0": 13,
+          "w1": 15,
+          "hi": [
+            0,
+            2
+          ],
+          "start": 6.087,
+          "end": 7.849,
+          "nextStart": 7.849,
+          "sf": 183,
+          "ef": 235,
+          "words": [
+            {
+              "w": "terperosok",
+              "globalIndex": 13,
+              "localIndex": 0,
+              "start": 6.117,
+              "end": 6.71,
+              "sf": 184,
+              "ef": 201
+            },
+            {
+              "w": "hingga",
+              "globalIndex": 14,
+              "localIndex": 1,
+              "start": 6.776,
+              "end": 7.126,
+              "sf": 203,
+              "ef": 214
+            },
+            {
+              "w": "lutut.",
+              "globalIndex": 15,
+              "localIndex": 2,
+              "start": 7.164,
+              "end": 7.808,
+              "sf": 215,
+              "ef": 234
+            }
+          ]
+        },
+        {
+          "id": "y8-c6",
+          "text": "Ia menyadari urusan Rasulullah",
+          "w0": 16,
+          "w1": 19,
+          "hi": [
+            1
+          ],
+          "start": 7.849,
+          "end": 9.943,
+          "nextStart": 9.943,
+          "sf": 235,
+          "ef": 298,
+          "words": [
+            {
+              "w": "Ia",
+              "globalIndex": 16,
+              "localIndex": 0,
+              "start": 7.879,
+              "end": 8.108,
+              "sf": 236,
+              "ef": 243
+            },
+            {
+              "w": "menyadari",
+              "globalIndex": 17,
+              "localIndex": 1,
+              "start": 8.133,
+              "end": 8.726,
+              "sf": 244,
+              "ef": 262
+            },
+            {
+              "w": "urusan",
+              "globalIndex": 18,
+              "localIndex": 2,
+              "start": 8.791,
+              "end": 9.263,
+              "sf": 264,
+              "ef": 278
+            },
+            {
+              "w": "Rasulullah",
+              "globalIndex": 19,
+              "localIndex": 3,
+              "start": 9.315,
+              "end": 9.907,
+              "sf": 279,
+              "ef": 297
+            }
+          ]
+        },
+        {
+          "id": "y8-c7",
+          "text": "akan menang,",
+          "w0": 20,
+          "w1": 21,
+          "hi": [
+            1
+          ],
+          "start": 9.943,
+          "end": 10.916,
+          "nextStart": 10.916,
+          "sf": 298,
+          "ef": 327,
+          "words": [
+            {
+              "w": "akan",
+              "globalIndex": 20,
+              "localIndex": 0,
+              "start": 9.973,
+              "end": 10.323,
+              "sf": 299,
+              "ef": 310
+            },
+            {
+              "w": "menang,",
+              "globalIndex": 21,
+              "localIndex": 1,
+              "start": 10.362,
+              "end": 10.888,
+              "sf": 311,
+              "ef": 327
+            }
+          ]
+        },
+        {
+          "id": "y8-c8",
+          "text": "lalu menawarkan bekal dan harta.",
+          "w0": 22,
+          "w1": 26,
+          "hi": [
+            2,
+            4
+          ],
+          "start": 10.916,
+          "end": 13.321,
+          "nextStart": 13.321,
+          "sf": 327,
+          "ef": 399,
+          "words": [
+            {
+              "w": "lalu",
+              "globalIndex": 22,
+              "localIndex": 0,
+              "start": 10.946,
+              "end": 11.296,
+              "sf": 328,
+              "ef": 339
+            },
+            {
+              "w": "menawarkan",
+              "globalIndex": 23,
+              "localIndex": 1,
+              "start": 11.335,
+              "end": 11.927,
+              "sf": 340,
+              "ef": 358
+            },
+            {
+              "w": "bekal",
+              "globalIndex": 24,
+              "localIndex": 2,
+              "start": 11.993,
+              "end": 12.343,
+              "sf": 360,
+              "ef": 370
+            },
+            {
+              "w": "dan",
+              "globalIndex": 25,
+              "localIndex": 3,
+              "start": 12.382,
+              "end": 12.611,
+              "sf": 371,
+              "ef": 378
+            },
+            {
+              "w": "harta.",
+              "globalIndex": 26,
+              "localIndex": 4,
+              "start": 12.636,
+              "end": 13.279,
+              "sf": 379,
+              "ef": 398
+            }
+          ]
+        },
+        {
+          "id": "y8-c9",
+          "text": "Tidak satu pun diambil;",
+          "w0": 27,
+          "w1": 30,
+          "hi": [
+            0,
+            3
+          ],
+          "start": 13.321,
+          "end": 14.937,
+          "nextStart": 14.937,
+          "sf": 400,
+          "ef": 448,
+          "words": [
+            {
+              "w": "Tidak",
+              "globalIndex": 27,
+              "localIndex": 0,
+              "start": 13.351,
+              "end": 13.701,
+              "sf": 401,
+              "ef": 411
+            },
+            {
+              "w": "satu",
+              "globalIndex": 28,
+              "localIndex": 1,
+              "start": 13.74,
+              "end": 14.09,
+              "sf": 412,
+              "ef": 423
+            },
+            {
+              "w": "pun",
+              "globalIndex": 29,
+              "localIndex": 2,
+              "start": 14.129,
+              "end": 14.357,
+              "sf": 424,
+              "ef": 431
+            },
+            {
+              "w": "diambil;",
+              "globalIndex": 30,
+              "localIndex": 3,
+              "start": 14.383,
+              "end": 14.909,
+              "sf": 431,
+              "ef": 447
+            }
+          ]
+        },
+        {
+          "id": "y8-c10",
+          "text": "Rasulullah hanya meminta",
+          "w0": 31,
+          "w1": 33,
+          "hi": [
+            1,
+            2
+          ],
+          "start": 14.937,
+          "end": 16.508,
+          "nextStart": 16.508,
+          "sf": 448,
+          "ef": 495,
+          "words": [
+            {
+              "w": "Rasulullah",
+              "globalIndex": 31,
+              "localIndex": 0,
+              "start": 14.967,
+              "end": 15.559,
+              "sf": 449,
+              "ef": 467
+            },
+            {
+              "w": "hanya",
+              "globalIndex": 32,
+              "localIndex": 1,
+              "start": 15.625,
+              "end": 15.975,
+              "sf": 469,
+              "ef": 479
+            },
+            {
+              "w": "meminta",
+              "globalIndex": 33,
+              "localIndex": 2,
+              "start": 16.014,
+              "end": 16.485,
+              "sf": 480,
+              "ef": 495
+            }
+          ]
+        },
+        {
+          "id": "y8-c11",
+          "text": "keberadaan mereka dirahasiakan,",
+          "w0": 34,
+          "w1": 36,
+          "hi": [
+            2
+          ],
+          "start": 16.508,
+          "end": 18.678,
+          "nextStart": 18.678,
+          "sf": 495,
+          "ef": 560,
+          "words": [
+            {
+              "w": "keberadaan",
+              "globalIndex": 34,
+              "localIndex": 0,
+              "start": 16.538,
+              "end": 17.13,
+              "sf": 496,
+              "ef": 514
+            },
+            {
+              "w": "mereka",
+              "globalIndex": 35,
+              "localIndex": 1,
+              "start": 17.196,
+              "end": 17.667,
+              "sf": 516,
+              "ef": 530
+            },
+            {
+              "w": "dirahasiakan,",
+              "globalIndex": 36,
+              "localIndex": 2,
+              "start": 17.719,
+              "end": 18.609,
+              "sf": 532,
+              "ef": 558
+            }
+          ]
+        },
+        {
+          "id": "y8-c12",
+          "text": "serta memberinya jaminan keamanan tertulis.",
+          "w0": 37,
+          "w1": 41,
+          "hi": [
+            2,
+            3,
+            4
+          ],
+          "start": 18.678,
+          "end": 21.811,
+          "nextStart": 21.831,
+          "sf": 560,
+          "ef": 654,
+          "words": [
+            {
+              "w": "serta",
+              "globalIndex": 37,
+              "localIndex": 0,
+              "start": 18.708,
+              "end": 19.058,
+              "sf": 561,
+              "ef": 572
+            },
+            {
+              "w": "memberinya",
+              "globalIndex": 38,
+              "localIndex": 1,
+              "start": 19.096,
+              "end": 19.689,
+              "sf": 573,
+              "ef": 591
+            },
+            {
+              "w": "jaminan",
+              "globalIndex": 39,
+              "localIndex": 2,
+              "start": 19.755,
+              "end": 20.226,
+              "sf": 593,
+              "ef": 607
+            },
+            {
+              "w": "keamanan",
+              "globalIndex": 40,
+              "localIndex": 3,
+              "start": 20.278,
+              "end": 20.749,
+              "sf": 608,
+              "ef": 622
+            },
+            {
+              "w": "tertulis.",
+              "globalIndex": 41,
+              "localIndex": 4,
+              "start": 20.802,
+              "end": 21.566,
+              "sf": 624,
+              "ef": 647
+            }
+          ]
+        }
+      ],
+      "beats": {
+        "pursue": 55,
+        "near": 123,
+        "sink": 184,
+        "realize": 244,
+        "offer": 340,
+        "refuse": 431,
+        "conceal": 532,
+        "letter": 624
+      }
+    },
+    {
+      "id": "y9",
+      "index": 8,
+      "numeral": "IX",
+      "kicker": "FAKTA & WAWASAN",
+      "chapter": "Uji riwayat & makna tawakal",
+      "source": "QS 9:40 · Bukhari-Muslim · Dha'ifah 1189",
+      "accent": "verdigris",
+      "file": "vo/y9.mp3",
+      "text": "Catatan fakta: kisah populer sarang laba-laba dan merpati di mulut gua dinilai lemah oleh sebagian ulama hadis; pijakan yang pasti adalah Surah At-Taubah ayat empat puluh serta Bukhari dan Muslim. Wawasan utamanya: tawakal bukan pengganti perencanaan. Kendaraan disiapkan, informasi dijaga, keahlian dipakai, lalu hasil diserahkan kepada Allah. Ikhtiar serapat mungkin, hati setenang mungkin.",
+      "audioDurationSec": 29.28,
+      "speechStartSec": 0.275,
+      "speechEndSec": 29.155,
+      "audioFrames": 879,
+      "startFrame": 4695,
+      "durationInFrames": 887,
+      "endFrame": 5582,
+      "startSec": 156.5,
+      "timestamp": "02:36",
+      "alignEngine": "syllable-fallback",
+      "words": [
+        {
+          "w": "Catatan",
+          "start": 0.275,
+          "end": 0.786,
+          "sf": 8,
+          "ef": 24
+        },
+        {
+          "w": "fakta:",
+          "start": 0.842,
+          "end": 1.412,
+          "sf": 25,
+          "ef": 42
+        },
+        {
+          "w": "kisah",
+          "start": 1.476,
+          "end": 1.855,
+          "sf": 44,
+          "ef": 56
+        },
+        {
+          "w": "populer",
+          "start": 1.897,
+          "end": 2.408,
+          "sf": 57,
+          "ef": 72
+        },
+        {
+          "w": "sarang",
+          "start": 2.464,
+          "end": 2.844,
+          "sf": 74,
+          "ef": 85
+        },
+        {
+          "w": "laba-laba",
+          "start": 2.886,
+          "end": 3.528,
+          "sf": 87,
+          "ef": 106
+        },
+        {
+          "w": "dan",
+          "start": 3.599,
+          "end": 3.847,
+          "sf": 108,
+          "ef": 115
+        },
+        {
+          "w": "merpati",
+          "start": 3.875,
+          "end": 4.385,
+          "sf": 116,
+          "ef": 132
+        },
+        {
+          "w": "di",
+          "start": 4.442,
+          "end": 4.69,
+          "sf": 133,
+          "ef": 141
+        },
+        {
+          "w": "mulut",
+          "start": 4.718,
+          "end": 5.097,
+          "sf": 142,
+          "ef": 153
+        },
+        {
+          "w": "gua",
+          "start": 5.139,
+          "end": 5.387,
+          "sf": 154,
+          "ef": 162
+        },
+        {
+          "w": "dinilai",
+          "start": 5.414,
+          "end": 5.925,
+          "sf": 162,
+          "ef": 178
+        },
+        {
+          "w": "lemah",
+          "start": 5.982,
+          "end": 6.361,
+          "sf": 179,
+          "ef": 191
+        },
+        {
+          "w": "oleh",
+          "start": 6.403,
+          "end": 6.782,
+          "sf": 192,
+          "ef": 203
+        },
+        {
+          "w": "sebagian",
+          "start": 6.825,
+          "end": 7.335,
+          "sf": 205,
+          "ef": 220
+        },
+        {
+          "w": "ulama",
+          "start": 7.392,
+          "end": 7.903,
+          "sf": 222,
+          "ef": 237
+        },
+        {
+          "w": "hadis;",
+          "start": 7.959,
+          "end": 8.529,
+          "sf": 239,
+          "ef": 256
+        },
+        {
+          "w": "pijakan",
+          "start": 8.593,
+          "end": 9.103,
+          "sf": 258,
+          "ef": 273
+        },
+        {
+          "w": "yang",
+          "start": 9.16,
+          "end": 9.408,
+          "sf": 275,
+          "ef": 282
+        },
+        {
+          "w": "pasti",
+          "start": 9.436,
+          "end": 9.815,
+          "sf": 283,
+          "ef": 294
+        },
+        {
+          "w": "adalah",
+          "start": 9.857,
+          "end": 10.368,
+          "sf": 296,
+          "ef": 311
+        },
+        {
+          "w": "Surah",
+          "start": 10.424,
+          "end": 10.804,
+          "sf": 313,
+          "ef": 324
+        },
+        {
+          "w": "At-Taubah",
+          "start": 10.846,
+          "end": 11.356,
+          "sf": 325,
+          "ef": 341
+        },
+        {
+          "w": "ayat",
+          "start": 11.413,
+          "end": 11.792,
+          "sf": 342,
+          "ef": 354
+        },
+        {
+          "w": "empat",
+          "start": 11.835,
+          "end": 12.214,
+          "sf": 355,
+          "ef": 366
+        },
+        {
+          "w": "puluh",
+          "start": 12.256,
+          "end": 12.635,
+          "sf": 368,
+          "ef": 379
+        },
+        {
+          "w": "serta",
+          "start": 12.677,
+          "end": 13.057,
+          "sf": 380,
+          "ef": 392
+        },
+        {
+          "w": "Bukhari",
+          "start": 13.099,
+          "end": 13.609,
+          "sf": 393,
+          "ef": 408
+        },
+        {
+          "w": "dan",
+          "start": 13.666,
+          "end": 13.914,
+          "sf": 410,
+          "ef": 417
+        },
+        {
+          "w": "Muslim.",
+          "start": 13.942,
+          "end": 14.639,
+          "sf": 418,
+          "ef": 439
+        },
+        {
+          "w": "Wawasan",
+          "start": 14.716,
+          "end": 15.227,
+          "sf": 441,
+          "ef": 457
+        },
+        {
+          "w": "utamanya:",
+          "start": 15.284,
+          "end": 16.116,
+          "sf": 459,
+          "ef": 483
+        },
+        {
+          "w": "tawakal",
+          "start": 16.209,
+          "end": 16.719,
+          "sf": 486,
+          "ef": 502
+        },
+        {
+          "w": "bukan",
+          "start": 16.776,
+          "end": 17.155,
+          "sf": 503,
+          "ef": 515
+        },
+        {
+          "w": "pengganti",
+          "start": 17.198,
+          "end": 17.708,
+          "sf": 516,
+          "ef": 531
+        },
+        {
+          "w": "perencanaan.",
+          "start": 17.765,
+          "end": 18.725,
+          "sf": 533,
+          "ef": 562
+        },
+        {
+          "w": "Kendaraan",
+          "start": 18.831,
+          "end": 19.342,
+          "sf": 565,
+          "ef": 580
+        },
+        {
+          "w": "disiapkan,",
+          "start": 19.399,
+          "end": 20.1,
+          "sf": 582,
+          "ef": 603
+        },
+        {
+          "w": "informasi",
+          "start": 20.178,
+          "end": 20.82,
+          "sf": 605,
+          "ef": 625
+        },
+        {
+          "w": "dijaga,",
+          "start": 20.891,
+          "end": 21.593,
+          "sf": 627,
+          "ef": 648
+        },
+        {
+          "w": "keahlian",
+          "start": 21.671,
+          "end": 22.05,
+          "sf": 650,
+          "ef": 662
+        },
+        {
+          "w": "dipakai,",
+          "start": 22.092,
+          "end": 22.793,
+          "sf": 663,
+          "ef": 684
+        },
+        {
+          "w": "lalu",
+          "start": 22.871,
+          "end": 23.251,
+          "sf": 686,
+          "ef": 698
+        },
+        {
+          "w": "hasil",
+          "start": 23.293,
+          "end": 23.672,
+          "sf": 699,
+          "ef": 710
+        },
+        {
+          "w": "diserahkan",
+          "start": 23.714,
+          "end": 24.356,
+          "sf": 711,
+          "ef": 731
+        },
+        {
+          "w": "kepada",
+          "start": 24.428,
+          "end": 24.938,
+          "sf": 733,
+          "ef": 748
+        },
+        {
+          "w": "Allah.",
+          "start": 24.995,
+          "end": 25.692,
+          "sf": 750,
+          "ef": 771
+        },
+        {
+          "w": "Ikhtiar",
+          "start": 25.77,
+          "end": 26.149,
+          "sf": 773,
+          "ef": 784
+        },
+        {
+          "w": "serapat",
+          "start": 26.191,
+          "end": 26.702,
+          "sf": 786,
+          "ef": 801
+        },
+        {
+          "w": "mungkin,",
+          "start": 26.758,
+          "end": 27.328,
+          "sf": 803,
+          "ef": 820
+        },
+        {
+          "w": "hati",
+          "start": 27.392,
+          "end": 27.771,
+          "sf": 822,
+          "ef": 833
+        },
+        {
+          "w": "setenang",
+          "start": 27.813,
+          "end": 28.324,
+          "sf": 834,
+          "ef": 850
+        },
+        {
+          "w": "mungkin.",
+          "start": 28.38,
+          "end": 29.078,
+          "sf": 851,
+          "ef": 872
+        }
+      ],
+      "cues": [
+        {
+          "id": "y9-c1",
+          "text": "Catatan fakta:",
+          "w0": 0,
+          "w1": 1,
+          "hi": [
+            0,
+            1
+          ],
+          "start": 0.245,
+          "end": 1.446,
+          "nextStart": 1.446,
+          "sf": 7,
+          "ef": 43,
+          "words": [
+            {
+              "w": "Catatan",
+              "globalIndex": 0,
+              "localIndex": 0,
+              "start": 0.275,
+              "end": 0.786,
+              "sf": 8,
+              "ef": 24
+            },
+            {
+              "w": "fakta:",
+              "globalIndex": 1,
+              "localIndex": 1,
+              "start": 0.842,
+              "end": 1.412,
+              "sf": 25,
+              "ef": 42
+            }
+          ]
+        },
+        {
+          "id": "y9-c2",
+          "text": "kisah populer sarang laba-laba",
+          "w0": 2,
+          "w1": 5,
+          "hi": [
+            1,
+            3
+          ],
+          "start": 1.446,
+          "end": 3.569,
+          "nextStart": 3.569,
+          "sf": 43,
+          "ef": 106,
+          "words": [
+            {
+              "w": "kisah",
+              "globalIndex": 2,
+              "localIndex": 0,
+              "start": 1.476,
+              "end": 1.855,
+              "sf": 44,
+              "ef": 56
+            },
+            {
+              "w": "populer",
+              "globalIndex": 3,
+              "localIndex": 1,
+              "start": 1.897,
+              "end": 2.408,
+              "sf": 57,
+              "ef": 72
+            },
+            {
+              "w": "sarang",
+              "globalIndex": 4,
+              "localIndex": 2,
+              "start": 2.464,
+              "end": 2.844,
+              "sf": 74,
+              "ef": 85
+            },
+            {
+              "w": "laba-laba",
+              "globalIndex": 5,
+              "localIndex": 3,
+              "start": 2.886,
+              "end": 3.528,
+              "sf": 87,
+              "ef": 106
+            }
+          ]
+        },
+        {
+          "id": "y9-c3",
+          "text": "dan merpati di mulut gua",
+          "w0": 6,
+          "w1": 10,
+          "hi": [
+            1
+          ],
+          "start": 3.569,
+          "end": 5.384,
+          "nextStart": 5.384,
+          "sf": 107,
+          "ef": 161,
+          "words": [
+            {
+              "w": "dan",
+              "globalIndex": 6,
+              "localIndex": 0,
+              "start": 3.599,
+              "end": 3.847,
+              "sf": 108,
+              "ef": 115
+            },
+            {
+              "w": "merpati",
+              "globalIndex": 7,
+              "localIndex": 1,
+              "start": 3.875,
+              "end": 4.385,
+              "sf": 116,
+              "ef": 132
+            },
+            {
+              "w": "di",
+              "globalIndex": 8,
+              "localIndex": 2,
+              "start": 4.442,
+              "end": 4.69,
+              "sf": 133,
+              "ef": 141
+            },
+            {
+              "w": "mulut",
+              "globalIndex": 9,
+              "localIndex": 3,
+              "start": 4.718,
+              "end": 5.097,
+              "sf": 142,
+              "ef": 153
+            },
+            {
+              "w": "gua",
+              "globalIndex": 10,
+              "localIndex": 4,
+              "start": 5.139,
+              "end": 5.387,
+              "sf": 154,
+              "ef": 162
+            }
+          ]
+        },
+        {
+          "id": "y9-c4",
+          "text": "dinilai lemah oleh sebagian ulama hadis;",
+          "w0": 11,
+          "w1": 16,
+          "hi": [
+            1,
+            3,
+            4
+          ],
+          "start": 5.384,
+          "end": 8.563,
+          "nextStart": 8.563,
+          "sf": 162,
+          "ef": 256,
+          "words": [
+            {
+              "w": "dinilai",
+              "globalIndex": 11,
+              "localIndex": 0,
+              "start": 5.414,
+              "end": 5.925,
+              "sf": 162,
+              "ef": 178
+            },
+            {
+              "w": "lemah",
+              "globalIndex": 12,
+              "localIndex": 1,
+              "start": 5.982,
+              "end": 6.361,
+              "sf": 179,
+              "ef": 191
+            },
+            {
+              "w": "oleh",
+              "globalIndex": 13,
+              "localIndex": 2,
+              "start": 6.403,
+              "end": 6.782,
+              "sf": 192,
+              "ef": 203
+            },
+            {
+              "w": "sebagian",
+              "globalIndex": 14,
+              "localIndex": 3,
+              "start": 6.825,
+              "end": 7.335,
+              "sf": 205,
+              "ef": 220
+            },
+            {
+              "w": "ulama",
+              "globalIndex": 15,
+              "localIndex": 4,
+              "start": 7.392,
+              "end": 7.903,
+              "sf": 222,
+              "ef": 237
+            },
+            {
+              "w": "hadis;",
+              "globalIndex": 16,
+              "localIndex": 5,
+              "start": 7.959,
+              "end": 8.529,
+              "sf": 239,
+              "ef": 256
+            }
+          ]
+        },
+        {
+          "id": "y9-c5",
+          "text": "pijakan yang pasti adalah",
+          "w0": 17,
+          "w1": 20,
+          "hi": [
+            2
+          ],
+          "start": 8.563,
+          "end": 10.394,
+          "nextStart": 10.394,
+          "sf": 257,
+          "ef": 311,
+          "words": [
+            {
+              "w": "pijakan",
+              "globalIndex": 17,
+              "localIndex": 0,
+              "start": 8.593,
+              "end": 9.103,
+              "sf": 258,
+              "ef": 273
+            },
+            {
+              "w": "yang",
+              "globalIndex": 18,
+              "localIndex": 1,
+              "start": 9.16,
+              "end": 9.408,
+              "sf": 275,
+              "ef": 282
+            },
+            {
+              "w": "pasti",
+              "globalIndex": 19,
+              "localIndex": 2,
+              "start": 9.436,
+              "end": 9.815,
+              "sf": 283,
+              "ef": 294
+            },
+            {
+              "w": "adalah",
+              "globalIndex": 20,
+              "localIndex": 3,
+              "start": 9.857,
+              "end": 10.368,
+              "sf": 296,
+              "ef": 311
+            }
+          ]
+        },
+        {
+          "id": "y9-c6",
+          "text": "Surah At-Taubah ayat empat puluh",
+          "w0": 21,
+          "w1": 25,
+          "hi": [
+            1,
+            3,
+            4
+          ],
+          "start": 10.394,
+          "end": 12.647,
+          "nextStart": 12.647,
+          "sf": 312,
+          "ef": 379,
+          "words": [
+            {
+              "w": "Surah",
+              "globalIndex": 21,
+              "localIndex": 0,
+              "start": 10.424,
+              "end": 10.804,
+              "sf": 313,
+              "ef": 324
+            },
+            {
+              "w": "At-Taubah",
+              "globalIndex": 22,
+              "localIndex": 1,
+              "start": 10.846,
+              "end": 11.356,
+              "sf": 325,
+              "ef": 341
+            },
+            {
+              "w": "ayat",
+              "globalIndex": 23,
+              "localIndex": 2,
+              "start": 11.413,
+              "end": 11.792,
+              "sf": 342,
+              "ef": 354
+            },
+            {
+              "w": "empat",
+              "globalIndex": 24,
+              "localIndex": 3,
+              "start": 11.835,
+              "end": 12.214,
+              "sf": 355,
+              "ef": 366
+            },
+            {
+              "w": "puluh",
+              "globalIndex": 25,
+              "localIndex": 4,
+              "start": 12.256,
+              "end": 12.635,
+              "sf": 368,
+              "ef": 379
+            }
+          ]
+        },
+        {
+          "id": "y9-c7",
+          "text": "serta Bukhari dan Muslim.",
+          "w0": 26,
+          "w1": 29,
+          "hi": [
+            1,
+            3
+          ],
+          "start": 12.647,
+          "end": 14.686,
+          "nextStart": 14.686,
+          "sf": 379,
+          "ef": 440,
+          "words": [
+            {
+              "w": "serta",
+              "globalIndex": 26,
+              "localIndex": 0,
+              "start": 12.677,
+              "end": 13.057,
+              "sf": 380,
+              "ef": 392
+            },
+            {
+              "w": "Bukhari",
+              "globalIndex": 27,
+              "localIndex": 1,
+              "start": 13.099,
+              "end": 13.609,
+              "sf": 393,
+              "ef": 408
+            },
+            {
+              "w": "dan",
+              "globalIndex": 28,
+              "localIndex": 2,
+              "start": 13.666,
+              "end": 13.914,
+              "sf": 410,
+              "ef": 417
+            },
+            {
+              "w": "Muslim.",
+              "globalIndex": 29,
+              "localIndex": 3,
+              "start": 13.942,
+              "end": 14.639,
+              "sf": 418,
+              "ef": 439
+            }
+          ]
+        },
+        {
+          "id": "y9-c8",
+          "text": "Wawasan utamanya:",
+          "w0": 30,
+          "w1": 31,
+          "hi": [
+            0
+          ],
+          "start": 14.686,
+          "end": 16.179,
+          "nextStart": 16.179,
+          "sf": 441,
+          "ef": 485,
+          "words": [
+            {
+              "w": "Wawasan",
+              "globalIndex": 30,
+              "localIndex": 0,
+              "start": 14.716,
+              "end": 15.227,
+              "sf": 441,
+              "ef": 457
+            },
+            {
+              "w": "utamanya:",
+              "globalIndex": 31,
+              "localIndex": 1,
+              "start": 15.284,
+              "end": 16.116,
+              "sf": 459,
+              "ef": 483
+            }
+          ]
+        },
+        {
+          "id": "y9-c9",
+          "text": "tawakal bukan pengganti perencanaan.",
+          "w0": 32,
+          "w1": 35,
+          "hi": [
+            0,
+            3
+          ],
+          "start": 16.179,
+          "end": 18.801,
+          "nextStart": 18.801,
+          "sf": 485,
+          "ef": 563,
+          "words": [
+            {
+              "w": "tawakal",
+              "globalIndex": 32,
+              "localIndex": 0,
+              "start": 16.209,
+              "end": 16.719,
+              "sf": 486,
+              "ef": 502
+            },
+            {
+              "w": "bukan",
+              "globalIndex": 33,
+              "localIndex": 1,
+              "start": 16.776,
+              "end": 17.155,
+              "sf": 503,
+              "ef": 515
+            },
+            {
+              "w": "pengganti",
+              "globalIndex": 34,
+              "localIndex": 2,
+              "start": 17.198,
+              "end": 17.708,
+              "sf": 516,
+              "ef": 531
+            },
+            {
+              "w": "perencanaan.",
+              "globalIndex": 35,
+              "localIndex": 3,
+              "start": 17.765,
+              "end": 18.725,
+              "sf": 533,
+              "ef": 562
+            }
+          ]
+        },
+        {
+          "id": "y9-c10",
+          "text": "Kendaraan disiapkan,",
+          "w0": 36,
+          "w1": 37,
+          "hi": [
+            0
+          ],
+          "start": 18.801,
+          "end": 20.148,
+          "nextStart": 20.148,
+          "sf": 564,
+          "ef": 604,
+          "words": [
+            {
+              "w": "Kendaraan",
+              "globalIndex": 36,
+              "localIndex": 0,
+              "start": 18.831,
+              "end": 19.342,
+              "sf": 565,
+              "ef": 580
+            },
+            {
+              "w": "disiapkan,",
+              "globalIndex": 37,
+              "localIndex": 1,
+              "start": 19.399,
+              "end": 20.1,
+              "sf": 582,
+              "ef": 603
+            }
+          ]
+        },
+        {
+          "id": "y9-c11",
+          "text": "informasi dijaga,",
+          "w0": 38,
+          "w1": 39,
+          "hi": [
+            0
+          ],
+          "start": 20.148,
+          "end": 21.641,
+          "nextStart": 21.641,
+          "sf": 604,
+          "ef": 649,
+          "words": [
+            {
+              "w": "informasi",
+              "globalIndex": 38,
+              "localIndex": 0,
+              "start": 20.178,
+              "end": 20.82,
+              "sf": 605,
+              "ef": 625
+            },
+            {
+              "w": "dijaga,",
+              "globalIndex": 39,
+              "localIndex": 1,
+              "start": 20.891,
+              "end": 21.593,
+              "sf": 627,
+              "ef": 648
+            }
+          ]
+        },
+        {
+          "id": "y9-c12",
+          "text": "keahlian dipakai,",
+          "w0": 40,
+          "w1": 41,
+          "hi": [
+            0
+          ],
+          "start": 21.641,
+          "end": 22.841,
+          "nextStart": 22.841,
+          "sf": 649,
+          "ef": 685,
+          "words": [
+            {
+              "w": "keahlian",
+              "globalIndex": 40,
+              "localIndex": 0,
+              "start": 21.671,
+              "end": 22.05,
+              "sf": 650,
+              "ef": 662
+            },
+            {
+              "w": "dipakai,",
+              "globalIndex": 41,
+              "localIndex": 1,
+              "start": 22.092,
+              "end": 22.793,
+              "sf": 663,
+              "ef": 684
+            }
+          ]
+        },
+        {
+          "id": "y9-c13",
+          "text": "lalu hasil diserahkan kepada Allah.",
+          "w0": 42,
+          "w1": 46,
+          "hi": [
+            2,
+            4
+          ],
+          "start": 22.841,
+          "end": 25.74,
+          "nextStart": 25.74,
+          "sf": 685,
+          "ef": 772,
+          "words": [
+            {
+              "w": "lalu",
+              "globalIndex": 42,
+              "localIndex": 0,
+              "start": 22.871,
+              "end": 23.251,
+              "sf": 686,
+              "ef": 698
+            },
+            {
+              "w": "hasil",
+              "globalIndex": 43,
+              "localIndex": 1,
+              "start": 23.293,
+              "end": 23.672,
+              "sf": 699,
+              "ef": 710
+            },
+            {
+              "w": "diserahkan",
+              "globalIndex": 44,
+              "localIndex": 2,
+              "start": 23.714,
+              "end": 24.356,
+              "sf": 711,
+              "ef": 731
+            },
+            {
+              "w": "kepada",
+              "globalIndex": 45,
+              "localIndex": 3,
+              "start": 24.428,
+              "end": 24.938,
+              "sf": 733,
+              "ef": 748
+            },
+            {
+              "w": "Allah.",
+              "globalIndex": 46,
+              "localIndex": 4,
+              "start": 24.995,
+              "end": 25.692,
+              "sf": 750,
+              "ef": 771
+            }
+          ]
+        },
+        {
+          "id": "y9-c14",
+          "text": "Ikhtiar serapat mungkin,",
+          "w0": 47,
+          "w1": 49,
+          "hi": [
+            0,
+            1
+          ],
+          "start": 25.74,
+          "end": 27.362,
+          "nextStart": 27.362,
+          "sf": 772,
+          "ef": 820,
+          "words": [
+            {
+              "w": "Ikhtiar",
+              "globalIndex": 47,
+              "localIndex": 0,
+              "start": 25.77,
+              "end": 26.149,
+              "sf": 773,
+              "ef": 784
+            },
+            {
+              "w": "serapat",
+              "globalIndex": 48,
+              "localIndex": 1,
+              "start": 26.191,
+              "end": 26.702,
+              "sf": 786,
+              "ef": 801
+            },
+            {
+              "w": "mungkin,",
+              "globalIndex": 49,
+              "localIndex": 2,
+              "start": 26.758,
+              "end": 27.328,
+              "sf": 803,
+              "ef": 820
+            }
+          ]
+        },
+        {
+          "id": "y9-c15",
+          "text": "hati setenang mungkin.",
+          "w0": 50,
+          "w1": 52,
+          "hi": [
+            1
+          ],
+          "start": 27.362,
+          "end": 29.315,
+          "nextStart": 29.335,
+          "sf": 821,
+          "ef": 879,
+          "words": [
+            {
+              "w": "hati",
+              "globalIndex": 50,
+              "localIndex": 0,
+              "start": 27.392,
+              "end": 27.771,
+              "sf": 822,
+              "ef": 833
+            },
+            {
+              "w": "setenang",
+              "globalIndex": 51,
+              "localIndex": 1,
+              "start": 27.813,
+              "end": 28.324,
+              "sf": 834,
+              "ef": 850
+            },
+            {
+              "w": "mungkin.",
+              "globalIndex": 52,
+              "localIndex": 2,
+              "start": 28.38,
+              "end": 29.078,
+              "sf": 851,
+              "ef": 872
+            }
+          ]
+        }
+      ],
+      "beats": {
+        "fact": 25,
+        "myth": 87,
+        "weak": 179,
+        "base": 283,
+        "quran": 325,
+        "hadith": 418,
+        "insight": 441,
+        "p1": 565,
+        "p2": 605,
+        "p3": 650,
+        "p4": 711,
+        "maxim1": 773,
+        "maxim2": 834
+      }
+    }
+  ]
+}

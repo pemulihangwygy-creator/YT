@@ -1,4 +1,4 @@
-run_id: 48709353549
-job_status: cancelled
-source_sha: 2cf6a7c2715b7d08008dedef39541c949ee4fef1
-updated_utc: 2026-12-11T04:40:26Z
+stage: preflight-ok
+run_id: 48715142689
+source_sha: a0acb7bb6fe665f784a7c7ffa4852d1fc9d67090
+updated_utc: 2026-12-11T04:43:40Z

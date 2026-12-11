@@ -1,0 +1,40 @@
+Downloading Chrome Headless Shell https://www.remotion.dev/chrome-headless-shell
+Customize this behavior by adding a onBrowserDownload function to ensureBrowser().
+Downloading Chrome Headless Shell - 9.5 Mb/108.9 Mb
+Downloading Chrome Headless Shell - 19.1 Mb/108.9 Mb
+Downloading Chrome Headless Shell - 28.6 Mb/108.9 Mb
+Downloading Chrome Headless Shell - 38.2 Mb/108.9 Mb
+Downloading Chrome Headless Shell - 47.7 Mb/108.9 Mb
+Downloading Chrome Headless Shell - 57.3 Mb/108.9 Mb
+Downloading Chrome Headless Shell - 66.8 Mb/108.9 Mb
+Downloading Chrome Headless Shell - 76.4 Mb/108.9 Mb
+Downloading Chrome Headless Shell - 85.9 Mb/108.9 Mb
+Downloading Chrome Headless Shell - 95.5 Mb/108.9 Mb
+Downloading Chrome Headless Shell - 105 Mb/108.9 Mb
+Downloading Chrome Headless Shell - 108.9 Mb/108.9 Mb
+[render] Remotion headless browser siap (local-puppeteer-browser).
+[render] Bundling src/index.ts ...
+[bundle] 100%
+[render] Bundle siap: /home/runner/work/YT/YT/out/bundle
+[render] Komposisi RuteRahasiaHijrah: 1080x1920 @30fps · 5636 frame
+[preflight] frame 155 OK
+[preflight] frame 383 OK
+[preflight] frame 655 OK
+[preflight] frame 923 OK
+[preflight] frame 1243 OK
+[preflight] frame 1563 OK
+[preflight] frame 1872 OK
+[preflight] frame 2146 OK
+[preflight] frame 2433 OK
+[preflight] frame 2698 OK
+[preflight] frame 2991 OK
+[preflight] frame 3271 OK
+[preflight] frame 3586 OK
+[preflight] frame 3892 OK
+[preflight] frame 4230 OK
+[preflight] frame 4559 OK
+[preflight] frame 4976 OK
+[preflight] frame 5416 OK
+[preflight] frame 5612 OK
+[render] Thumbnail PNG selesai.
+[render] Mode preflight selesai.
