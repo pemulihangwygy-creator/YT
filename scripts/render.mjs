@@ -1,5 +1,6 @@
 import { execFileSync } from "node:child_process";
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import { bundle } from "@remotion/bundler";
 import { ensureBrowser, renderMedia, renderStill, selectComposition } from "@remotion/renderer";
@@ -71,6 +72,7 @@ if (composition.durationInFrames !== timeline.totalFrames) {
 }
 console.log(`[render] Komposisi ${composition.id}: ${composition.width}x${composition.height} @${composition.fps}fps · ${composition.durationInFrames} frame`);
 
+if (mode !== "video") {
 const preflightFrames = [];
 for (const seg of timeline.segments) {
   preflightFrames.push(seg.startFrame + Math.round(seg.audioFrames * 0.32));
@@ -114,9 +116,16 @@ if (mode === "preflight") {
   console.log("[render] Mode preflight selesai.");
   process.exit(0);
 }
+}
 
 const rawOut = path.join(OUT, "raw.mp4");
-let lastPct = -10;
+const concurrency = Math.min(
+  4,
+  Math.max(2, Number(process.env.RENDER_CONCURRENCY || (os.availableParallelism ? os.availableParallelism() : os.cpus().length)))
+);
+console.log(`[render] Memulai render penuh · concurrency=${concurrency}`);
+const t0 = Date.now();
+let lastPct = -5;
 await renderMedia({
   ...common,
   composition,
@@ -125,18 +134,25 @@ await renderMedia({
   pixelFormat: "yuv420p",
   audioCodec: "aac",
   audioBitrate: "192k",
-  concurrency: 2,
+  concurrency,
   imageFormat: "jpeg",
   jpegQuality: 96,
   outputLocation: rawOut,
   onProgress: ({ progress, renderedFrames }) => {
+    const elapsedSec = Math.max(1, Math.round((Date.now() - t0) / 1000));
+    const fpsEffective = Math.round((renderedFrames / elapsedSec) * 100) / 100;
     const pct = Math.floor(progress * 100);
     if (pct >= lastPct + 5 || pct === 100) {
       lastPct = pct;
-      console.log(`[render] ${pct}% (${renderedFrames}/${composition.durationInFrames} frame)`);
+      const etaSec = fpsEffective > 0 ? Math.round((composition.durationInFrames - renderedFrames) / fpsEffective) : null;
+      fs.writeFileSync(
+        path.join(QC, "render-progress.json"),
+        JSON.stringify({ pct, renderedFrames, totalFrames: composition.durationInFrames, elapsedSec, fpsEffective, etaSec, concurrency }, null, 2)
+      );
+      console.log(`[render] ${pct}% (${renderedFrames}/${composition.durationInFrames} frame) · ${fpsEffective} fps · elapsed ${elapsedSec}s`);
     }
   }
 });
 
 const stat = fs.statSync(rawOut);
-console.log(`[render] Selesai: ${rawOut} (${(stat.size / 1048576).toFixed(2)} MiB)`);
+console.log(`[render] Selesai: ${rawOut} (${(stat.size / 1048576).toFixed(2)} MiB) dalam ${Math.round((Date.now() - t0) / 1000)}s`);

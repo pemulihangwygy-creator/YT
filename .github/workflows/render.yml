@@ -26,7 +26,7 @@ permissions:
 jobs:
   produce:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 80
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -51,6 +51,8 @@ jobs:
           {
             echo "BASH_VERSION=${BASH_VERSION:-unknown}"
             echo "PATH=${PATH:-unset}"
+            nproc || true
+            node -e 'const os=require("node:os"); console.log("cpus=", os.cpus().length, "parallelism=", os.availableParallelism ? os.availableParallelism() : "n/a", "memGiB=", (os.totalmem()/2**30).toFixed(1))' || true
             node -v || echo "node_rc=$?"
             npm -v || echo "npm_rc=$?"
             python3 --version || echo "python_rc=$?"
@@ -122,10 +124,50 @@ jobs:
           set -o pipefail
           node scripts/prepare.mjs 2>&1 | tee out/qc/prepare.log
 
-      - name: Preflight all scenes, render video & thumbnail
+      - name: Preflight scenes & render thumbnail
         run: |
           set -o pipefail
-          node scripts/render.mjs all 2>&1 | tee out/qc/render.log
+          node scripts/render.mjs preflight 2>&1 | tee out/qc/render.log
+
+      - name: Publish preflight stills & thumbnail
+        if: success()
+        run: |
+          set -uo pipefail
+          DEST=deliveries/atlas-004
+          rm -rf "$DEST"
+          mkdir -p "$DEST/preflight" "$DEST/qc"
+          for f in out/qc/preflight-*.jpg; do
+            [ -f "$f" ] && cp "$f" "$DEST/preflight/" || true
+          done
+          [ -f out/thumbnail.png ] && cp out/thumbnail.png "$DEST/preflight/thumbnail.png" || true
+          for f in out/qc/*.log out/qc/host-tools.log out/qc/ffmpeg-version.txt; do
+            [ -f "$f" ] && cp "$f" "$DEST/qc/" || true
+          done
+          [ -f src/generated/timeline.json ] && cp src/generated/timeline.json "$DEST/qc/timeline.json" || true
+          {
+            echo "stage: preflight-ok"
+            echo "run_id: ${GITHUB_RUN_ID}"
+            echo "source_sha: ${GITHUB_SHA}"
+            date -u +"updated_utc: %Y-%m-%dT%H:%M:%SZ"
+          } > "$DEST/BUILD.txt"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin "${GITHUB_REF_NAME}" || true
+            git rebase "origin/${GITHUB_REF_NAME}" || true
+            git add -f -A "$DEST"
+            if git diff --cached --quiet; then break; fi
+            git commit -q -m "ci(atlas-004): preflight stills run ${GITHUB_RUN_ID}"
+            if git push origin "HEAD:${GITHUB_REF_NAME}"; then break; fi
+            git reset --soft HEAD~1 || true
+            git pull --rebase origin "${GITHUB_REF_NAME}" || true
+            sleep 2
+          done
+
+      - name: Render full video
+        run: |
+          set -o pipefail
+          node scripts/render.mjs video 2>&1 | tee -a out/qc/render.log
 
       - name: Master loudness, subtitles, YouTube pack & QC sheet
         run: |
@@ -138,8 +180,11 @@ jobs:
           set -uo pipefail
           DEST=deliveries/atlas-004
           rm -rf "$DEST"
-          mkdir -p "$DEST/qc" "$DEST/voicebank"
-          for f in out/qc/*.log out/qc/*.txt out/qc/report.json out/qc/preflight-errors.json out/qc/contact-sheet.jpg out/qc/final-y*.jpg; do
+          mkdir -p "$DEST/qc" "$DEST/preflight" "$DEST/voicebank"
+          for f in out/qc/preflight-*.jpg out/thumbnail.png; do
+            [ -f "$f" ] && cp "$f" "$DEST/preflight/" || true
+          done
+          for f in out/qc/*.log out/qc/*.txt out/qc/report.json out/qc/render-progress.json out/qc/preflight-errors.json out/qc/contact-sheet.jpg out/qc/final-y*.jpg; do
             [ -f "$f" ] && cp "$f" "$DEST/qc/" || true
           done
           for f in out/paket-youtube-*.txt out/metadata.json out/naskah-vo.txt out/subtitle-id.srt out/subtitle-id.vtt out/thumbnail.jpg out/*-upload-pack.zip; do
@@ -162,10 +207,11 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for attempt in 1 2 3; do
             git fetch origin "${GITHUB_REF_NAME}" || true
-            git add -A "$DEST"
+            git add -f -A "$DEST"
             if git diff --cached --quiet; then echo "Tidak ada perubahan deliveries."; break; fi
             git commit -q -m "ci(atlas-004): publish run ${GITHUB_RUN_ID} outputs & QC"
             if git push origin "HEAD:${GITHUB_REF_NAME}"; then echo "Deliveries terbit di $DEST"; break; fi
+            git reset --soft HEAD~1 || true
             git pull --rebase origin "${GITHUB_REF_NAME}" || true
             sleep 3
           done
