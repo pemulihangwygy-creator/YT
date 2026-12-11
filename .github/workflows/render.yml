@@ -1,0 +1,133 @@
+name: render-atlas
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - arena/bab2a1b3-yt
+    paths:
+      - "scenes/**"
+      - "src/**"
+      - "scripts/**"
+      - "public/vo/**"
+      - "package.json"
+      - "package-lock.json"
+      - "remotion.config.ts"
+      - "tsconfig.json"
+      - ".github/workflows/render.yml"
+
+concurrency:
+  group: atlas-render-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Verify host tools
+        run: |
+          node -v
+          npm -v
+          python3 --version
+          which ffmpeg ffprobe zip
+          ffmpeg -version | head -1
+          (command -v google-chrome || command -v chromium || command -v chromium-browser || true)
+
+      - name: Guard structure & rules
+        run: |
+          set -euo pipefail
+          test ! -f README.md
+          test -f scenes/ruteRahasiaHijrah.mjs
+          LINES=$(wc -l < scenes/ruteRahasiaHijrah.mjs)
+          echo "scenes/ruteRahasiaHijrah.mjs: $LINES baris"
+          if [ "$LINES" -lt 2000 ] || [ "$LINES" -gt 3000 ]; then
+            echo "File utama wajib 2000-3000 baris, saat ini $LINES"
+            exit 1
+          fi
+          for i in 1 2 3 4 5 6 7 8 9; do
+            test -s "scenes/y${i}.mjs"
+          done
+          if find . -path ./.git -prune -o -iname '*.wav' -print | grep -q .; then
+            echo "File .wav dilarang"
+            exit 1
+          fi
+          if grep -RInE "three|WebGLRenderer|perspective\(" scenes/ --include='*.mjs'; then
+            echo "Terdeteksi indikasi 3D di scenes/"
+            exit 1
+          fi
+          for f in scenes/*.mjs src/*.mjs scripts/*.mjs; do
+            node --check "$f"
+          done
+          python3 -m py_compile scripts/align.py
+
+      - name: Install Node dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Install word aligner (best effort)
+        timeout-minutes: 5
+        continue-on-error: true
+        run: python3 -m pip install --disable-pip-version-check --quiet faster-whisper
+
+      - name: Probe VO & build synchronized timeline
+        run: node scripts/prepare.mjs
+
+      - name: Preflight all scenes, render video & thumbnail
+        run: node scripts/render.mjs all
+
+      - name: Master loudness, subtitles, YouTube pack & QC sheet
+        run: node scripts/finalize.mjs
+
+      - name: Upload deliverables
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: Anakteladan28-Rute-Rahasia-Hijrah-deliverable
+          path: |
+            out/Anakteladan28-Rute-Rahasia-Hijrah.mp4
+            out/Anakteladan28-Rute-Rahasia-Hijrah-upload-pack.zip
+            out/paket-youtube-RuteRahasiaHijrah.txt
+            out/metadata.json
+            out/naskah-vo.txt
+            out/subtitle-id.srt
+            out/subtitle-id.vtt
+            out/thumbnail.jpg
+            out/thumbnail.png
+            out/voicebank/*.mp3
+            out/qc/report.json
+          retention-days: 30
+          if-no-files-found: error
+
+      - name: Upload QC frames
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: atlas-qc-frames
+          path: |
+            out/qc/*.jpg
+            out/qc/*.json
+          retention-days: 14
+          if-no-files-found: ignore
+
+      - name: Dump failure context
+        if: failure()
+        run: |
+          ls -la out out/qc 2>/dev/null || true
+          cat out/qc/preflight-errors.json 2>/dev/null || true

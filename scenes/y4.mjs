@@ -1,0 +1,216 @@
+export default function sceneY4(ctx) {
+  const {
+    h, C, F, local, beat, prog, inv, lerp, clamp, rgba, pointAlong,
+    Group, Txt, Plate, FieldTag, Callout, SourceStamp, ContourHill,
+    MakkahQuarter, Waypoint, RoutePath, FigureRig, NightDial
+  } = ctx;
+
+  const enter = prog(local, 0, 16);
+  const netP = prog(local, beat("network", 0.15, -8), 18);
+  const dayP = prog(local, beat("day", 0.22, -6), 16);
+  const listenP = prog(local, beat("listen", 0.4, -8), 18);
+  const nightP = prog(local, beat("night", 0.52, -4), 20);
+  const reportP = prog(local, beat("report", 0.62, -4), 18);
+  const predawnP = prog(local, beat("predawn", 0.76, -8), 22);
+  const cityP = prog(local, beat("city", 0.9, -6), 18);
+
+  const upPath = [[364, 764], [470, 726], [566, 654], [658, 568], [748, 496]];
+  const downPath = [[748, 496], [700, 606], [606, 704], [492, 784], [340, 816]];
+  const climbT = inv(beat("night", 0.52), beat("report", 0.62) + 10, local);
+  const descendT = inv(beat("predawn", 0.76, -8), beat("city", 0.9), local);
+  let pos = { x: 292, y: 760, angle: 0 };
+  let pose = "stand";
+  let walk = 0;
+  let facing = 1;
+  let carry = null;
+  if (local >= beat("night", 0.52) && local < beat("predawn", 0.76, -8)) {
+    const q = pointAlong(upPath, climbT);
+    pos = q;
+    pose = climbT < 1 ? "climb" : "stand";
+    walk = climbT < 1 ? local / 15 : 0;
+    carry = "scroll";
+    facing = 1;
+  } else if (local >= beat("predawn", 0.76, -8)) {
+    const q = pointAlong(downPath, descendT);
+    pos = descendT >= 1 ? { x: 292, y: 760, angle: 0 } : q;
+    pose = descendT < 1 ? "climb" : "stand";
+    walk = descendT < 1 ? local / 15 : 0;
+    facing = -1;
+    carry = null;
+  }
+
+  const dayWash = 1 - nightP * 0.85 + cityP * 0.65;
+  const nightWash = nightP * (1 - predawnP * 0.75);
+  const phases = [
+    { label: "SIANG", sub: "di tengah Quraisy", p: dayP, on: local < beat("night", 0.52) || cityP > 0.5 },
+    { label: "MALAM", sub: "naik & lapor ke gua", p: nightP, on: local >= beat("night", 0.52) && local < beat("predawn", 0.76, -8) },
+    { label: "PRA-FAJAR", sub: "turun sebelum subuh", p: predawnP, on: local >= beat("predawn", 0.76, -8) && cityP < 0.5 },
+    { label: "PAGI", sub: "tampak seperti biasa", p: cityP, on: cityP > 0.3 }
+  ];
+
+  return h(
+    Group,
+    { opacity: enter },
+    h(
+      Group,
+      { x: 52, y: 130 },
+      ...phases.map((ph, i) => {
+        const w = 232;
+        const x = i * (w + 16);
+        const col = ph.on ? C.brassDeep : C.inkFaint;
+        return h(
+          Group,
+          { key: `ph${i}`, x, opacity: clamp(ph.p * 1.4 + 0.15) },
+          h("rect", {
+            x: 0,
+            y: 0,
+            width: w,
+            height: 72,
+            rx: 3,
+            fill: ph.on ? C.brassPale : C.paperLight,
+            stroke: ph.on ? C.brassDeep : C.hairline,
+            strokeWidth: ph.on ? 1.8 : 1
+          }),
+          h(Txt, { x: 16, y: 28, size: 14, weight: 800, spacing: 1.3, fill: col, children: `${i + 1}. ${ph.label}` }),
+          h(Txt, { x: 16, y: 52, size: 12, weight: 600, fill: C.inkSoft, children: ph.sub }),
+          i < 3 ? h("path", { d: `M ${w + 3} 36 l 9 0 m -4 -4 l 4 4 l -4 4`, stroke: C.brassDeep, strokeWidth: 1.6, fill: "none" }) : null
+        );
+      })
+    ),
+    h(
+      Plate,
+      {
+        x: 52,
+        y: 224,
+        w: 976,
+        h: 772,
+        title: "SIKLUS HARIAN ‘ABDULLAH BIN ABI BAKAR",
+        code: "FIG. 04-A",
+        tone: "brass",
+        p: enter,
+        footer: "Pemuda yang cerdas dan cermat: menginap dekat gua, pagi kembali berada bersama Quraisy · Bukhari 3905"
+      },
+      h("rect", { x: 12, y: 12, width: 952, height: 704, fill: C.brassPale, opacity: 0.22 * clamp(dayWash) }),
+      h("rect", { x: 12, y: 12, width: 952, height: 704, fill: C.nightInk, opacity: 0.16 * nightWash }),
+      h("rect", { x: 12, y: 12, width: 952, height: 704, fill: C.verdigrisPale, opacity: 0.3 * predawnP * (1 - cityP) }),
+      h("line", { x1: 492, y1: 24, x2: 492, y2: 700, stroke: C.hairline, strokeWidth: 0.9, strokeDasharray: "4 5" }),
+      h(Txt, { x: 32, y: 44, size: 12, family: F.mono, weight: 600, spacing: 1, fill: C.inkSoft, children: "KOTA MAKKAH · SIANG" }),
+      h(Txt, { x: 944, y: 44, size: 12, family: F.mono, weight: 600, spacing: 1, anchor: "end", fill: C.nightInk, children: "LERENG TSUR · MALAM" }),
+      h(ContourHill, { cx: 760, cy: 468, rx: 196, ry: 200, rings: 8, seed: 12, p: enter, fillTop: C.stone, label: "Jabal Tsur" }),
+      h("path", { d: "M 716 468 Q 746 442 782 458 L 788 482 L 716 486 Z", fill: C.cave, stroke: C.ink, strokeWidth: 1.4 }),
+      h(Waypoint, { x: 752, y: 468, label: "Gua", sub: "titik lapor", tone: "brass", p: netP, dx: 18, dy: -18 }),
+      h(MakkahQuarter, { x: 26, y: 480, w: 446, h: 210, p: dayP, seed: 24, tone: "brass" }),
+      h(RoutePath, { points: upPath, p: Math.max(netP * 0.35, climbT), tone: "brass", width: 2.6, dashed: true, ticks: true }),
+      h(RoutePath, { points: downPath, p: predawnP > 0 ? Math.max(0.2, descendT) : 0, tone: "verdigris", width: 2.4, dashed: true, ticks: false }),
+      h(FigureRig, {
+        x: 176,
+        y: 688,
+        scale: 0.92,
+        facing: 1,
+        robe: C.paperDeep,
+        cloak: C.stoneDark,
+        turban: C.stone,
+        armR: -12,
+        foreR: -30,
+        seed: 5
+      }),
+      h(FigureRig, {
+        x: 226,
+        y: 692,
+        scale: 0.88,
+        facing: -1,
+        robe: C.stone,
+        cloak: C.leatherDeep,
+        turban: C.paperDeep,
+        headTilt: listenP * -5,
+        seed: 6
+      }),
+      h(FigureRig, {
+        x: pos.x,
+        y: pos.y,
+        scale: 1.04,
+        facing,
+        pose,
+        walk,
+        robe: C.paperLight,
+        robeShade: C.brassPale,
+        cloak: C.brassDeep,
+        turban: C.paperLight,
+        beard: false,
+        sash: C.terraDeep,
+        headTilt: listenP > 0.2 && nightP < 0.2 ? 6 : 0,
+        armR: reportP > 0.2 && climbT >= 1 ? 42 : 16,
+        foreR: reportP > 0.2 && climbT >= 1 ? -10 : -20,
+        carry,
+        seed: 2
+      }),
+      listenP > 0.04 && nightP < 0.3
+        ? h(Callout, {
+            x: 32,
+            y: 88,
+            tx: 292,
+            ty: 620,
+            label: "MENYIMAK RENCANA",
+            sub: "berbaur tanpa mencurigakan",
+            tone: "brass",
+            p: listenP,
+            width: 226
+          })
+        : null,
+      reportP > 0.04 && predawnP < 0.3
+        ? h(FieldTag, {
+            x: 560,
+            y: 92,
+            label: "KABAR MALAM",
+            sub: "rencana Quraisy disampaikan",
+            tone: "brass",
+            p: reportP,
+            width: 232
+          })
+        : null,
+      predawnP > 0.04
+        ? h(FieldTag, {
+            x: 536,
+            y: 632,
+            label: cityP > 0.4 ? "PAGI: KEMBALI DI KOTA" : "SEBELUM FAJAR: TURUN",
+            sub: cityP > 0.4 ? "seakan bermalam di Makkah" : "menjaga rutinitas pagi",
+            tone: "verdigris",
+            p: predawnP,
+            width: 236
+          })
+        : null,
+      h(FieldTag, { x: 118, y: 528, label: "‘ABDULLAH", sub: "bin Abi Bakar", tone: "brass", p: dayP, width: 140 })
+    ),
+    h(
+      Plate,
+      {
+        x: 52,
+        y: 1020,
+        w: 976,
+        h: 416,
+        title: "MENGAPA POLA INI EFEKTIF?",
+        code: "FIG. 04-B",
+        tone: "brass",
+        p: netP
+      },
+      ...[
+        ["01", "Sumber langsung", ["Informasi diambil dari pusat", "pembicaraan Quraisy di Makkah,", "bukan dari tebakan jarak jauh."]],
+        ["02", "Alibi rutin", ["Kehadiran pagi di tengah kota", "menjaga pergerakan malamnya", "tetap tampak seperti biasa."]],
+        ["03", "Diulang disiplin", ["Pola yang sama dijaga rapi", "sepanjang tiga malam", "persembunyian di Jabal Tsur."]]
+      ].map(([no, title, lines], i) =>
+        h(
+          Group,
+          { key: `rs${i}`, x: 24 + i * 314, y: 30 },
+          h("rect", { x: 0, y: 0, width: 296, height: 256, rx: 2, fill: i === 1 ? rgba(C.brassPale, 0.4) : C.paperLight, stroke: C.hairline, strokeWidth: 1 }),
+          h(Txt, { x: 18, y: 38, size: 26, family: F.serif, weight: 700, fill: C.brassDeep, children: no }),
+          h("line", { x1: 18, y1: 52, x2: 90, y2: 52, stroke: C.brass, strokeWidth: 2 }),
+          h(Txt, { x: 18, y: 88, size: 18, family: F.serif, weight: 700, fill: C.ink, children: title }),
+          ...lines.map((line, ln) =>
+            h(Txt, { key: `ln${ln}`, x: 18, y: 124 + ln * 24, size: 12.5, weight: 500, fill: C.inkSoft, children: line })
+          )
+        )
+      ),
+      h(SourceStamp, { x: 24, y: 314, text: "HR. AL-BUKHARI 3905", sub: "tiga malam berturut-turut", tone: "brass", p: reportP, w: 290 })
+    )
+  );
+}
