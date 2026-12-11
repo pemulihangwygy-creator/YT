@@ -140,14 +140,14 @@ export default function sceneY8(ctx) {
       },
       h(
         Group,
-        { x: 118, y: 132, opacity: 0.55 + offerP * 0.45 },
+        { x: 118, y: 132 },
         h("path", { d: "M -34 -22 Q -42 18 -30 44 Q 0 56 30 44 Q 42 18 34 -22 Q 0 -34 -34 -22 Z", fill: C.leatherLight, stroke: C.leatherDeep, strokeWidth: 1.6 }),
         h("path", { d: "M -26 -22 Q 0 -12 26 -22 M 0 -24 l -12 -14 M 0 -24 l 12 -14", fill: "none", stroke: C.leatherDeep, strokeWidth: 2.4 }),
         h(Txt, { x: 0, y: 82, size: 11.5, family: F.mono, weight: 600, anchor: "middle", fill: C.inkSoft, children: "ZĀD · BEKAL" })
       ),
       h(
         Group,
-        { x: 318, y: 132, opacity: 0.55 + offerP * 0.45 },
+        { x: 318, y: 132 },
         h("rect", { x: -46, y: 22, width: 92, height: 24, rx: 3, fill: C.brassPale, stroke: C.brassDeep, strokeWidth: 1.4 }),
         ...[0, 1, 2, 3, 4].map((i) =>
           h("ellipse", { key: `mc${i}`, cx: -24 + i * 12, cy: 18 - (i % 2) * 8, rx: 11, ry: 4.5, fill: "url(#brassFace)", stroke: C.brassDeep, strokeWidth: 1 })
@@ -162,9 +162,16 @@ export default function sceneY8(ctx) {
             h("path", { d: "M 196 124 l 20 22 l 42 -48", fill: "none", stroke: C.verdigrisDeep, strokeWidth: 5, strokeLinecap: "round", strokeLinejoin: "round" }),
             h(SourceStamp, { x: 84, y: 240, w: 284, text: "0 DIAMBIL · 0 DIMINTA", sub: "tidak menerima bekal maupun harta", tone: "verdigris", p: refuseP })
           )
-        : null,
-      h(Txt, { x: 24, y: 334, size: 13.5, weight: 600, fill: C.inkSoft, children: "Pengejar hadiah justru menawarkan bekal & hartanya;" }),
-      h(Txt, { x: 24, y: 358, size: 13.5, weight: 600, fill: C.inkSoft, children: "tidak satu pun diambil sebagai imbalan duniawi." }),
+        : h(
+            Group,
+            { x: 56, y: 240 },
+            h("rect", { x: 0, y: 0, width: 340, height: 56, rx: 2, fill: rgba(C.brassPale, 0.35), stroke: C.brassDeep, strokeWidth: 1 }),
+            h(Txt, { x: 170, y: 24, size: 12, weight: 800, spacing: 1, anchor: "middle", fill: C.brassDeep, children: "TAWARAN DUNIAWI SURĀQAH" }),
+            h(Txt, { x: 170, y: 43, size: 11, weight: 600, anchor: "middle", fill: C.inkSoft, children: "diuji: diambil atau ditinggalkan?" })
+          ),
+      h("line", { x1: 24, y1: 316, x2: 24 + 404 * offerP, y2: 316, stroke: C.brassDeep, strokeWidth: 2 }),
+      h(Txt, { x: 24, y: 342, size: 13.5, weight: 600, fill: C.ink, children: "Pengejar hadiah justru menawarkan bekal & hartanya;" }),
+      h(Txt, { x: 24, y: 366, size: 13.5, weight: 600, fill: C.inkSoft, children: "tidak satu pun diambil sebagai imbalan duniawi." }),
       h(FieldTag, {
         x: 24,
         y: 404,

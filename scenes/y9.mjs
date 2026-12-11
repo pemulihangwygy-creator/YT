@@ -169,8 +169,8 @@ export default function sceneY9(ctx) {
             strokeWidth: 2.6
           }),
           h(SynthesisPillars, {
-            x: 139,
-            y: 270,
+            x: 123,
+            y: 268,
             p1,
             p2,
             p3,

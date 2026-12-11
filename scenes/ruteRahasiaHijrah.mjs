@@ -1267,6 +1267,7 @@ export function MakkahQuarter({ x, y, w = 360, h: height = 190, p = 1, seed = 21
 export function Waypoint({ x, y, label, sub, tone = "verdigris", p = 1, shape = "circle", align = "start", dx = 16, dy = -12 }) {
   const accent = toneColor(tone);
   const s = easeBack(p);
+  const haloW = label ? Math.max(label.length * 7.4, sub ? sub.length * 5.9 : 0) + 14 : 0;
   return h(
     Group,
     { opacity: clamp(p * 1.5) },
@@ -1285,7 +1286,16 @@ export function Waypoint({ x, y, label, sub, tone = "verdigris", p = 1, shape = 
       ? h(
           Group,
           { x: x + dx, y: y + dy, opacity: clamp((p - 0.25) / 0.5) },
-          h("rect", { x: align === "end" ? -(label.length * 9.5 + 14) : -6, y: -16, width: label.length * 9.5 + 14, height: sub ? 34 : 22, rx: 2, fill: rgba(PAL.paperLight, 0.9) }),
+          h("rect", {
+            x: align === "end" ? -(haloW - 6) : align === "middle" ? -haloW / 2 : -6,
+            y: -16,
+            width: haloW,
+            height: sub ? 32 : 21,
+            rx: 2,
+            fill: rgba(PAL.paperLight, 0.88),
+            stroke: rgba(accent, 0.28),
+            strokeWidth: 0.7,
+          }),
           h(Txt, { x: 0, y: 0, size: 15, family: FONT.serif, weight: 700, anchor: align, fill: PAL.ink, children: label }),
           sub
             ? h(Txt, { x: 0, y: 13, size: 9.8, family: FONT.mono, weight: 500, anchor: align, fill: accent, children: sub })
@@ -1466,6 +1476,7 @@ export function FigureRig(props) {
     foreR = -18,
     opacity = 1,
     carry = null,
+    spearDown = 0,
     rim = PAL.brassPale,
     seed = 1,
   } = props;
@@ -1653,7 +1664,34 @@ export function FigureRig(props) {
             })
           : carry === "rope"
             ? h("path", { d: `M ${fmt(frontHand.ex)} ${fmt(frontHand.ey)} q 26 12 58 6`, fill: "none", stroke: PAL.leatherDeep, strokeWidth: 2 })
-            : null,
+            : carry === "spear"
+              ? (() => {
+                  const tilt = (lerp(-12, -54, spearDown) * Math.PI) / 180;
+                  const sx = Math.sin(tilt);
+                  const sy = Math.cos(tilt);
+                  const tx = frontHand.ex - sx * 74;
+                  const ty = frontHand.ey - sy * 74;
+                  return h(
+                    Group,
+                    null,
+                    h("line", {
+                      x1: fmt(tx),
+                      y1: fmt(ty),
+                      x2: fmt(frontHand.ex + sx * 58),
+                      y2: fmt(frontHand.ey + sy * 58),
+                      stroke: PAL.leatherDeep,
+                      strokeWidth: 2.6,
+                      strokeLinecap: "round",
+                    }),
+                    h("path", {
+                      d: `M ${fmt(tx)} ${fmt(ty)} l ${fmt(-sx * 13 - sy * 3.4)} ${fmt(-sy * 13 + sx * 3.4)} l ${fmt(sy * 6.8)} ${fmt(-sx * 6.8)} Z`,
+                      fill: PAL.inkSoft,
+                      stroke: PAL.ink,
+                      strokeWidth: 0.7,
+                    }),
+                  );
+                })()
+              : null,
     ),
     frontLeg,
   );
@@ -1974,33 +2012,27 @@ export function HorseRig(props) {
         ? h(
             Group,
             { y: bodyY * 0.6 },
-            h("path", { d: "M -4 -98 L 14 -72 L 22 -48", fill: "none", stroke: PAL.inkSoft, strokeWidth: 7, strokeLinecap: "round" }),
+            h("path", { d: "M -8 -100 L 10 -74 L 20 -50", fill: "none", stroke: PAL.inkSoft, strokeWidth: 7, strokeLinecap: "round" }),
+            h("path", { d: "M 16 -52 l 10 2 l 0 5 l -12 -1 Z", fill: PAL.leatherDeep, stroke: PAL.ink, strokeWidth: 0.9 }),
             h(FigureRig, {
-              x: -4,
-              y: -82,
-              scale: 0.78,
+              x: -6,
+              y: -50,
+              scale: 0.75,
               facing: 1,
               robe: PAL.paperDeep,
               robeShade: PAL.stone,
               cloak: PAL.leatherDeep,
               turban: PAL.paperLight,
               lean: riderLean + sk * 10,
-              armR: lerp(-64, -18, spearDown),
-              foreR: -18,
-              armL: -8,
+              armR: lerp(-58, -32, spearDown),
+              foreR: lerp(-24, -16, spearDown),
+              armL: -18,
+              foreL: -26,
+              carry: "spear",
+              spearDown,
               seed: 4,
               beard: true,
             }),
-            h("line", {
-              x1: lerp(34, 24, spearDown),
-              y1: lerp(-176, -118, spearDown),
-              x2: lerp(42, -12, spearDown),
-              y2: lerp(-42, -58, spearDown),
-              stroke: PAL.leatherDeep,
-              strokeWidth: 2.6,
-              strokeLinecap: "round",
-            }),
-            h("path", { d: `M ${fmt(lerp(34, 24, spearDown))} ${fmt(lerp(-176, -118, spearDown))} l 4 12 l -7 -1 Z`, fill: PAL.inkSoft }),
           )
         : null,
     ),
@@ -2346,7 +2378,7 @@ export function MythCheckPlate({ x, y, w = 900, h: height = 430, sketchP = 1, we
         y1: 165,
         x2: fmt(180 + Math.cos(a) * 78 * sketchP),
         y2: fmt(165 + Math.sin(a) * 68 * sketchP),
-        stroke: PAL.inkFaint,
+        stroke: PAL.inkSoft,
         strokeWidth: 0.9,
         strokeDasharray: "3 3",
       }),
@@ -2358,30 +2390,31 @@ export function MythCheckPlate({ x, y, w = 900, h: height = 430, sketchP = 1, we
       const a = (i / 8) * TAU;
       pts.push([ 180 + Math.cos(a) * (ring / 4) * 78 * sketchP, 165 + Math.sin(a) * (ring / 4) * 68 * sketchP ]);
     }
-    web.push(h("path", { key: `wc${ring}`, d: ptsToLine(pts, true), fill: "none", stroke: PAL.inkFaint, strokeWidth: 0.8, strokeDasharray: "3 3" }));
+    web.push(h("path", { key: `wc${ring}`, d: ptsToLine(pts, true), fill: "none", stroke: PAL.inkSoft, strokeWidth: 0.8, strokeDasharray: "3 3" }));
   }
   const dove = (dx, flip) =>
     h(
       Group,
-      { key: `dv${dx}`, x: dx, y: 262, scale: 1, flip, opacity: sketchP },
-      h("ellipse", { cx: 0, cy: 0, rx: 18, ry: 10, fill: PAL.paperDeep, stroke: PAL.inkFaint, strokeWidth: 1.2 }),
-      h("circle", { cx: 14, cy: -8, r: 6.5, fill: PAL.paperDeep, stroke: PAL.inkFaint, strokeWidth: 1.1 }),
+      { key: `dv${dx}`, x: dx, y: 262, scale: 1, flip, opacity: Math.max(0.65, sketchP) },
+      h("ellipse", { cx: 0, cy: 0, rx: 18, ry: 10, fill: PAL.paperDeep, stroke: PAL.inkSoft, strokeWidth: 1.2 }),
+      h("circle", { cx: 14, cy: -8, r: 6.5, fill: PAL.paperDeep, stroke: PAL.inkSoft, strokeWidth: 1.1 }),
       h("path", { d: "M 20 -8 l 6 2 l -6 2 Z", fill: PAL.brass }),
-      h("path", { d: "M -12 -2 q 10 -12 20 -2 q -8 8 -20 2 Z", fill: PAL.stone, stroke: PAL.inkFaint, strokeWidth: 0.9 }),
+      h("path", { d: "M -12 -2 q 10 -12 20 -2 q -8 8 -20 2 Z", fill: PAL.stone, stroke: PAL.inkSoft, strokeWidth: 0.9 }),
     );
   const solidCard = (cx, title, arabic, sub, p, tone) => {
     const on = p > 0.2;
     const col = on ? toneColor(tone) : PAL.inkSoft;
     return h(
       Plate,
-      { x: cx, y: 104, w: 218, h: 204, title, code: on ? "PASTI ✓" : "DALIL", tone: on ? tone : "ink", p: 1 },
-      h("rect", { x: 14, y: 14, width: 190, height: 3, fill: col, opacity: on ? 1 : 0.35 }),
-      h(Txt, { x: 109, y: 72, size: 26, family: FONT.arabic, weight: 700, anchor: "middle", fill: col, children: arabic }),
-      h("line", { x1: 26, y1: 90, x2: fmt(26 + 166 * Math.max(0.3, easeOut(p))), y2: 90, stroke: col, strokeWidth: on ? 1.8 : 0.8 }),
-      h(Txt, { x: 109, y: 118, size: 12.5, weight: 700, anchor: "middle", fill: PAL.ink, children: sub }),
-      h(Txt, { x: 109, y: 140, size: 11, family: FONT.mono, anchor: "middle", fill: PAL.inkSoft, children: tone === "verdigris" ? "Al-Qur'an · qat'i" : "Hadis shahih" }),
-      h("rect", { x: 42, y: 160, width: 134, height: 24, rx: 2, fill: on ? tonePale(tone) : PAL.paperDeep, stroke: col, strokeWidth: 1 }),
-      h(Txt, { x: 109, y: 176, size: 10.5, weight: 800, anchor: "middle", fill: col, children: on ? "PIJAKAN KOKOH" : "SUMBER PASTI" }),
+      { x: cx, y: 104, w: 252, h: 204, title, tone: on ? tone : "ink", p: 1 },
+      h("rect", { x: 14, y: 14, width: 224, height: 3, fill: col, opacity: on ? 1 : 0.4 }),
+      h(Txt, { x: 126, y: 72, size: 26, family: FONT.arabic, weight: 700, anchor: "middle", fill: col, children: arabic }),
+      h("line", { x1: 34, y1: 90, x2: 218, y2: 90, stroke: PAL.hairline, strokeWidth: 0.8 }),
+      h("line", { x1: 34, y1: 90, x2: fmt(34 + 184 * Math.max(0.3, easeOut(p))), y2: 90, stroke: col, strokeWidth: on ? 1.8 : 1 }),
+      h(Txt, { x: 126, y: 118, size: 12.5, weight: 700, anchor: "middle", fill: PAL.ink, children: sub }),
+      h(Txt, { x: 126, y: 140, size: 11, family: FONT.mono, anchor: "middle", fill: PAL.inkSoft, children: tone === "verdigris" ? "Al-Qur'an · qat'i" : "Hadis shahih" }),
+      h("rect", { x: 56, y: 160, width: 140, height: 24, rx: 2, fill: on ? tonePale(tone) : PAL.paperDeep, stroke: col, strokeWidth: 1 }),
+      h(Txt, { x: 126, y: 176, size: 10.5, weight: 800, anchor: "middle", fill: col, children: on ? "PIJAKAN KOKOH" : "SUMBER PASTI" }),
     );
   };
   return h(
@@ -2389,20 +2422,20 @@ export function MythCheckPlate({ x, y, w = 900, h: height = 430, sketchP = 1, we
     { x, y },
     h(
       Group,
-      null,
-      h("rect", { x: 16, y: 54, width: 336, height: 272, rx: 3, fill: rgba(PAL.paperDeep, 0.55), stroke: PAL.inkFaint, strokeWidth: 1.4, strokeDasharray: "7 5" }),
-      h(FieldTag, { x: 30, y: 36, label: "ILUSTRASI POPULER", sub: "bukan pijakan video ini", tone: "ink", p: sketchP }),
+      { opacity: 0.85 + 0.15 * clamp(sketchP) },
+      h("rect", { x: 16, y: 54, width: 336, height: 272, rx: 3, fill: rgba(PAL.paperDeep, 0.55), stroke: PAL.inkSoft, strokeWidth: 1.3, strokeDasharray: "7 5" }),
+      h(FieldTag, { x: 30, y: 36, label: "ILUSTRASI POPULER", sub: "bukan pijakan video ini", tone: "ink", p: 1 }),
       ...web,
-      h("ellipse", { cx: 180, cy: 269, rx: 62, ry: 9, fill: "none", stroke: PAL.inkFaint, strokeWidth: 1 }),
+      h("ellipse", { cx: 180, cy: 269, rx: 62, ry: 9, fill: "none", stroke: PAL.inkSoft, strokeWidth: 1 }),
       dove(152, false),
       dove(212, true),
-      h(Txt, { x: 184, y: 310, size: 12, family: FONT.serif, italic: true, anchor: "middle", fill: PAL.inkSoft, children: "sarang laba-laba & dua merpati" }),
-      weakP > 0.02
-        ? h(SourceStamp, { x: 30, y: 340, w: 312, text: "DIPERSELISIHKAN · LEMAH", sub: "al-Albani: Dha'ifah 1128/1129/1189", tone: "terra", rotate: -1.5, p: weakP })
-        : null,
+      h(Txt, { x: 184, y: 310, size: 12, family: FONT.serif, italic: true, anchor: "middle", fill: PAL.inkSoft, children: "sarang laba-laba & dua merpati" })
     ),
-    solidCard( 392, "QS. AT-TAUBAH: 40", "إِنَّ اللَّهَ مَعَنَا", "Allah menolong & menyertai", quranP, "verdigris" ),
-    solidCard( 634, "BUKHARI · MUSLIM", "اللَّهُ ثَالِثُهُمَا", "Bukhari 3653 · Muslim 2381", hadithP, "olive" ),
+    weakP > 0.02
+      ? h(SourceStamp, { x: 30, y: 340, w: 312, text: "DIPERSELISIHKAN · LEMAH", sub: "al-Albani: Dha'ifah 1128/1129/1189", tone: "terra", rotate: -1.5, p: weakP })
+      : h(Txt, { x: 30, y: 364, size: 11.5, family: FONT.mono, fill: PAL.inkSoft, children: "menunggu uji takhrij riwayat…" }),
+    solidCard( 378, "QS. AT-TAUBAH [9]: 40", "إِنَّ اللَّهَ مَعَنَا", "Allah menolong & menyertai", quranP, "verdigris" ),
+    solidCard( 648, "BUKHARI · MUSLIM", "اللَّهُ ثَالِثُهُمَا", "Bukhari 3653 · Muslim 2381", hadithP, "olive" ),
     weakP > 0.3
       ? h(Txt, {
           x: 392,
@@ -2436,8 +2469,10 @@ export function SynthesisPillars({ x, y, p1 = 0, p2 = 0, p3 = 0, p4 = 0, maxim1 
     { title: "INFORMASI", sub: "dijaga 3 malam", tone: "brass", p: p2, glyph: "eye" },
     { title: "KEAHLIAN", sub: "ahli jalur dipakai", tone: "verdigris", p: p3, glyph: "compass" },
   ];
-  const colW = 250;
-  const gap = 26;
+  const colW = 262;
+  const gap = 24;
+  const totalW = colW * 3 + gap * 2;
+  const p4On = p4 > 0.2;
   return h(
     Group,
     { x, y },
@@ -2447,9 +2482,12 @@ export function SynthesisPillars({ x, y, p1 = 0, p2 = 0, p3 = 0, p4 = 0, maxim1 
       const col = toneColor(c.tone);
       return h(
         Group,
-        { key: `pil${i}`, x: cx, y: (1 - cp) * 26, opacity: clamp(c.p * 1.5) },
-        h("rect", { x: 0, y: 0, width: colW, height: 238, rx: 3, fill: PAL.paperLight, stroke: col, strokeWidth: 1.5 }),
-        h("rect", { x: 0, y: 0, width: colW, height: 12, fill: col }),
+        { key: `pil${i}`, x: cx, y: (1 - cp) * 14 },
+        h("rect", { x: 0, y: 0, width: colW, height: 238, rx: 3, fill: PAL.paperLight, stroke: col, strokeWidth: c.p > 0.2 ? 1.6 : 0.9, strokeOpacity: c.p > 0.2 ? 1 : 0.45 }),
+        h("rect", { x: 0, y: 0, width: colW, height: 12, fill: col, opacity: c.p > 0.2 ? 1 : 0.3 }),
+        h(
+          Group,
+          { opacity: 0.45 + 0.55 * clamp(c.p * 1.5) },
         h("rect", { x: 14, y: 24, width: colW - 28, height: 6, fill: tonePale(c.tone), stroke: col, strokeWidth: 0.8 }),
         h("line", { x1: 28, y1: 42, x2: 28, y2: 166, stroke: col, strokeWidth: 2 }),
         h("line", { x1: colW - 28, y1: 42, x2: colW - 28, y2: 166, stroke: col, strokeWidth: 2 }),
@@ -2469,30 +2507,45 @@ export function SynthesisPillars({ x, y, p1 = 0, p2 = 0, p3 = 0, p4 = 0, maxim1 
         h("rect", { x: 10, y: 168, width: colW - 20, height: 8, fill: tonePale(c.tone), stroke: col, strokeWidth: 0.8 }),
         h(Txt, { x: colW / 2, y: 202, size: 15, weight: 800, spacing: 1.2, anchor: "middle", fill: col, children: c.title }),
         h(Txt, { x: colW / 2, y: 222, size: 12.5, weight: 600, anchor: "middle", fill: PAL.inkSoft, children: c.sub }),
+        h("rect", { x: 24, y: 230, width: (colW - 48) * cp, height: 3, fill: col })
+        )
       );
     }),
     h(
       Group,
-      { y: 254, opacity: clamp(p4 * 1.4) },
-      h("rect", { x: -6, y: (1 - easeOut(p4)) * -12, width: colW * 3 + gap * 2 + 12, height: 58, rx: 3, fill: PAL.verdigrisDeep, stroke: PAL.ink, strokeWidth: 1.4 }),
+      { y: 254 },
+      h("rect", {
+        x: -6,
+        y: 0,
+        width: totalW + 12,
+        height: 58,
+        rx: 3,
+        fill: p4On ? PAL.verdigrisDeep : PAL.verdigrisPale,
+        fillOpacity: p4On ? 1 : 0.45,
+        stroke: PAL.verdigrisDeep,
+        strokeWidth: p4On ? 1.5 : 0.9,
+        strokeOpacity: p4On ? 1 : 0.45,
+      }),
       h(Txt, {
-        x: (colW * 3 + gap * 2) / 2,
-        y: 36 + (1 - easeOut(p4)) * -12,
+        x: totalW / 2,
+        y: 36,
         size: 17,
         weight: 800,
         spacing: 1.5,
         anchor: "middle",
-        fill: PAL.paperLight,
+        fill: p4On ? PAL.paperLight : PAL.verdigrisDeep,
+        opacity: p4On ? 1 : 0.65,
         children: "LALU HASIL DISERAHKAN KEPADA ALLAH",
       }),
+      h("rect", { x: 0, y: 55, width: totalW * easeOut(p4), height: 3, fill: p4On ? PAL.brassPale : PAL.verdigrisMid })
     ),
     maxim1 > 0.02
       ? h(
           Group,
-          { y: 346, opacity: clamp(maxim1 * 1.5) },
-          h(Txt, { x: (colW * 3 + gap * 2) / 2, y: 0, size: 34, family: FONT.serif, weight: 700, anchor: "middle", fill: PAL.ink, children: "Ikhtiar serapat mungkin," }),
+          { y: 340, opacity: clamp(maxim1 * 1.5) },
+          h(Txt, { x: totalW / 2, y: 0, size: 34, family: FONT.serif, weight: 700, anchor: "middle", fill: PAL.ink, children: "Ikhtiar serapat mungkin," }),
           h(Txt, {
-            x: (colW * 3 + gap * 2) / 2,
+            x: totalW / 2,
             y: 44,
             size: 36,
             family: FONT.serif,
@@ -2503,9 +2556,19 @@ export function SynthesisPillars({ x, y, p1 = 0, p2 = 0, p3 = 0, p4 = 0, maxim1 
             opacity: clamp(maxim2 * 1.5),
             children: "hati setenang mungkin.",
           }),
-          h("line", { x1: 180, y1: 62, x2: fmt(180 + 440 * easeOut(maxim2)), y2: 62, stroke: PAL.terra, strokeWidth: 2.2 }),
+          h("line", { x1: totalW / 2 - 220, y1: 62, x2: fmt(totalW / 2 - 220 + 440 * easeOut(maxim2)), y2: 62, stroke: PAL.terra, strokeWidth: 2.2 }),
         )
-      : null,
+      : h(Txt, {
+          x: totalW / 2,
+          y: 350,
+          size: 14,
+          family: FONT.serif,
+          italic: true,
+          anchor: "middle",
+          fill: PAL.inkSoft,
+          opacity: 0.75,
+          children: "empat lapis disiplin: kendaraan · informasi · keahlian · tawakal",
+        }),
   );
 }
 
@@ -2851,13 +2914,41 @@ export function PosterCard() {
         h(ContourHill, { cx: 830, cy: 1040, rx: 150, ry: 200, rings: 6, seed: 17, p: 1 }),
         h(RoutePath, { points: routeNorth, p: 1, tone: "terra", width: 3.5, dashed: true }),
         h(RoutePath, { points: routeSouth, p: 1, tone: "verdigris", width: 5 }),
-        h(Waypoint, { x: 615, y: 642, label: "Yatsrib / Madinah", sub: "TUJUAN · UTARA", tone: "terra", dx: 18, dy: -8 }),
+        h(Waypoint, { x: 615, y: 642, label: "Yatsrib / Madinah", sub: "TUJUAN · UTARA", tone: "terra", dx: 18, dy: -6 }),
         h(Waypoint, { x: 520, y: 1010, label: "Makkah", tone: "ink", dx: 18, dy: 6 }),
         h(Waypoint, { x: 456, y: 1218, label: "Gua Tsur", sub: "3 MALAM · SELATAN", tone: "verdigris", shape: "cave", dx: 18, dy: 12 }),
         h(CompassRose, { cx: 876, cy: 470, r: 62, p: 1 }),
-        h(SourceStamp, { x: 600, y: 1290, text: "BUKHARI 3905 · QS 9:40", tone: "verdigris", rotate: -2, p: 1, w: 340 }),
-        h(CamelRig, { x: 620, y: 1445, scale: 0.82, facing: -1, walk: 0.2 }),
-        h(CamelRig, { x: 790, y: 1455, scale: 0.72, facing: -1, walk: 0.6 }),
+        h(SourceStamp, { x: 584, y: 1284, text: "BUKHARI 3905 · QS 9:40", tone: "verdigris", rotate: 0, p: 1, w: 326 }),
+        h(CamelRig, { x: 646, y: 1466, scale: 0.96, facing: -1, walk: 0.2 }),
+        h(CamelRig, { x: 842, y: 1482, scale: 0.84, facing: -1, walk: 0.6 }),
+        h(
+          Group,
+          { x: 54, y: 1566 },
+          h("rect", { x: 0, y: 0, width: 972, height: 116, rx: 3, fill: PAL.verdigrisDeep, stroke: PAL.ink, strokeWidth: 1.5 }),
+          ...[
+            ["4 BULAN", "2 unta disiapkan"],
+            ["3 MALAM", "kabar & susu di Tsur"],
+            ["1 PANDU", "ahli jalur pesisir"],
+          ].map(([big, small], i) =>
+            h(
+              Group,
+              { key: `th${i}`, x: 24 + i * 314 },
+              i > 0 ? h("line", { x1: -14, y1: 22, x2: -14, y2: 94, stroke: PAL.verdigrisMid, strokeWidth: 1.2 }) : null,
+              h(Txt, { x: 0, y: 50, size: 30, family: FONT.serif, weight: 700, fill: PAL.paperLight, children: big }),
+              h(Txt, { x: 0, y: 82, size: 16, weight: 600, fill: PAL.brassPale, children: small }),
+            ),
+          ),
+        ),
+        h(Txt, {
+          x: 54,
+          y: 1726,
+          size: 18,
+          family: FONT.serif,
+          weight: 700,
+          fill: PAL.ink,
+          children: "Bukan sekadar bersembunyi — strategi rapi & tawakal.",
+        }),
+        h("line", { x1: 54, y1: 1746, x2: 420, y2: 1746, stroke: PAL.terra, strokeWidth: 2.6 }),
       ),
     ),
     h(Watermark),

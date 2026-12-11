@@ -96,6 +96,71 @@ export default function sceneY4(ctx) {
       h("line", { x1: 492, y1: 24, x2: 492, y2: 700, stroke: C.hairline, strokeWidth: 0.9, strokeDasharray: "4 5" }),
       h(Txt, { x: 32, y: 44, size: 12, family: F.mono, weight: 600, spacing: 1, fill: C.inkSoft, children: "KOTA MAKKAH · SIANG" }),
       h(Txt, { x: 944, y: 44, size: 12, family: F.mono, weight: 600, spacing: 1, anchor: "end", fill: C.nightInk, children: "LERENG TSUR · MALAM" }),
+      h(
+        Group,
+        { opacity: 0.9 },
+        h("path", { d: "M 566 196 Q 742 66 920 196", fill: "none", stroke: C.hairline, strokeWidth: 1, strokeDasharray: "4 4" }),
+        h("line", { x1: 548, y1: 196, x2: 938, y2: 196, stroke: C.hairline, strokeWidth: 0.9 }),
+        h(
+          Group,
+          { x: 584, y: 170, opacity: dayP > 0.2 && nightP < 0.4 ? 1 : 0.45 },
+          h("circle", { cx: 0, cy: 0, r: 11, fill: C.brassPale, stroke: C.brassDeep, strokeWidth: 1.5 }),
+          ...[0, 1, 2, 3, 4, 5, 6, 7].map((k) => {
+            const a = (k * Math.PI) / 4;
+            return h("line", { key: `sr${k}`, x1: Math.cos(a) * 14, y1: Math.sin(a) * 14, x2: Math.cos(a) * 18, y2: Math.sin(a) * 18, stroke: C.brassDeep, strokeWidth: 1.1 });
+          }),
+          h(Txt, { x: 0, y: 36, size: 9.5, family: F.mono, weight: 600, anchor: "middle", fill: C.brassDeep, children: "SIANG" })
+        ),
+        h(
+          Group,
+          { x: 742, y: 114, opacity: nightP > 0.2 && predawnP < 0.4 ? 1 : 0.45 },
+          h("path", { d: "M 4 -12 a 12 12 0 1 0 10 19 a 9.5 9.5 0 0 1 -10 -19 Z", fill: C.nightInk, stroke: C.brassDeep, strokeWidth: 0.9 }),
+          h(Txt, { x: 0, y: 36, size: 9.5, family: F.mono, weight: 600, anchor: "middle", fill: C.nightInk, children: "MALAM" })
+        ),
+        h(
+          Group,
+          { x: 902, y: 170, opacity: predawnP > 0.2 ? 1 : 0.45 },
+          h("path", { d: "M -12 6 a 12 12 0 0 1 24 0 Z", fill: C.verdigrisPale, stroke: C.verdigrisDeep, strokeWidth: 1.3 }),
+          h("line", { x1: -18, y1: 7, x2: 18, y2: 7, stroke: C.verdigrisDeep, strokeWidth: 1.2 }),
+          h(Txt, { x: 0, y: 36, size: 9.5, family: F.mono, weight: 600, anchor: "middle", fill: C.verdigrisDeep, children: cityP > 0.4 ? "PAGI" : "PRA-FAJAR" })
+        ),
+        h(Txt, {
+          x: 742,
+          y: 232,
+          size: 11,
+          family: F.serif,
+          italic: true,
+          anchor: "middle",
+          fill: C.inkSoft,
+          children: "Satu siklus harian penuh · diulang selama tiga malam"
+        })
+      ),
+      ...[
+        ["Siang", "berbaur & himpun rencana Quraisy", dayP, nightP < 0.3 || cityP > 0.4],
+        ["Malam", "naik ke Tsur, sampaikan kabar", nightP, nightP > 0.3 && predawnP < 0.3],
+        ["Pra-fajar", "turun sebelum subuh; pagi tampak biasa", predawnP, predawnP > 0.3]
+      ].map(([tag, desc, ip, on], i) =>
+        h(
+          Group,
+          { key: `cy${i}`, x: 32, y: 210 + i * 44 },
+          h("rect", { x: 0, y: -16, width: 424, height: 36, rx: 2, fill: on ? rgba(C.brassPale, 0.72) : rgba(C.paperLight, 0.82), stroke: on ? C.brassDeep : C.hairline, strokeWidth: on ? 1.1 : 0.7 }),
+          h("circle", { cx: 16, cy: 2, r: 4.5, fill: on ? C.brassDeep : C.paperDeep, stroke: C.brassDeep, strokeWidth: 0.9 }),
+          h(Txt, { x: 30, y: 6, size: 11.5, weight: 800, fill: on ? C.brassDeep : C.inkSoft, children: `${tag}:` }),
+          h(Txt, { x: 30 + (tag === "Pra-fajar" ? 64 : tag === "Malam" ? 50 : 44), y: 6, size: 11.5, weight: 600, fill: C.ink, children: desc }),
+          h("rect", { x: 0, y: 18, width: 424 * ip, height: 2, fill: C.brassDeep, opacity: 0.8 })
+        )
+      ),
+      h(
+        Group,
+        { x: 26, y: 372, opacity: 0.35 + 0.35 * dayP },
+        h("path", {
+          d: "M 0 108 L 0 74 L 22 74 L 22 58 L 48 58 L 48 82 L 76 82 L 76 46 L 98 46 L 98 30 L 110 30 L 110 46 L 120 46 L 120 86 L 152 86 L 152 62 L 184 62 L 184 78 L 214 78 L 214 50 L 244 50 L 244 72 L 270 72 L 270 40 L 282 40 L 282 24 L 294 24 L 294 40 L 304 40 L 304 84 L 336 84 L 336 60 L 366 60 L 366 76 L 396 76 L 396 54 L 424 54 L 424 108 Z",
+          fill: rgba(C.stone, 0.55),
+          stroke: C.stoneDeep,
+          strokeWidth: 0.9
+        }),
+        h(Txt, { x: 8, y: 102, size: 9, family: F.mono, weight: 500, fill: C.inkSoft, children: "siluet permukiman Makkah · skematik" })
+      ),
       h(ContourHill, { cx: 760, cy: 468, rx: 196, ry: 200, rings: 8, seed: 12, p: enter, fillTop: C.stone, label: "Jabal Tsur" }),
       h("path", { d: "M 716 468 Q 746 442 782 458 L 788 482 L 716 486 Z", fill: C.cave, stroke: C.ink, strokeWidth: 1.4 }),
       h(Waypoint, { x: 752, y: 468, label: "Gua", sub: "titik lapor", tone: "brass", p: netP, dx: 18, dy: -18 }),

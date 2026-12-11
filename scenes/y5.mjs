@@ -110,14 +110,14 @@ export default function sceneY5(ctx) {
       h(
         Group,
         {
-          x: herderPos.x + (returning ? 64 : -74),
-          y: herderPos.y + 26,
-          scale: 0.96
+          x: herderPos.x + (returning ? 108 : -108),
+          y: herderPos.y + 30,
+          scale: 0.9
         },
         h(GoatHerd, {
           x: 0,
           y: 0,
-          scale: 1.04,
+          scale: 1,
           p: goatsP,
           walk,
           count: 5,

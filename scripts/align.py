@@ -34,12 +34,31 @@ def main() -> int:
     audio_path, text, lead_s, speech_dur = sys.argv[1], sys.argv[2], float(sys.argv[3]), float(sys.argv[4])
     script_tokens = text.split()
     try:
+        import shutil
+        import subprocess
+        import numpy as np  # type: ignore
         from faster_whisper import WhisperModel  # type: ignore
+
+        # Decode via ffmpeg to 16 kHz mono float32 so faster-whisper skips av.open(),
+        # whose `metadata_errors` kwarg was removed in newer PyAV releases.
+        ffmpeg = shutil.which("ffmpeg")
+        if ffmpeg:
+            pcm = subprocess.run(
+                [ffmpeg, "-v", "error", "-i", audio_path, "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
+                check=True,
+                stdout=subprocess.PIPE,
+                stderr=subprocess.PIPE,
+            ).stdout
+            audio_input = np.frombuffer(pcm, dtype=np.float32)
+            if audio_input.size < 1600:
+                raise RuntimeError("decoded audio is empty")
+        else:
+            audio_input = audio_path
 
         model_name = os.environ.get("WHISPER_MODEL", "base")
         model = WhisperModel(model_name, device="cpu", compute_type="int8", cpu_threads=2)
         segments, _info = model.transcribe(
-            audio_path,
+            audio_input,
             language="id",
             beam_size=5,
             best_of=5,
