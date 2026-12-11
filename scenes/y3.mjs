@@ -114,46 +114,37 @@ export default function sceneY3(ctx) {
         title: "SIKLUS WAKTU",
         code: "FIG. 03-B",
         tone: "brass",
-        p: tigaP
+        p: enter
       },
       h(NightDial, {
         cx: 148,
-        cy: 178,
-        r: 78,
-        p: tigaP,
-        activeNight,
+        cy: 186,
+        r: 88,
+        p: enter,
+        activeNight: tigaP > 0.1 ? activeNight : 1,
         phase: nightProgress
+      }),
+      ...[0, 1, 2].map((n) => {
+        const on = tigaP > 0.1 && n < activeNight;
+        return h(
+          Group,
+          { key: `nt${n}`, x: 24 + n * 84, y: 318 },
+          h("rect", { x: 0, y: 0, width: 80, height: 30, rx: 2, fill: on ? C.nightInk : C.paperDeep, stroke: on ? C.brass : C.hairline, strokeWidth: 1 }),
+          h(Txt, { x: 40, y: 20, size: 11, family: F.mono, weight: 600, anchor: "middle", fill: on ? C.brassPale : C.inkSoft, children: `MALAM ${n + 1}` })
+        );
       }),
       h(Txt, {
         x: 148,
-        y: 330,
-        size: 15,
+        y: 372,
+        size: 14,
         family: F.serif,
         weight: 700,
         anchor: "middle",
         fill: C.ink,
-        children: "Tiga malam penuh"
+        children: "menunggu pencarian mereda"
       }),
-      h(Txt, {
-        x: 148,
-        y: 356,
-        size: 12,
-        weight: 600,
-        anchor: "middle",
-        fill: C.inkSoft,
-        children: "menunggu kesibukan"
-      }),
-      h(Txt, {
-        x: 148,
-        y: 376,
-        size: 12,
-        weight: 600,
-        anchor: "middle",
-        fill: C.inkSoft,
-        children: "pencarian mereda"
-      }),
-      h("rect", { x: 28, y: 396, width: 240, height: 6, fill: C.paperDeep }),
-      h("rect", { x: 28, y: 396, width: 240 * nightProgress, height: 6, fill: C.brass })
+      h("rect", { x: 28, y: 392, width: 240, height: 6, fill: C.paperDeep }),
+      h("rect", { x: 28, y: 392, width: 240 * nightProgress, height: 6, fill: C.brass })
     ),
     h(
       Plate,
@@ -165,17 +156,18 @@ export default function sceneY3(ctx) {
         title: "DARI CEMAS MENUJU TENANG",
         code: "FIG. 03-C",
         tone: calmP > 0.25 ? "verdigris" : "brass",
-        p: worryP
+        p: enter
       },
-      h(Txt, { x: 24, y: 28, size: 12, weight: 800, spacing: 1.2, fill: C.brassDeep, children: "KEKHAWATIRAN ABU BAKAR" }),
+      h("rect", { x: 16, y: 14, width: 626, height: 86, rx: 2, fill: rgba(C.brassPale, 0.28 + worryP * 0.35) }),
+      h(Txt, { x: 24, y: 32, size: 12, weight: 800, spacing: 1.2, fill: C.brassDeep, children: "KEKHAWATIRAN ABU BAKAR" }),
       h(Txt, {
         x: 24,
-        y: 60,
+        y: 62,
         size: 18,
         family: F.serif,
         weight: 500,
         italic: true,
-        fill: C.inkSoft,
+        fill: C.ink,
         children: "“Seandainya salah seorang dari mereka menoleh"
       }),
       h(Txt, {
@@ -185,76 +177,84 @@ export default function sceneY3(ctx) {
         family: F.serif,
         weight: 500,
         italic: true,
-        fill: C.inkSoft,
+        fill: C.ink,
         children: "ke bawah kakinya, ia akan melihat kita.”"
       }),
       h("line", { x1: 24, y1: 112, x2: 634, y2: 112, stroke: C.hairline, strokeWidth: 1 }),
-      h(
-        Group,
-        { opacity: 0.25 + calmP * 0.75 },
-        h(Txt, { x: 24, y: 140, size: 12, weight: 800, spacing: 1.2, fill: C.verdigrisDeep, children: "JAWABAN RASULULLAH ﷺ" }),
-        h(Txt, {
-          x: 634,
-          y: 184,
-          size: 31,
-          family: F.arabic,
-          weight: 700,
-          anchor: "end",
-          fill: thirdP > 0.2 ? C.verdigrisDeep : C.inkSoft,
-          children: "مَا ظَنُّكَ بِاثْنَيْنِ اللَّهُ ثَالِثُهُمَا"
-        }),
-        h(Txt, {
-          x: 24,
-          y: 232,
-          size: 22,
-          family: F.serif,
-          weight: 700,
-          fill: C.ink,
-          children: "“Bagaimana pendapatmu tentang dua orang"
-        }),
-        h(Txt, {
-          x: 24,
-          y: 266,
-          size: 23,
-          family: F.serif,
-          weight: 700,
-          fill: allahP > 0.2 ? C.verdigrisDeep : C.ink,
-          children: "yang ketiganya adalah Allah?”"
-        }),
-        h("line", {
-          x1: 24,
-          y1: 282,
-          x2: 24 + 420 * allahP,
-          y2: 282,
-          stroke: C.verdigris,
-          strokeWidth: 3
-        }),
-        h(Txt, {
-          x: 24,
-          y: 322,
-          size: 13.5,
-          weight: 600,
-          fill: C.inkSoft,
-          children: "Ikhtiar memilih tempat tersembunyi berjalan bersama keyakinan"
-        }),
-        h(Txt, {
-          x: 24,
-          y: 344,
-          size: 13.5,
-          weight: 600,
-          fill: C.inkSoft,
-          children: "penuh pada pertolongan dan ma‘iyyah (kebersamaan) Allah."
-        }),
-        h(SourceStamp, {
-          x: 24,
-          y: 368,
-          w: 426,
-          text: "MUTTAFAQ ‘ALAIH · BUKHARI 3653 · MUSLIM 2381",
-          tone: "verdigris",
-          rotate: 0,
-          p: thirdP
-        })
-      )
+      h("rect", { x: 16, y: 122, width: 626, height: 176, rx: 2, fill: rgba(C.verdigrisPale, 0.15 + calmP * 0.45) }),
+      h(Txt, { x: 24, y: 144, size: 12, weight: 800, spacing: 1.2, fill: C.verdigrisDeep, children: "JAWABAN RASULULLAH ﷺ" }),
+      h(Txt, {
+        x: 634,
+        y: 186,
+        size: 31,
+        family: F.arabic,
+        weight: 700,
+        anchor: "end",
+        fill: thirdP > 0.2 ? C.verdigrisDeep : C.inkSoft,
+        children: "مَا ظَنُّكَ بِاثْنَيْنِ اللَّهُ ثَالِثُهُمَا"
+      }),
+      h(Txt, {
+        x: 24,
+        y: 234,
+        size: 22,
+        family: F.serif,
+        weight: 700,
+        fill: C.ink,
+        children: "“Bagaimana pendapatmu tentang dua orang"
+      }),
+      h(Txt, {
+        x: 24,
+        y: 268,
+        size: 23,
+        family: F.serif,
+        weight: 700,
+        fill: allahP > 0.2 ? C.verdigrisDeep : C.ink,
+        children: "yang ketiganya adalah Allah?”"
+      }),
+      h("line", { x1: 24, y1: 284, x2: 444, y2: 284, stroke: C.hairline, strokeWidth: 1 }),
+      h("line", {
+        x1: 24,
+        y1: 284,
+        x2: 24 + 420 * Math.max(calmP * 0.35, allahP),
+        y2: 284,
+        stroke: C.verdigris,
+        strokeWidth: 3
+      }),
+      h(Txt, {
+        x: 24,
+        y: 322,
+        size: 13.5,
+        weight: 600,
+        fill: C.inkSoft,
+        children: "Ikhtiar memilih tempat tersembunyi berjalan bersama keyakinan"
+      }),
+      h(Txt, {
+        x: 24,
+        y: 344,
+        size: 13.5,
+        weight: 600,
+        fill: C.inkSoft,
+        children: "penuh pada pertolongan dan ma‘iyyah (kebersamaan) Allah."
+      }),
+      h(SourceStamp, {
+        x: 24,
+        y: 368,
+        w: 400,
+        text: "MUTTAFAQ ‘ALAIH · BUKHARI 3653 · MUSLIM 2381",
+        tone: "verdigris",
+        rotate: 0,
+        p: Math.max(0.35, thirdP)
+      }),
+      h(FieldTag, {
+        x: 634,
+        y: 370,
+        align: "end",
+        label: "لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا",
+        sub: "QS. At-Taubah [9]: 40",
+        tone: "verdigris",
+        p: enter,
+        width: 196
+      })
     )
   );
 }

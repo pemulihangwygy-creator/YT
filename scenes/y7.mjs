@@ -39,16 +39,17 @@ export default function sceneY7(ctx) {
       h(Txt, { x: 22, y: 68, size: 24, family: F.serif, weight: 700, fill: C.ink, children: "‘Abdullah bin Uraiqit" }),
       h(Txt, { x: 22, y: 94, size: 13.5, weight: 600, fill: C.inkSoft, children: "al-Laitsī · dari Banī al-Dail" }),
       h(FigureRig, {
-        x: 340,
-        y: 206,
-        scale: 1.18,
+        x: 346,
+        y: 210,
+        scale: 1.24,
         facing: -1,
         robe: C.paperDeep,
         robeShade: C.stone,
         cloak: C.verdigrisDeep,
         turban: C.brassPale,
-        armL: -36,
-        foreL: -12,
+        armR: coastP > 0.2 ? -54 : -20,
+        foreR: -20,
+        armL: 4,
         carry: coastP > 0.2 ? "staff" : null,
         seed: 2
       }),
@@ -161,7 +162,26 @@ export default function sceneY7(ctx) {
             h(CamelRig, { x: convoy.x + 46, y: convoy.y + 18, scale: 0.23, facing: -1, walk: local / 20 + 0.4, pack: true })
           )
         : null,
-      h(CompassRose, { cx: 434, cy: 1090, r: 48, p: enter, label: false })
+      h(CompassRose, { cx: 436, cy: 858, r: 42, p: enter, label: false }),
+      h(
+        Group,
+        { x: 262, y: 936 },
+        h("rect", { x: 0, y: 0, width: 238, height: 286, rx: 2, fill: rgba(C.paperLight, 0.95), stroke: C.verdigrisDeep, strokeWidth: 1.1 }),
+        h(Txt, { x: 16, y: 26, size: 11.5, weight: 800, spacing: 1.2, fill: C.verdigrisDeep, children: "KUNCI PETA JALUR" }),
+        h("line", { x1: 16, y1: 48, x2: 66, y2: 48, stroke: C.verdigris, strokeWidth: 4 }),
+        h(Txt, { x: 78, y: 52, size: 11.5, weight: 700, fill: C.ink, children: "Jalur pantai" }),
+        h(Txt, { x: 78, y: 68, size: 10, weight: 500, fill: C.inkSoft, children: "Bukhari 3905 · pesisir" }),
+        h("line", { x1: 16, y1: 96, x2: 66, y2: 96, stroke: C.terra, strokeWidth: 2.2, strokeDasharray: "6 5" }),
+        h(Txt, { x: 78, y: 100, size: 11.5, weight: 700, fill: C.ink, children: "Jalur kafilah biasa" }),
+        h(Txt, { x: 78, y: 116, size: 10, weight: 500, fill: C.inkSoft, children: "lebih mudah diawasi" }),
+        h("line", { x1: 16, y1: 134, x2: 222, y2: 134, stroke: C.hairline, strokeWidth: 0.8 }),
+        h(CamelRig, { x: 48, y: 218, scale: 0.42, facing: 1, walk: local / 24, pack: true }),
+        h(Txt, { x: 94, y: 164, size: 11, weight: 700, fill: C.verdigrisDeep, children: "2 unta titipan" }),
+        h(Txt, { x: 94, y: 182, size: 10.5, weight: 500, fill: C.inkSoft, children: "tiba pagi setelah" }),
+        h(Txt, { x: 94, y: 198, size: 10.5, weight: 500, fill: C.inkSoft, children: "tiga malam di Tsur" }),
+        h(Txt, { x: 16, y: 248, size: 10.5, family: F.serif, italic: true, fill: C.inkSoft, children: "Pandu Banī Dail membaca" }),
+        h(Txt, { x: 16, y: 266, size: 10.5, family: F.serif, italic: true, fill: C.inkSoft, children: "medan pesisir Hijaz." })
+      )
     ),
     h(
       Plate,
@@ -173,28 +193,29 @@ export default function sceneY7(ctx) {
         title: "TIGA PELAJARAN MANAJERIAL",
         code: "FIG. 07-C",
         tone: "verdigris",
-        p: skillP
+        p: enter
       },
       ...[
-        ["01", "Pilih keahlian terbaik", "Pandu medan adalah kompetensi khusus; gunakan yang paling menguasai.", skillP, "verdigris"],
-        ["02", "Ikat dengan kesepakatan", "Objek titipan, tenggat tiga malam, dan titik temu dinyatakan jelas.", entrustP, "brass"],
-        ["03", "Keluar dari pola terduga", "Rute pesisir menjauhkan rombongan dari jalur kafilah yang diawasi.", offRoadP, "olive"]
+        ["01", "Pilih keahlian terbaik", ["Pandu medan adalah kompetensi khusus;", "upahkan pihak yang paling menguasai jalur."], skillP, "verdigris"],
+        ["02", "Ikat dengan kesepakatan", ["Unta titipan, tenggat tiga malam, serta", "titik temu di Gua Tsur dinyatakan jelas."], entrustP, "brass"],
+        ["03", "Keluar dari pola terduga", ["Lintasan pesisir menjauhkan rombongan", "dari jalur kafilah yang lazim diawasi."], offRoadP, "olive"]
       ].map(([no, title, lines, ip, tone], i) => {
         const y = 26 + i * 168;
         const col = tone === "brass" ? C.brassDeep : tone === "olive" ? C.oliveDeep : C.verdigrisDeep;
         return h(
           Group,
-          { key: `mg${i}`, y, opacity: 0.35 + ip * 0.65 },
-          h("rect", { x: 18, y: 0, width: 398, height: 150, rx: 2, fill: C.paperLight, stroke: ip > 0.3 ? col : C.hairline, strokeWidth: 1.1 }),
+          { key: `mg${i}`, y },
+          h("rect", { x: 18, y: 0, width: 398, height: 150, rx: 2, fill: ip > 0.3 ? rgba(col === C.brassDeep ? C.brassPale : col === C.oliveDeep ? C.olivePale : C.verdigrisPale, 0.32) : C.paperLight, stroke: ip > 0.3 ? col : C.hairline, strokeWidth: 1.1 }),
           h(Txt, { x: 34, y: 36, size: 24, family: F.serif, weight: 700, fill: col, children: no }),
           h(Txt, { x: 82, y: 34, size: 17, family: F.serif, weight: 700, fill: C.ink, children: title }),
           h("line", { x1: 82, y1: 46, x2: 396, y2: 46, stroke: C.hairline, strokeWidth: 0.8 }),
-          h(Txt, { x: 34, y: 76, size: 12.5, weight: 500, fill: C.inkSoft, children: lines.slice(0, 46) }),
-          h(Txt, { x: 34, y: 98, size: 12.5, weight: 500, fill: C.inkSoft, children: lines.slice(46).trim() }),
-          h("rect", { x: 34, y: 122, width: 360 * ip, height: 4, fill: col, opacity: 0.8 })
+          h(Txt, { x: 34, y: 78, size: 12.5, weight: 500, fill: C.inkSoft, children: lines[0] }),
+          h(Txt, { x: 34, y: 100, size: 12.5, weight: 500, fill: C.inkSoft, children: lines[1] }),
+          h("rect", { x: 34, y: 124, width: 360, height: 4, fill: C.paperDeep }),
+          h("rect", { x: 34, y: 124, width: 360 * ip, height: 4, fill: col, opacity: 0.85 })
         );
       }),
-      h(SourceStamp, { x: 22, y: 544, w: 388, text: "BUKHARI 2264 · KITAB AL-IJĀRAH", sub: "mengupah pekerja dengan akad & tempo jelas", tone: "verdigris", p: nightsP })
+      h(SourceStamp, { x: 22, y: 544, w: 388, text: "BUKHARI 2264 · KITAB AL-IJĀRAH", sub: "mengupah pekerja dengan akad & tempo jelas", tone: "verdigris", p: Math.max(0.4 * enter, nightsP) })
     )
   );
 }

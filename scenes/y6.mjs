@@ -65,9 +65,10 @@ export default function sceneY6(ctx) {
         robe: C.paperLight,
         cloak: C.terraDeep,
         turban: C.paperLight,
-        armR: lerp(18, 44, splitP),
-        foreR: lerp(-24, -12, splitP),
-        armL: -10,
+        armR: lerp(-30, -54, splitP),
+        foreR: lerp(-36, -22, splitP),
+        armL: -16,
+        foreL: -28,
         headTilt: 5,
         seed: 3
       }),
@@ -145,47 +146,46 @@ export default function sceneY6(ctx) {
         title: "GELAR YANG LAHIR DARI KESIAGAAN",
         code: "FIG. 06-C",
         tone: titleP > 0.2 ? "terra" : "ink",
-        p: foodP
+        p: enter
       },
       h(Txt, {
         x: 488,
-        y: 96,
+        y: 94,
         size: 52,
         family: F.arabic,
         weight: 700,
         anchor: "middle",
-        fill: titleP > 0.2 ? C.terraDeep : C.inkFaint,
+        fill: titleP > 0.2 ? C.terraDeep : C.inkSoft,
         children: "ذَاتُ النِّطَاقَيْنِ"
       }),
       h(Txt, {
         x: 488,
-        y: 156,
+        y: 152,
         size: 40,
         family: F.serif,
         weight: 700,
         anchor: "middle",
         spacing: 1,
-        fill: C.ink,
-        opacity: 0.3 + titleP * 0.7,
+        fill: titleP > 0.2 ? C.ink : C.inkSoft,
         children: "Dzatun Nithaqain"
       }),
       h(Txt, {
         x: 488,
-        y: 190,
+        y: 186,
         size: 17,
         weight: 700,
         anchor: "middle",
-        fill: C.terraDeep,
-        opacity: titleP,
+        fill: titleP > 0.2 ? C.terraDeep : C.inkSoft,
         children: "Pemilik Dua Ikat Pinggang"
       }),
-      h("line", { x1: 278, y1: 208, x2: 278 + 420 * titleP, y2: 208, stroke: C.terra, strokeWidth: 2.6 }),
+      h("line", { x1: 278, y1: 204, x2: 698, y2: 204, stroke: C.hairline, strokeWidth: 1 }),
+      h("line", { x1: 278, y1: 204, x2: 278 + 420 * Math.max(splitP * 0.25, titleP), y2: 204, stroke: C.terra, strokeWidth: 2.8 }),
       h(MetricStrip, {
         x: 28,
-        y: 244,
+        y: 232,
         w: 920,
         tone: "terra",
-        p: titleP,
+        p: Math.max(0.55 * enter, foodP),
         items: [
           { value: "1 nithāq", label: "IKAT PINGGANG ASMA’", big: false, active: asmaP > 0.2 },
           { value: "→", label: "DIBELAH MEMANJANG", tone: "ink", active: splitP > 0.2, big: true },
@@ -195,11 +195,19 @@ export default function sceneY6(ctx) {
       }),
       h(Txt, {
         x: 28,
-        y: 374,
+        y: 350,
         size: 14,
         weight: 600,
+        fill: C.ink,
+        children: "Bukan menunggu alat ideal: sumber daya yang ada dibagi fungsi secara cerdas."
+      }),
+      h(Txt, {
+        x: 28,
+        y: 374,
+        size: 13.5,
+        weight: 500,
         fill: C.inkSoft,
-        children: "Bukan menunggu alat ideal: sumber daya yang ada dibagi fungsi agar bekal dan air tetap aman dibawa."
+        children: "Satu nithāq memanjang menjadi dua tali — kantong air (siqā’) dan wadah bekal (sufrah) sama-sama aman."
       }),
       h(SourceStamp, {
         x: 28,
@@ -208,7 +216,7 @@ export default function sceneY6(ctx) {
         text: "SHAHIH · BUKHARI 2979 & 3907",
         sub: "riwayat Asmā’ binti Abi Bakar رضي الله عنها",
         tone: "terra",
-        p: titleP
+        p: Math.max(0.4 * foodP, titleP)
       }),
       h(FieldTag, {
         x: 948,
@@ -217,7 +225,7 @@ export default function sceneY6(ctx) {
         label: "BUKHARI 2979",
         sub: "merinci siqā’ & sufrah",
         tone: "ink",
-        p: titleP,
+        p: Math.max(0.4 * enter, foodP),
         width: 206
       })
     )

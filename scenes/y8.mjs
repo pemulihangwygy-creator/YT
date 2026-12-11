@@ -136,18 +136,18 @@ export default function sceneY8(ctx) {
         title: "TAWARAN BEKAL & HARTA",
         code: "FIG. 08-B",
         tone: refuseP > 0.2 ? "verdigris" : "brass",
-        p: offerP
+        p: enter
       },
       h(
         Group,
-        { x: 118, y: 132 },
+        { x: 118, y: 132, opacity: 0.55 + offerP * 0.45 },
         h("path", { d: "M -34 -22 Q -42 18 -30 44 Q 0 56 30 44 Q 42 18 34 -22 Q 0 -34 -34 -22 Z", fill: C.leatherLight, stroke: C.leatherDeep, strokeWidth: 1.6 }),
         h("path", { d: "M -26 -22 Q 0 -12 26 -22 M 0 -24 l -12 -14 M 0 -24 l 12 -14", fill: "none", stroke: C.leatherDeep, strokeWidth: 2.4 }),
         h(Txt, { x: 0, y: 82, size: 11.5, family: F.mono, weight: 600, anchor: "middle", fill: C.inkSoft, children: "ZĀD · BEKAL" })
       ),
       h(
         Group,
-        { x: 318, y: 132 },
+        { x: 318, y: 132, opacity: 0.55 + offerP * 0.45 },
         h("rect", { x: -46, y: 22, width: 92, height: 24, rx: 3, fill: C.brassPale, stroke: C.brassDeep, strokeWidth: 1.4 }),
         ...[0, 1, 2, 3, 4].map((i) =>
           h("ellipse", { key: `mc${i}`, cx: -24 + i * 12, cy: 18 - (i % 2) * 8, rx: 11, ry: 4.5, fill: "url(#brassFace)", stroke: C.brassDeep, strokeWidth: 1 })
@@ -163,15 +163,15 @@ export default function sceneY8(ctx) {
             h(SourceStamp, { x: 84, y: 240, w: 284, text: "0 DIAMBIL · 0 DIMINTA", sub: "tidak menerima bekal maupun harta", tone: "verdigris", p: refuseP })
           )
         : null,
-      h(Txt, { x: 24, y: 336, size: 13.5, weight: 600, fill: C.inkSoft, children: "Pengejar justru menawarkan perbekalan;" }),
-      h(Txt, { x: 24, y: 360, size: 13.5, weight: 600, fill: C.inkSoft, children: "tidak ada imbalan duniawi yang diambil." }),
+      h(Txt, { x: 24, y: 334, size: 13.5, weight: 600, fill: C.inkSoft, children: "Pengejar hadiah justru menawarkan bekal & hartanya;" }),
+      h(Txt, { x: 24, y: 358, size: 13.5, weight: 600, fill: C.inkSoft, children: "tidak satu pun diambil sebagai imbalan duniawi." }),
       h(FieldTag, {
         x: 24,
         y: 404,
         label: "YANG DIMINTA HANYA SATU",
         sub: "agar jejak tidak disebarkan",
         tone: "ink",
-        p: concealP,
+        p: Math.max(0.4 * enter, concealP),
         width: 396
       })
     ),
@@ -185,7 +185,7 @@ export default function sceneY8(ctx) {
         title: "DISKRESI & JAMINAN KEAMANAN",
         code: "FIG. 08-C",
         tone: "verdigris",
-        p: concealP
+        p: enter
       },
       h(Txt, {
         x: 466,
@@ -194,31 +194,38 @@ export default function sceneY8(ctx) {
         family: F.arabic,
         weight: 700,
         anchor: "end",
-        fill: C.verdigrisDeep,
+        fill: concealP > 0.2 ? C.verdigrisDeep : C.inkSoft,
         children: "اكْتُمْ عَلَيْنَا"
       }),
       h(Txt, { x: 24, y: 98, size: 22, family: F.serif, weight: 700, fill: C.ink, children: "“Rahasiakan keberadaan kami.”" }),
-      h("line", { x1: 24, y1: 114, x2: 24 + 360 * concealP, y2: 114, stroke: C.verdigris, strokeWidth: 2.4 }),
-      h(LeatherWrit, { x: 112, y: 148, scale: 1.05, writeP: letterP, sealP: prog(local, beat("letter", 0.93), 14) }),
+      h("line", { x1: 24, y1: 114, x2: 384, y2: 114, stroke: C.hairline, strokeWidth: 1 }),
+      h("line", { x1: 24, y1: 114, x2: 24 + 360 * concealP, y2: 114, stroke: C.verdigris, strokeWidth: 2.6 }),
+      h(LeatherWrit, { x: 72, y: 150, scale: 1.2, writeP: letterP, sealP: prog(local, beat("letter", 0.93), 14) }),
+      h(
+        Group,
+        { x: 424, y: 262, opacity: 0.6 + letterP * 0.4 },
+        h("path", { d: "M -18 0 L 18 0 L 14 24 L -14 24 Z", fill: C.nightInk, stroke: C.ink, strokeWidth: 1.2 }),
+        h("ellipse", { cx: 0, cy: 0, rx: 18, ry: 5, fill: C.inkSoft, stroke: C.ink, strokeWidth: 1 }),
+        h("line", { x1: 4, y1: -2, x2: 26, y2: -56, stroke: C.oliveDeep, strokeWidth: 3.2, strokeLinecap: "round" }),
+        h(Txt, { x: 0, y: 42, size: 9, family: F.mono, weight: 600, anchor: "middle", fill: C.inkSoft, children: "QALAM & DAWĀH" })
+      ),
       h(Txt, {
         x: 250,
-        y: 316,
+        y: 330,
         size: 12.5,
         weight: 700,
         anchor: "middle",
         fill: C.ink,
-        opacity: letterP,
         children: "Surat jaminan keamanan untuk Surāqah"
       }),
       h(Txt, {
         x: 250,
-        y: 338,
+        y: 352,
         size: 11.5,
         family: F.mono,
         weight: 500,
         anchor: "middle",
         fill: C.inkSoft,
-        opacity: letterP,
         children: "ditulis ‘Āmir bin Fuhairah di lembar kulit"
       }),
       h(SourceStamp, {
@@ -228,7 +235,7 @@ export default function sceneY8(ctx) {
         text: "BUKHARI 3906 · MUSLIM 2009",
         sub: "dari pengejar hadiah menjadi peminta aman",
         tone: "verdigris",
-        p: letterP
+        p: Math.max(0.4 * enter, letterP)
       }),
       h(Txt, {
         x: 24,

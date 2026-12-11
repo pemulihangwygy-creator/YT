@@ -117,7 +117,7 @@ jobs:
         continue-on-error: true
         run: |
           set -o pipefail
-          python3 -m pip install --disable-pip-version-check faster-whisper 2>&1 | tee out/qc/pip-whisper.log
+          python3 -m pip install --disable-pip-version-check "faster-whisper==1.2.1" "huggingface-hub>=0.26,<1.0" 2>&1 | tee out/qc/pip-whisper.log
 
       - name: Probe VO & build synchronized timeline
         run: |

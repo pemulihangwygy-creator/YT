@@ -1482,10 +1482,10 @@ export function FigureRig(props) {
   const legSwingR = seated ? 0 : stepB * 16 - (climb ? 6 : 0);
 
   function joint(x0, y0, upperDeg, foreDeg, l1, l2) {
-    const a1 = ((upperDeg - 90) * Math.PI) / 180;
+    const a1 = ((upperDeg + 90) * Math.PI) / 180;
     const kx = x0 + Math.cos(a1) * l1;
     const ky = y0 + Math.sin(a1) * l1;
-    const a2 = ((upperDeg + foreDeg - 90) * Math.PI) / 180;
+    const a2 = ((upperDeg + foreDeg + 90) * Math.PI) / 180;
     return { kx, ky, ex: kx + Math.cos(a2) * l2, ey: ky + Math.sin(a2) * l2 };
   }
 
@@ -1521,11 +1521,15 @@ export function FigureRig(props) {
     );
   }
 
-  const backLeg = limb( -6 * dir, hipY + 4, legSwingR, Math.max(0, -legSwingR) * 0.5, 34, seated ? 20 : 32, shade(skin, -0.12), false, "legB" );
-  const backArm = limb( -12 * dir, shoulderY + 5, armL + stepB * 8, foreL, 27, 24, shade(female ? cloak : robe, -0.08), true, "armB" );
-  const frontLeg = limb( 6 * dir, hipY + 4, legSwingL, seated ? -78 : Math.max(0, -legSwingL) * 0.45, 34, seated ? 26 : 32, skin, false, "legF" );
-  const frontHand = joint(12 * dir, shoulderY + 5, armR + step * 8, foreR, 27, 24);
-  const frontArm = limb( 12 * dir, shoulderY + 5, armR + step * 8, foreR, 27, 24, female ? cloak : robe, true, "armF" );
+  const backLeg = seated
+    ? limb(-6, hipY + 4, 18, 74, 26, 20, shade(skin, -0.12), false, "legB")
+    : limb(-6, hipY + 4, legSwingR, Math.max(0, -legSwingR) * 0.5, 34, 32, shade(skin, -0.12), false, "legB");
+  const backArm = limb(-12, shoulderY + 5, armL + stepB * 8, foreL, 27, 24, shade(female ? cloak : robe, -0.08), true, "armB");
+  const frontLeg = seated
+    ? limb(6, hipY + 4, -68, 78, 30, 24, skin, false, "legF")
+    : limb(6, hipY + 4, legSwingL, Math.max(0, -legSwingL) * 0.45, 34, 32, skin, false, "legF");
+  const frontHand = joint(12, shoulderY + 5, armR + step * 8, foreR, 27, 24);
+  const frontArm = limb(12, shoulderY + 5, armR + step * 8, foreR, 27, 24, female ? cloak : robe, true, "armF");
 
   const foldLines = [];
   for (let i = 0; i < 4; i += 1) {
@@ -1545,7 +1549,7 @@ export function FigureRig(props) {
   const robeBottom = seated ? hipY + 26 : hipY + 30;
   return h(
     Group,
-    { x, y, scale: scale * dir, opacity },
+    { x, y, scale, flip: dir < 0, opacity },
     h("ellipse", { cx: 3, cy: 3, rx: seated ? 30 : 24, ry: 5.5, fill: PAL.ink, opacity: 0.14 }),
     backLeg,
     seated
@@ -1642,7 +1646,7 @@ export function FigureRig(props) {
           )
         : carry === "staff"
           ? h("path", {
-              d: `M ${fmt(frontHand.ex)} ${fmt(frontHand.ey + hipY)} L ${fmt(frontHand.ex + 6)} ${fmt(hipY - 96)}`,
+              d: `M ${fmt(frontHand.ex - 3)} ${fmt(frontHand.ey - 34)} L ${fmt(frontHand.ex)} ${fmt(frontHand.ey)} L ${fmt(frontHand.ex + 6)} 2`,
               stroke: PAL.leatherDeep,
               strokeWidth: 3,
               strokeLinecap: "round",
@@ -1710,7 +1714,7 @@ export function CamelRig(props) {
   const chewY = chewing ? Math.sin(walk * TAU * 2) * 1.4 : 0;
   return h(
     Group,
-    { x, y, scale: scale * dir, opacity },
+    { x, y, scale, flip: dir < 0, opacity },
     h("ellipse", { cx: 0, cy: 4, rx: 66, ry: 7, fill: PAL.ink, opacity: 0.12 * (1 - kneel * 0.4) }),
     camelLeg(-32, -62 + drop, s2, true, "cl1"),
     camelLeg(30, -62 + drop, s1, true, "cl2"),
@@ -1766,6 +1770,7 @@ export function CamelRig(props) {
 }
 
 export function GoatRig({ x = 0, y = 0, scale = 1, facing = 1, coat = "#E9E1D1", patch = PAL.stoneDark, walk = 0, headDown = 0, milch = true, seed = 1 }) {
+  // horizontal mirror handled by flip on root Group (never negative uniform scale)
   const dir = facing >= 0 ? 1 : -1;
   const s1 = Math.sin(walk * TAU);
   const s2 = Math.sin(walk * TAU + Math.PI);
@@ -1782,7 +1787,7 @@ export function GoatRig({ x = 0, y = 0, scale = 1, facing = 1, coat = "#E9E1D1",
   );
   return h(
     Group,
-    { x, y, scale: scale * dir },
+    { x, y, scale, flip: dir < 0 },
     h("ellipse", { cx: 0, cy: 2, rx: 24, ry: 3.5, fill: PAL.ink, opacity: 0.12 }),
     legs[0],
     legs[1],
@@ -1914,7 +1919,7 @@ export function HorseRig(props) {
 
   return h(
     Group,
-    { x, y, scale: scale * dir },
+    { x, y, scale, flip: dir < 0 },
     h("ellipse", { cx: 0, cy: 3, rx: 64, ry: 7, fill: PAL.ink, opacity: 0.14 }),
     sk > 0.02
       ? h(
@@ -1980,22 +1985,22 @@ export function HorseRig(props) {
               cloak: PAL.leatherDeep,
               turban: PAL.paperLight,
               lean: riderLean + sk * 10,
-              armR: 34 - spearDown * 20,
-              foreR: -22,
-              armL: 18,
+              armR: lerp(-64, -18, spearDown),
+              foreR: -18,
+              armL: -8,
               seed: 4,
               beard: true,
             }),
             h("line", {
-              x1: 24,
-              y1: lerp(-168, -120, spearDown),
-              x2: lerp(32, -14, spearDown),
-              y2: lerp(-30, -56, spearDown),
+              x1: lerp(34, 24, spearDown),
+              y1: lerp(-176, -118, spearDown),
+              x2: lerp(42, -12, spearDown),
+              y2: lerp(-42, -58, spearDown),
               stroke: PAL.leatherDeep,
               strokeWidth: 2.6,
               strokeLinecap: "round",
             }),
-            h("path", { d: `M 24 ${fmt(lerp(-168, -120, spearDown))} l 4 12 l -7 -1 Z`, fill: PAL.inkSoft }),
+            h("path", { d: `M ${fmt(lerp(34, 24, spearDown))} ${fmt(lerp(-176, -118, spearDown))} l 4 12 l -7 -1 Z`, fill: PAL.inkSoft }),
           )
         : null,
     ),
@@ -2251,8 +2256,8 @@ export function CaveCutaway({ x, y, w = 920, h: height = 560, p = 1, nearP = 0, 
       cloak: PAL.verdigrisDeep,
       turban: PAL.paperLight,
       headTilt: lerp(-10, 2, calmP),
-      armR: lerp(-18, 8, calmP),
-      foreR: lerp(-50, -18, calmP),
+      armR: lerp(-38, -14, calmP),
+      foreR: lerp(-52, -24, calmP),
       rim: PAL.verdigrisPale,
       seed: 3,
     }),
@@ -2358,21 +2363,27 @@ export function MythCheckPlate({ x, y, w = 900, h: height = 430, sketchP = 1, we
   const dove = (dx, flip) =>
     h(
       Group,
-      { key: `dv${dx}`, x: dx, y: 262, scale: flip ? -1 : 1, opacity: sketchP },
+      { key: `dv${dx}`, x: dx, y: 262, scale: 1, flip, opacity: sketchP },
       h("ellipse", { cx: 0, cy: 0, rx: 18, ry: 10, fill: PAL.paperDeep, stroke: PAL.inkFaint, strokeWidth: 1.2 }),
       h("circle", { cx: 14, cy: -8, r: 6.5, fill: PAL.paperDeep, stroke: PAL.inkFaint, strokeWidth: 1.1 }),
       h("path", { d: "M 20 -8 l 6 2 l -6 2 Z", fill: PAL.brass }),
       h("path", { d: "M -12 -2 q 10 -12 20 -2 q -8 8 -20 2 Z", fill: PAL.stone, stroke: PAL.inkFaint, strokeWidth: 0.9 }),
     );
-  const solidCard = (cx, title, arabic, sub, p, tone) =>
-    h(
+  const solidCard = (cx, title, arabic, sub, p, tone) => {
+    const on = p > 0.2;
+    const col = on ? toneColor(tone) : PAL.inkSoft;
+    return h(
       Plate,
-      { x: cx, y: 104, w: 218, h: 196, title, code: "PASTI", tone, p },
-      h(Txt, { x: 109, y: 68, size: 25, family: FONT.arabic, weight: 700, anchor: "middle", fill: toneColor(tone), children: arabic }),
-      h("line", { x1: 26, y1: 88, x2: 192, y2: 88, stroke: PAL.hairline, strokeWidth: 0.8 }),
-      h(Txt, { x: 109, y: 114, size: 12.5, weight: 700, anchor: "middle", fill: PAL.ink, children: sub }),
-      h(Txt, { x: 109, y: 136, size: 11, family: FONT.mono, anchor: "middle", fill: PAL.inkSoft, children: tone === "verdigris" ? "Al-Qur'an · qat'i" : "Hadis shahih" }),
+      { x: cx, y: 104, w: 218, h: 204, title, code: on ? "PASTI ✓" : "DALIL", tone: on ? tone : "ink", p: 1 },
+      h("rect", { x: 14, y: 14, width: 190, height: 3, fill: col, opacity: on ? 1 : 0.35 }),
+      h(Txt, { x: 109, y: 72, size: 26, family: FONT.arabic, weight: 700, anchor: "middle", fill: col, children: arabic }),
+      h("line", { x1: 26, y1: 90, x2: fmt(26 + 166 * Math.max(0.3, easeOut(p))), y2: 90, stroke: col, strokeWidth: on ? 1.8 : 0.8 }),
+      h(Txt, { x: 109, y: 118, size: 12.5, weight: 700, anchor: "middle", fill: PAL.ink, children: sub }),
+      h(Txt, { x: 109, y: 140, size: 11, family: FONT.mono, anchor: "middle", fill: PAL.inkSoft, children: tone === "verdigris" ? "Al-Qur'an · qat'i" : "Hadis shahih" }),
+      h("rect", { x: 42, y: 160, width: 134, height: 24, rx: 2, fill: on ? tonePale(tone) : PAL.paperDeep, stroke: col, strokeWidth: 1 }),
+      h(Txt, { x: 109, y: 176, size: 10.5, weight: 800, anchor: "middle", fill: col, children: on ? "PIJAKAN KOKOH" : "SUMBER PASTI" }),
     );
+  };
   return h(
     Group,
     { x, y },

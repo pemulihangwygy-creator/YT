@@ -139,8 +139,8 @@ export default function sceneY4(ctx) {
         beard: false,
         sash: C.terraDeep,
         headTilt: listenP > 0.2 && nightP < 0.2 ? 6 : 0,
-        armR: reportP > 0.2 && climbT >= 1 ? 42 : 16,
-        foreR: reportP > 0.2 && climbT >= 1 ? -10 : -20,
+        armR: reportP > 0.2 && climbT >= 1 ? -48 : -10,
+        foreR: reportP > 0.2 && climbT >= 1 ? -18 : -24,
         carry,
         seed: 2
       }),
