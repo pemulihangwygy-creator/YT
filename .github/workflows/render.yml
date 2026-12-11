@@ -21,7 +21,7 @@ concurrency:
   cancel-in-progress: true
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   produce:
@@ -30,6 +30,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Setup Node
         uses: actions/setup-node@v4
@@ -44,16 +46,25 @@ jobs:
 
       - name: Verify host tools
         run: |
-          node -v
-          npm -v
-          python3 --version
-          which ffmpeg ffprobe zip
-          ffmpeg -version | head -1
-          (command -v google-chrome || command -v chromium || command -v chromium-browser || true)
+          set -uo pipefail
+          mkdir -p out/qc
+          {
+            node -v
+            npm -v
+            python3 --version
+            for b in ffmpeg ffprobe zip; do command -v "$b" || echo "MISSING:$b"; done
+            ffmpeg -hide_banner -version 2>&1 | sed -n '1p'
+            (command -v google-chrome || command -v chromium || command -v chromium-browser || true)
+          } 2>&1 | tee out/qc/host-tools.log
+          if ! command -v ffmpeg >/dev/null 2>&1 || ! command -v ffprobe >/dev/null 2>&1 || ! command -v zip >/dev/null 2>&1; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg zip
+          fi
 
       - name: Guard structure & rules
         run: |
           set -euo pipefail
+          mkdir -p out/qc
+          {
           test ! -f README.md
           test -f scenes/ruteRahasiaHijrah.mjs
           LINES=$(wc -l < scenes/ruteRahasiaHijrah.mjs)
@@ -77,23 +88,73 @@ jobs:
             node --check "$f"
           done
           python3 -m py_compile scripts/align.py
+          echo "GUARD OK"
+          } 2>&1 | tee out/qc/guard.log
 
       - name: Install Node dependencies
-        run: npm ci --no-audit --no-fund
+        run: |
+          set -o pipefail
+          npm ci --no-audit --no-fund 2>&1 | tee out/qc/npm-ci.log
 
       - name: Install word aligner (best effort)
-        timeout-minutes: 5
+        timeout-minutes: 8
         continue-on-error: true
-        run: python3 -m pip install --disable-pip-version-check --quiet faster-whisper
+        run: |
+          set -o pipefail
+          python3 -m pip install --disable-pip-version-check faster-whisper 2>&1 | tee out/qc/pip-whisper.log
 
       - name: Probe VO & build synchronized timeline
-        run: node scripts/prepare.mjs
+        run: |
+          set -o pipefail
+          node scripts/prepare.mjs 2>&1 | tee out/qc/prepare.log
 
       - name: Preflight all scenes, render video & thumbnail
-        run: node scripts/render.mjs all
+        run: |
+          set -o pipefail
+          node scripts/render.mjs all 2>&1 | tee out/qc/render.log
 
       - name: Master loudness, subtitles, YouTube pack & QC sheet
-        run: node scripts/finalize.mjs
+        run: |
+          set -o pipefail
+          node scripts/finalize.mjs 2>&1 | tee out/qc/finalize.log
+
+      - name: Publish deliverables & QC logs to branch
+        if: always()
+        run: |
+          set -uo pipefail
+          DEST=deliveries/atlas-004
+          rm -rf "$DEST"
+          mkdir -p "$DEST/qc" "$DEST/voicebank"
+          for f in out/qc/*.log out/qc/report.json out/qc/preflight-errors.json out/qc/contact-sheet.jpg out/qc/final-y*.jpg; do
+            [ -f "$f" ] && cp "$f" "$DEST/qc/" || true
+          done
+          for f in out/paket-youtube-*.txt out/metadata.json out/naskah-vo.txt out/subtitle-id.srt out/subtitle-id.vtt out/thumbnail.jpg out/*-upload-pack.zip; do
+            [ -f "$f" ] && cp "$f" "$DEST/" || true
+          done
+          for f in out/voicebank/*.mp3; do
+            [ -f "$f" ] && cp "$f" "$DEST/voicebank/" || true
+          done
+          for f in out/*.mp4; do
+            case "$f" in */raw.mp4) continue ;; esac
+            if [ -f "$f" ] && [ "$(stat -c%s "$f")" -lt 100000000 ]; then cp "$f" "$DEST/"; fi
+          done
+          {
+            echo "run_id: ${GITHUB_RUN_ID}"
+            echo "job_status: ${{ job.status }}"
+            echo "source_sha: ${GITHUB_SHA}"
+            date -u +"updated_utc: %Y-%m-%dT%H:%M:%SZ"
+          } > "$DEST/BUILD.txt"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin "${GITHUB_REF_NAME}" || true
+            git add -A "$DEST"
+            if git diff --cached --quiet; then echo "Tidak ada perubahan deliveries."; break; fi
+            git commit -q -m "ci(atlas-004): publish run ${GITHUB_RUN_ID} outputs & QC"
+            if git push origin "HEAD:${GITHUB_REF_NAME}"; then echo "Deliveries terbit di $DEST"; break; fi
+            git pull --rebase origin "${GITHUB_REF_NAME}" || true
+            sleep 3
+          done
 
       - name: Upload deliverables
         if: success()

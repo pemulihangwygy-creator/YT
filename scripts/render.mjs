@@ -25,15 +25,24 @@ const mode = process.argv[2] || "all";
 const timeline = JSON.parse(fs.readFileSync(path.join(ROOT, "src", "generated", "timeline.json"), "utf8"));
 
 let browserExecutable = null;
+let chromeMode;
 try {
-  await ensureBrowser();
-  console.log("[render] Remotion headless browser siap.");
+  const status = await ensureBrowser();
+  if (status && status.type === "no-browser") {
+    browserExecutable = findSystemChrome();
+    chromeMode = "chrome-for-testing";
+    console.log(`[render] Headless shell tidak tersedia; browserExecutable=${browserExecutable || "default"}`);
+  } else {
+    console.log(`[render] Remotion headless browser siap (${status?.type || "ok"}).`);
+  }
 } catch (err) {
   browserExecutable = findSystemChrome();
+  chromeMode = "chrome-for-testing";
   console.log(`[render] ensureBrowser dilewati; browserExecutable=${browserExecutable || "default"} (${String(err.message).slice(0, 140)})`);
 }
 if (!browserExecutable && process.env.FORCE_SYSTEM_CHROME === "1") {
   browserExecutable = findSystemChrome();
+  chromeMode = "chrome-for-testing";
 }
 
 console.log("[render] Bundling src/index.ts ...");
@@ -50,9 +59,10 @@ console.log("\n[render] Bundle siap:", serveUrl);
 const common = {
   serveUrl,
   browserExecutable,
+  ...(chromeMode ? { chromeMode } : {}),
   chromiumOptions: { gl: "swangle", headless: true },
   timeoutInMilliseconds: 120000,
-  logLevel: "warn"
+  logLevel: "info"
 };
 
 const composition = await selectComposition({ ...common, id: EPISODE.compositionId });
