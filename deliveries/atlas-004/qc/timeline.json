@@ -9,7 +9,7 @@
   "tailFrames": 54,
   "totalFrames": 5636,
   "totalSeconds": 187.87,
-  "generatedAt": "2026-12-11T05:08:14.491Z",
+  "generatedAt": "2026-12-11T05:12:06.271Z",
   "engines": [
     {
       "id": "y1",
@@ -80,15 +80,15 @@
         {
           "w": "terletak",
           "start": 0.92,
-          "end": 1.46,
+          "end": 1.44,
           "sf": 28,
-          "ef": 44
+          "ef": 43
         },
         {
           "w": "ratusan",
-          "start": 1.46,
+          "start": 1.44,
           "end": 1.9,
-          "sf": 44,
+          "sf": 43,
           "ef": 57
         },
         {
@@ -108,20 +108,20 @@
         {
           "w": "utara",
           "start": 2.74,
-          "end": 3.04,
+          "end": 3.02,
           "sf": 82,
           "ef": 91
         },
         {
           "w": "Makkah.",
-          "start": 3.04,
+          "start": 3.02,
           "end": 3.56,
           "sf": 91,
           "ef": 107
         },
         {
           "w": "Namun",
-          "start": 4.06,
+          "start": 4.08,
           "end": 4.36,
           "sf": 122,
           "ef": 131
@@ -129,15 +129,15 @@
         {
           "w": "saat",
           "start": 4.36,
-          "end": 4.6,
+          "end": 4.62,
           "sf": 131,
-          "ef": 138
+          "ef": 139
         },
         {
           "w": "hijrah,",
-          "start": 4.6,
+          "start": 4.62,
           "end": 5.14,
-          "sf": 138,
+          "sf": 139,
           "ef": 154
         },
         {
@@ -192,9 +192,9 @@
         {
           "w": "Tsur.",
           "start": 8.54,
-          "end": 8.82,
+          "end": 8.8,
           "sf": 256,
-          "ef": 265
+          "ef": 264
         },
         {
           "w": "Bukan",
@@ -248,15 +248,15 @@
         {
           "w": "menjadi",
           "start": 12.42,
-          "end": 12.76,
+          "end": 12.74,
           "sf": 373,
-          "ef": 383
+          "ef": 382
         },
         {
           "w": "sasaran",
-          "start": 12.76,
+          "start": 12.74,
           "end": 13.2,
-          "sf": 383,
+          "sf": 382,
           "ef": 396
         },
         {
@@ -310,17 +310,17 @@
               "globalIndex": 1,
               "localIndex": 1,
               "start": 0.92,
-              "end": 1.46,
+              "end": 1.44,
               "sf": 28,
-              "ef": 44
+              "ef": 43
             },
             {
               "w": "ratusan",
               "globalIndex": 2,
               "localIndex": 2,
-              "start": 1.46,
+              "start": 1.44,
               "end": 1.9,
-              "sf": 44,
+              "sf": 43,
               "ef": 57
             },
             {
@@ -344,10 +344,10 @@
             2
           ],
           "start": 2.37,
-          "end": 4.01,
-          "nextStart": 4.03,
+          "end": 4.03,
+          "nextStart": 4.05,
           "sf": 71,
-          "ef": 120,
+          "ef": 121,
           "words": [
             {
               "w": "di",
@@ -363,7 +363,7 @@
               "globalIndex": 5,
               "localIndex": 1,
               "start": 2.74,
-              "end": 3.04,
+              "end": 3.02,
               "sf": 82,
               "ef": 91
             },
@@ -371,7 +371,7 @@
               "w": "Makkah.",
               "globalIndex": 6,
               "localIndex": 2,
-              "start": 3.04,
+              "start": 3.02,
               "end": 3.56,
               "sf": 91,
               "ef": 107
@@ -386,17 +386,17 @@
           "hi": [
             2
           ],
-          "start": 4.03,
+          "start": 4.05,
           "end": 5.61,
           "nextStart": 5.63,
-          "sf": 121,
+          "sf": 122,
           "ef": 168,
           "words": [
             {
               "w": "Namun",
               "globalIndex": 7,
               "localIndex": 0,
-              "start": 4.06,
+              "start": 4.08,
               "end": 4.36,
               "sf": 122,
               "ef": 131
@@ -406,17 +406,17 @@
               "globalIndex": 8,
               "localIndex": 1,
               "start": 4.36,
-              "end": 4.6,
+              "end": 4.62,
               "sf": 131,
-              "ef": 138
+              "ef": 139
             },
             {
               "w": "hijrah,",
               "globalIndex": 9,
               "localIndex": 2,
-              "start": 4.6,
+              "start": 4.62,
               "end": 5.14,
-              "sf": 138,
+              "sf": 139,
               "ef": 154
             }
           ]
@@ -521,9 +521,9 @@
               "globalIndex": 17,
               "localIndex": 4,
               "start": 8.54,
-              "end": 8.82,
+              "end": 8.8,
               "sf": 256,
-              "ef": 265
+              "ef": 264
             }
           ]
         },
@@ -582,8 +582,8 @@
             1
           ],
           "start": 10.95,
-          "end": 12.73,
-          "nextStart": 12.73,
+          "end": 12.71,
+          "nextStart": 12.71,
           "sf": 329,
           "ef": 381,
           "words": [
@@ -628,9 +628,9 @@
               "globalIndex": 25,
               "localIndex": 4,
               "start": 12.42,
-              "end": 12.76,
+              "end": 12.74,
               "sf": 373,
-              "ef": 383
+              "ef": 382
             }
           ]
         },
@@ -643,19 +643,19 @@
             2,
             3
           ],
-          "start": 12.73,
+          "start": 12.71,
           "end": 15.162,
           "nextStart": 15.182,
-          "sf": 382,
+          "sf": 381,
           "ef": 455,
           "words": [
             {
               "w": "sasaran",
               "globalIndex": 26,
               "localIndex": 0,
-              "start": 12.76,
+              "start": 12.74,
               "end": 13.2,
-              "sf": 383,
+              "sf": 382,
               "ef": 396
             },
             {
@@ -690,7 +690,7 @@
       ],
       "beats": {
         "north": 82,
-        "hijrah": 138,
+        "hijrah": 139,
         "south": 214,
         "cave": 256,
         "notWrong": 281,
@@ -917,15 +917,15 @@
         {
           "w": "jawaban",
           "start": 15.18,
-          "end": 15.44,
+          "end": 15.46,
           "sf": 455,
-          "ef": 463
+          "ef": 464
         },
         {
           "w": "beliau:",
-          "start": 15.44,
+          "start": 15.46,
           "end": 15.92,
-          "sf": 463,
+          "sf": 464,
           "ef": 478
         },
         {
@@ -938,9 +938,9 @@
         {
           "w": "bayaran.",
           "start": 16.82,
-          "end": 17.36,
+          "end": 17.34,
           "sf": 505,
-          "ef": 521
+          "ef": 520
         }
       ],
       "cues": [
@@ -1334,17 +1334,17 @@
               "globalIndex": 28,
               "localIndex": 2,
               "start": 15.18,
-              "end": 15.44,
+              "end": 15.46,
               "sf": 455,
-              "ef": 463
+              "ef": 464
             },
             {
               "w": "beliau:",
               "globalIndex": 29,
               "localIndex": 3,
-              "start": 15.44,
+              "start": 15.46,
               "end": 15.92,
-              "sf": 463,
+              "sf": 464,
               "ef": 478
             }
           ]
@@ -1378,9 +1378,9 @@
               "globalIndex": 31,
               "localIndex": 1,
               "start": 16.82,
-              "end": 17.36,
+              "end": 17.34,
               "sf": 505,
-              "ef": 521
+              "ef": 520
             }
           ]
         }
@@ -1432,29 +1432,29 @@
         {
           "w": "Tsur,",
           "start": 0.92,
-          "end": 1.32,
+          "end": 1.3,
           "sf": 28,
-          "ef": 40
+          "ef": 39
         },
         {
           "w": "sekitar",
-          "start": 1.32,
+          "start": 1.3,
           "end": 2.14,
-          "sf": 40,
+          "sf": 39,
           "ef": 64
         },
         {
           "w": "enam",
           "start": 2.14,
-          "end": 2.5,
+          "end": 2.52,
           "sf": 64,
-          "ef": 75
+          "ef": 76
         },
         {
           "w": "sampai",
-          "start": 2.5,
+          "start": 2.52,
           "end": 3.02,
-          "sf": 75,
+          "sf": 76,
           "ef": 91
         },
         {
@@ -1522,9 +1522,9 @@
         },
         {
           "w": "Saat",
-          "start": 8.18,
+          "start": 8.2,
           "end": 8.6,
-          "sf": 245,
+          "sf": 246,
           "ef": 258
         },
         {
@@ -1537,15 +1537,15 @@
         {
           "w": "sangat",
           "start": 9.02,
-          "end": 9.58,
+          "end": 9.6,
           "sf": 271,
-          "ef": 287
+          "ef": 288
         },
         {
           "w": "dekat,",
-          "start": 9.58,
+          "start": 9.6,
           "end": 9.98,
-          "sf": 287,
+          "sf": 288,
           "ef": 299
         },
         {
@@ -1572,29 +1572,29 @@
         {
           "w": "terlihat",
           "start": 11.64,
-          "end": 12.12,
+          "end": 12.1,
           "sf": 349,
-          "ef": 364
+          "ef": 363
         },
         {
           "w": "bila",
-          "start": 12.12,
+          "start": 12.1,
           "end": 12.46,
-          "sf": 364,
+          "sf": 363,
           "ef": 374
         },
         {
           "w": "seseorang",
           "start": 12.46,
-          "end": 12.96,
+          "end": 12.94,
           "sf": 374,
-          "ef": 389
+          "ef": 388
         },
         {
           "w": "menoleh",
-          "start": 12.96,
+          "start": 12.94,
           "end": 13.56,
-          "sf": 389,
+          "sf": 388,
           "ef": 407
         },
         {
@@ -1627,44 +1627,44 @@
         },
         {
           "w": "bagaimana",
-          "start": 16.84,
+          "start": 16.86,
           "end": 17.32,
-          "sf": 505,
+          "sf": 506,
           "ef": 520
         },
         {
           "w": "pendapatmu",
           "start": 17.32,
-          "end": 18.08,
+          "end": 18.1,
           "sf": 520,
-          "ef": 542
+          "ef": 543
         },
         {
           "w": "tentang",
-          "start": 18.08,
-          "end": 18.38,
-          "sf": 542,
-          "ef": 551
+          "start": 18.1,
+          "end": 18.5,
+          "sf": 543,
+          "ef": 555
         },
         {
           "w": "dua",
-          "start": 18.38,
+          "start": 18.5,
           "end": 18.8,
-          "sf": 551,
+          "sf": 555,
           "ef": 564
         },
         {
           "w": "orang",
           "start": 18.8,
-          "end": 19.12,
+          "end": 19.1,
           "sf": 564,
-          "ef": 574
+          "ef": 573
         },
         {
           "w": "yang",
-          "start": 19.12,
+          "start": 19.1,
           "end": 19.4,
-          "sf": 574,
+          "sf": 573,
           "ef": 582
         },
         {
@@ -1700,8 +1700,8 @@
             2
           ],
           "start": 0.253,
-          "end": 1.29,
-          "nextStart": 1.29,
+          "end": 1.27,
+          "nextStart": 1.27,
           "sf": 8,
           "ef": 38,
           "words": [
@@ -1728,9 +1728,9 @@
               "globalIndex": 2,
               "localIndex": 2,
               "start": 0.92,
-              "end": 1.32,
+              "end": 1.3,
               "sf": 28,
-              "ef": 40
+              "ef": 39
             }
           ]
         },
@@ -1744,19 +1744,19 @@
             3,
             4
           ],
-          "start": 1.29,
+          "start": 1.27,
           "end": 3.97,
           "nextStart": 3.97,
-          "sf": 39,
+          "sf": 38,
           "ef": 119,
           "words": [
             {
               "w": "sekitar",
               "globalIndex": 3,
               "localIndex": 0,
-              "start": 1.32,
+              "start": 1.3,
               "end": 2.14,
-              "sf": 40,
+              "sf": 39,
               "ef": 64
             },
             {
@@ -1764,17 +1764,17 @@
               "globalIndex": 4,
               "localIndex": 1,
               "start": 2.14,
-              "end": 2.5,
+              "end": 2.52,
               "sf": 64,
-              "ef": 75
+              "ef": 76
             },
             {
               "w": "sampai",
               "globalIndex": 5,
               "localIndex": 2,
-              "start": 2.5,
+              "start": 2.52,
               "end": 3.02,
-              "sf": 75,
+              "sf": 76,
               "ef": 91
             },
             {
@@ -1850,10 +1850,10 @@
             3
           ],
           "start": 5.65,
-          "end": 8.13,
-          "nextStart": 8.15,
+          "end": 8.15,
+          "nextStart": 8.17,
           "sf": 170,
-          "ef": 244,
+          "ef": 245,
           "words": [
             {
               "w": "keduanya",
@@ -1902,7 +1902,7 @@
             1,
             3
           ],
-          "start": 8.15,
+          "start": 8.17,
           "end": 10.49,
           "nextStart": 10.51,
           "sf": 245,
@@ -1912,9 +1912,9 @@
               "w": "Saat",
               "globalIndex": 15,
               "localIndex": 0,
-              "start": 8.18,
+              "start": 8.2,
               "end": 8.6,
-              "sf": 245,
+              "sf": 246,
               "ef": 258
             },
             {
@@ -1931,17 +1931,17 @@
               "globalIndex": 17,
               "localIndex": 2,
               "start": 9.02,
-              "end": 9.58,
+              "end": 9.6,
               "sf": 271,
-              "ef": 287
+              "ef": 288
             },
             {
               "w": "dekat,",
               "globalIndex": 18,
               "localIndex": 3,
-              "start": 9.58,
+              "start": 9.6,
               "end": 9.98,
-              "sf": 287,
+              "sf": 288,
               "ef": 299
             }
           ]
@@ -1957,8 +1957,8 @@
             2
           ],
           "start": 10.51,
-          "end": 12.09,
-          "nextStart": 12.09,
+          "end": 12.07,
+          "nextStart": 12.07,
           "sf": 315,
           "ef": 362,
           "words": [
@@ -1994,9 +1994,9 @@
               "globalIndex": 22,
               "localIndex": 3,
               "start": 11.64,
-              "end": 12.12,
+              "end": 12.1,
               "sf": 349,
-              "ef": 364
+              "ef": 363
             }
           ]
         },
@@ -2008,19 +2008,19 @@
           "hi": [
             4
           ],
-          "start": 12.09,
+          "start": 12.07,
           "end": 14.93,
           "nextStart": 14.95,
-          "sf": 363,
+          "sf": 362,
           "ef": 448,
           "words": [
             {
               "w": "bila",
               "globalIndex": 23,
               "localIndex": 0,
-              "start": 12.12,
+              "start": 12.1,
               "end": 12.46,
-              "sf": 364,
+              "sf": 363,
               "ef": 374
             },
             {
@@ -2028,17 +2028,17 @@
               "globalIndex": 24,
               "localIndex": 1,
               "start": 12.46,
-              "end": 12.96,
+              "end": 12.94,
               "sf": 374,
-              "ef": 389
+              "ef": 388
             },
             {
               "w": "menoleh",
               "globalIndex": 25,
               "localIndex": 2,
-              "start": 12.96,
+              "start": 12.94,
               "end": 13.56,
-              "sf": 389,
+              "sf": 388,
               "ef": 407
             },
             {
@@ -2070,8 +2070,8 @@
             1
           ],
           "start": 14.95,
-          "end": 16.79,
-          "nextStart": 16.81,
+          "end": 16.81,
+          "nextStart": 16.83,
           "sf": 449,
           "ef": 504,
           "words": [
@@ -2104,19 +2104,19 @@
             3,
             4
           ],
-          "start": 16.81,
-          "end": 19.09,
-          "nextStart": 19.09,
-          "sf": 504,
+          "start": 16.83,
+          "end": 19.07,
+          "nextStart": 19.07,
+          "sf": 505,
           "ef": 572,
           "words": [
             {
               "w": "bagaimana",
               "globalIndex": 30,
               "localIndex": 0,
-              "start": 16.84,
+              "start": 16.86,
               "end": 17.32,
-              "sf": 505,
+              "sf": 506,
               "ef": 520
             },
             {
@@ -2124,26 +2124,26 @@
               "globalIndex": 31,
               "localIndex": 1,
               "start": 17.32,
-              "end": 18.08,
+              "end": 18.1,
               "sf": 520,
-              "ef": 542
+              "ef": 543
             },
             {
               "w": "tentang",
               "globalIndex": 32,
               "localIndex": 2,
-              "start": 18.08,
-              "end": 18.38,
-              "sf": 542,
-              "ef": 551
+              "start": 18.1,
+              "end": 18.5,
+              "sf": 543,
+              "ef": 555
             },
             {
               "w": "dua",
               "globalIndex": 33,
               "localIndex": 3,
-              "start": 18.38,
+              "start": 18.5,
               "end": 18.8,
-              "sf": 551,
+              "sf": 555,
               "ef": 564
             },
             {
@@ -2151,9 +2151,9 @@
               "globalIndex": 34,
               "localIndex": 4,
               "start": 18.8,
-              "end": 19.12,
+              "end": 19.1,
               "sf": 564,
-              "ef": 574
+              "ef": 573
             }
           ]
         },
@@ -2166,19 +2166,19 @@
             1,
             3
           ],
-          "start": 19.09,
+          "start": 19.07,
           "end": 21.272,
           "nextStart": 21.292,
-          "sf": 573,
+          "sf": 572,
           "ef": 638,
           "words": [
             {
               "w": "yang",
               "globalIndex": 35,
               "localIndex": 0,
-              "start": 19.12,
+              "start": 19.1,
               "end": 19.4,
-              "sf": 574,
+              "sf": 573,
               "ef": 582
             },
             {
@@ -2215,7 +2215,7 @@
         "dist": 64,
         "south": 128,
         "tiga": 199,
-        "near": 287,
+        "near": 288,
         "worry": 331,
         "feet": 411,
         "calm": 465,
@@ -2296,27 +2296,27 @@
         {
           "w": "Siang",
           "start": 4.06,
-          "end": 4.4,
+          "end": 4.38,
           "sf": 122,
-          "ef": 132
+          "ef": 131
         },
         {
           "w": "hari,",
-          "start": 4.4,
+          "start": 4.38,
           "end": 4.7,
-          "sf": 132,
+          "sf": 131,
           "ef": 141
         },
         {
           "w": "Abdullah",
           "start": 5.08,
-          "end": 5.34,
+          "end": 5.32,
           "sf": 152,
           "ef": 160
         },
         {
           "w": "bin",
-          "start": 5.34,
+          "start": 5.32,
           "end": 5.72,
           "sf": 160,
           "ef": 172
@@ -2415,15 +2415,15 @@
         {
           "w": "gua,",
           "start": 12,
-          "end": 12.24,
+          "end": 12.26,
           "sf": 360,
-          "ef": 367
+          "ef": 368
         },
         {
           "w": "lalu",
-          "start": 12.92,
+          "start": 12.9,
           "end": 13.1,
-          "sf": 388,
+          "sf": 387,
           "ef": 393
         },
         {
@@ -2628,17 +2628,17 @@
               "globalIndex": 7,
               "localIndex": 0,
               "start": 4.06,
-              "end": 4.4,
+              "end": 4.38,
               "sf": 122,
-              "ef": 132
+              "ef": 131
             },
             {
               "w": "hari,",
               "globalIndex": 8,
               "localIndex": 1,
-              "start": 4.4,
+              "start": 4.38,
               "end": 4.7,
-              "sf": 132,
+              "sf": 131,
               "ef": 141
             },
             {
@@ -2646,7 +2646,7 @@
               "globalIndex": 9,
               "localIndex": 2,
               "start": 5.08,
-              "end": 5.34,
+              "end": 5.32,
               "sf": 152,
               "ef": 160
             },
@@ -2654,7 +2654,7 @@
               "w": "bin",
               "globalIndex": 10,
               "localIndex": 3,
-              "start": 5.34,
+              "start": 5.32,
               "end": 5.72,
               "sf": 160,
               "ef": 172
@@ -2776,8 +2776,8 @@
             3
           ],
           "start": 9.95,
-          "end": 12.87,
-          "nextStart": 12.89,
+          "end": 12.85,
+          "nextStart": 12.87,
           "sf": 299,
           "ef": 386,
           "words": [
@@ -2831,9 +2831,9 @@
               "globalIndex": 24,
               "localIndex": 5,
               "start": 12,
-              "end": 12.24,
+              "end": 12.26,
               "sf": 360,
-              "ef": 367
+              "ef": 368
             }
           ]
         },
@@ -2846,19 +2846,19 @@
             2,
             3
           ],
-          "start": 12.89,
+          "start": 12.87,
           "end": 14.37,
           "nextStart": 14.37,
-          "sf": 387,
+          "sf": 386,
           "ef": 431,
           "words": [
             {
               "w": "lalu",
               "globalIndex": 25,
               "localIndex": 0,
-              "start": 12.92,
+              "start": 12.9,
               "end": 13.1,
-              "sf": 388,
+              "sf": 387,
               "ef": 393
             },
             {
@@ -3081,7 +3081,7 @@
         },
         {
           "w": "Selepas",
-          "start": 3.54,
+          "start": 3.52,
           "end": 3.9,
           "sf": 106,
           "ef": 117
@@ -3117,15 +3117,15 @@
         {
           "w": "kambing",
           "start": 5.4,
-          "end": 5.8,
+          "end": 5.82,
           "sf": 162,
-          "ef": 174
+          "ef": 175
         },
         {
           "w": "perah",
-          "start": 5.8,
+          "start": 5.82,
           "end": 6.22,
-          "sf": 174,
+          "sf": 175,
           "ef": 187
         },
         {
@@ -3152,27 +3152,27 @@
         {
           "w": "segar,",
           "start": 7.44,
-          "end": 7.78,
+          "end": 7.8,
           "sf": 223,
-          "ef": 233
+          "ef": 234
         },
         {
           "w": "yang",
-          "start": 8.22,
+          "start": 8.2,
           "end": 8.34,
-          "sf": 247,
+          "sf": 246,
           "ef": 250
         },
         {
           "w": "dihangatkan",
           "start": 8.34,
-          "end": 8.98,
+          "end": 8.96,
           "sf": 250,
           "ef": 269
         },
         {
           "w": "dengan",
-          "start": 8.98,
+          "start": 8.96,
           "end": 9.22,
           "sf": 269,
           "ef": 277
@@ -3257,13 +3257,13 @@
         {
           "w": "sehingga",
           "start": 14.64,
-          "end": 15.02,
+          "end": 15.04,
           "sf": 439,
           "ef": 451
         },
         {
           "w": "jejak",
-          "start": 15.02,
+          "start": 15.04,
           "end": 15.38,
           "sf": 451,
           "ef": 461
@@ -3359,10 +3359,10 @@
             2
           ],
           "start": 1.53,
-          "end": 3.49,
-          "nextStart": 3.51,
+          "end": 3.47,
+          "nextStart": 3.49,
           "sf": 46,
-          "ef": 105,
+          "ef": 104,
           "words": [
             {
               "w": "mengurus",
@@ -3401,7 +3401,7 @@
           "hi": [
             1
           ],
-          "start": 3.51,
+          "start": 3.49,
           "end": 4.93,
           "nextStart": 4.95,
           "sf": 105,
@@ -3411,7 +3411,7 @@
               "w": "Selepas",
               "globalIndex": 6,
               "localIndex": 0,
-              "start": 3.54,
+              "start": 3.52,
               "end": 3.9,
               "sf": 106,
               "ef": 117
@@ -3474,17 +3474,17 @@
               "globalIndex": 11,
               "localIndex": 2,
               "start": 5.4,
-              "end": 5.8,
+              "end": 5.82,
               "sf": 162,
-              "ef": 174
+              "ef": 175
             },
             {
               "w": "perah",
               "globalIndex": 12,
               "localIndex": 3,
-              "start": 5.8,
+              "start": 5.82,
               "end": 6.22,
-              "sf": 174,
+              "sf": 175,
               "ef": 187
             }
           ]
@@ -3499,8 +3499,8 @@
             3
           ],
           "start": 6.19,
-          "end": 8.17,
-          "nextStart": 8.19,
+          "end": 8.15,
+          "nextStart": 8.17,
           "sf": 186,
           "ef": 245,
           "words": [
@@ -3536,9 +3536,9 @@
               "globalIndex": 16,
               "localIndex": 3,
               "start": 7.44,
-              "end": 7.78,
+              "end": 7.8,
               "sf": 223,
-              "ef": 233
+              "ef": 234
             }
           ]
         },
@@ -3551,19 +3551,19 @@
             3,
             4
           ],
-          "start": 8.19,
+          "start": 8.17,
           "end": 10.53,
           "nextStart": 10.55,
-          "sf": 246,
+          "sf": 245,
           "ef": 316,
           "words": [
             {
               "w": "yang",
               "globalIndex": 17,
               "localIndex": 0,
-              "start": 8.22,
+              "start": 8.2,
               "end": 8.34,
-              "sf": 247,
+              "sf": 246,
               "ef": 250
             },
             {
@@ -3571,7 +3571,7 @@
               "globalIndex": 18,
               "localIndex": 1,
               "start": 8.34,
-              "end": 8.98,
+              "end": 8.96,
               "sf": 250,
               "ef": 269
             },
@@ -3579,7 +3579,7 @@
               "w": "dengan",
               "globalIndex": 19,
               "localIndex": 2,
-              "start": 8.98,
+              "start": 8.96,
               "end": 9.22,
               "sf": 269,
               "ef": 277
@@ -3739,7 +3739,7 @@
               "globalIndex": 31,
               "localIndex": 0,
               "start": 14.64,
-              "end": 15.02,
+              "end": 15.04,
               "sf": 439,
               "ef": 451
             },
@@ -3747,7 +3747,7 @@
               "w": "jejak",
               "globalIndex": 32,
               "localIndex": 1,
-              "start": 15.02,
+              "start": 15.04,
               "end": 15.38,
               "sf": 451,
               "ef": 461
@@ -3914,15 +3914,15 @@
         {
           "w": "tali",
           "start": 3.96,
-          "end": 4.42,
+          "end": 4.4,
           "sf": 119,
-          "ef": 133
+          "ef": 132
         },
         {
           "w": "untuk",
-          "start": 4.42,
+          "start": 4.4,
           "end": 4.7,
-          "sf": 133,
+          "sf": 132,
           "ef": 141
         },
         {
@@ -3962,7 +3962,7 @@
         },
         {
           "w": "Abu",
-          "start": 7.16,
+          "start": 7.18,
           "end": 7.42,
           "sf": 215,
           "ef": 223
@@ -3977,15 +3977,15 @@
         {
           "w": "memintanya",
           "start": 7.82,
-          "end": 8.36,
+          "end": 8.34,
           "sf": 235,
-          "ef": 251
+          "ef": 250
         },
         {
           "w": "membelah",
-          "start": 8.36,
+          "start": 8.34,
           "end": 8.82,
-          "sf": 251,
+          "sf": 250,
           "ef": 265
         },
         {
@@ -4061,13 +4061,13 @@
         {
           "w": "wadah",
           "start": 12.68,
-          "end": 12.98,
+          "end": 12.96,
           "sf": 380,
           "ef": 389
         },
         {
           "w": "makanan.",
-          "start": 12.98,
+          "start": 12.96,
           "end": 13.42,
           "sf": 389,
           "ef": 403
@@ -4218,8 +4218,8 @@
             3
           ],
           "start": 2.93,
-          "end": 4.39,
-          "nextStart": 4.39,
+          "end": 4.37,
+          "nextStart": 4.37,
           "sf": 88,
           "ef": 131,
           "words": [
@@ -4255,9 +4255,9 @@
               "globalIndex": 9,
               "localIndex": 3,
               "start": 3.96,
-              "end": 4.42,
+              "end": 4.4,
               "sf": 119,
-              "ef": 133
+              "ef": 132
             }
           ]
         },
@@ -4270,19 +4270,19 @@
             2,
             5
           ],
-          "start": 4.39,
-          "end": 7.11,
-          "nextStart": 7.13,
-          "sf": 132,
-          "ef": 213,
+          "start": 4.37,
+          "end": 7.13,
+          "nextStart": 7.15,
+          "sf": 131,
+          "ef": 214,
           "words": [
             {
               "w": "untuk",
               "globalIndex": 10,
               "localIndex": 0,
-              "start": 4.42,
+              "start": 4.4,
               "end": 4.7,
-              "sf": 133,
+              "sf": 132,
               "ef": 141
             },
             {
@@ -4341,17 +4341,17 @@
             0,
             1
           ],
-          "start": 7.13,
-          "end": 8.33,
-          "nextStart": 8.33,
-          "sf": 214,
+          "start": 7.15,
+          "end": 8.31,
+          "nextStart": 8.31,
+          "sf": 215,
           "ef": 249,
           "words": [
             {
               "w": "Abu",
               "globalIndex": 16,
               "localIndex": 0,
-              "start": 7.16,
+              "start": 7.18,
               "end": 7.42,
               "sf": 215,
               "ef": 223
@@ -4370,9 +4370,9 @@
               "globalIndex": 18,
               "localIndex": 2,
               "start": 7.82,
-              "end": 8.36,
+              "end": 8.34,
               "sf": 235,
-              "ef": 251
+              "ef": 250
             }
           ]
         },
@@ -4385,19 +4385,19 @@
             0,
             4
           ],
-          "start": 8.33,
+          "start": 8.31,
           "end": 10.53,
           "nextStart": 10.55,
-          "sf": 250,
+          "sf": 249,
           "ef": 316,
           "words": [
             {
               "w": "membelah",
               "globalIndex": 19,
               "localIndex": 0,
-              "start": 8.36,
+              "start": 8.34,
               "end": 8.82,
-              "sf": 251,
+              "sf": 250,
               "ef": 265
             },
             {
@@ -4529,7 +4529,7 @@
               "globalIndex": 30,
               "localIndex": 2,
               "start": 12.68,
-              "end": 12.98,
+              "end": 12.96,
               "sf": 380,
               "ef": 389
             },
@@ -4537,7 +4537,7 @@
               "w": "makanan.",
               "globalIndex": 31,
               "localIndex": 3,
-              "start": 12.98,
+              "start": 12.96,
               "end": 13.42,
               "sf": 389,
               "ef": 403
@@ -4664,7 +4664,7 @@
       "beats": {
         "asma": 9,
         "noRope": 119,
-        "split": 251,
+        "split": 250,
         "water": 186,
         "food": 150,
         "title": 473
@@ -4708,15 +4708,15 @@
         {
           "w": "Abdullah",
           "start": 1.7,
-          "end": 2.06,
+          "end": 2.04,
           "sf": 51,
-          "ef": 62
+          "ef": 61
         },
         {
           "w": "bin",
-          "start": 2.06,
+          "start": 2.04,
           "end": 2.46,
-          "sf": 62,
+          "sf": 61,
           "ef": 74
         },
         {
@@ -4862,13 +4862,13 @@
         {
           "w": "dibawa",
           "start": 11.58,
-          "end": 11.98,
+          "end": 11.96,
           "sf": 347,
           "ef": 359
         },
         {
           "w": "ke",
-          "start": 11.98,
+          "start": 11.96,
           "end": 12.18,
           "sf": 359,
           "ef": 365
@@ -4876,15 +4876,15 @@
         {
           "w": "gua",
           "start": 12.18,
-          "end": 12.44,
+          "end": 12.46,
           "sf": 365,
-          "ef": 373
+          "ef": 374
         },
         {
           "w": "setelah",
-          "start": 12.44,
+          "start": 12.46,
           "end": 13,
-          "sf": 373,
+          "sf": 374,
           "ef": 390
         },
         {
@@ -4932,13 +4932,13 @@
         {
           "w": "memandu",
           "start": 16,
-          "end": 16.44,
+          "end": 16.42,
           "sf": 480,
           "ef": 493
         },
         {
           "w": "rombongan",
-          "start": 16.44,
+          "start": 16.42,
           "end": 16.92,
           "sf": 493,
           "ef": 508
@@ -4960,15 +4960,15 @@
         {
           "w": "menjauhi",
           "start": 18.28,
-          "end": 18.76,
+          "end": 18.74,
           "sf": 548,
-          "ef": 563
+          "ef": 562
         },
         {
           "w": "jalur",
-          "start": 18.76,
+          "start": 18.74,
           "end": 19.14,
-          "sf": 563,
+          "sf": 562,
           "ef": 574
         },
         {
@@ -5025,17 +5025,17 @@
               "globalIndex": 2,
               "localIndex": 2,
               "start": 1.7,
-              "end": 2.06,
+              "end": 2.04,
               "sf": 51,
-              "ef": 62
+              "ef": 61
             },
             {
               "w": "bin",
               "globalIndex": 3,
               "localIndex": 3,
-              "start": 2.06,
+              "start": 2.04,
               "end": 2.46,
-              "sf": 62,
+              "sf": 61,
               "ef": 74
             },
             {
@@ -5287,8 +5287,8 @@
             3
           ],
           "start": 11.05,
-          "end": 12.41,
-          "nextStart": 12.41,
+          "end": 12.43,
+          "nextStart": 12.43,
           "sf": 332,
           "ef": 372,
           "words": [
@@ -5306,7 +5306,7 @@
               "globalIndex": 24,
               "localIndex": 1,
               "start": 11.58,
-              "end": 11.98,
+              "end": 11.96,
               "sf": 347,
               "ef": 359
             },
@@ -5314,7 +5314,7 @@
               "w": "ke",
               "globalIndex": 25,
               "localIndex": 2,
-              "start": 11.98,
+              "start": 11.96,
               "end": 12.18,
               "sf": 359,
               "ef": 365
@@ -5324,9 +5324,9 @@
               "globalIndex": 26,
               "localIndex": 3,
               "start": 12.18,
-              "end": 12.44,
+              "end": 12.46,
               "sf": 365,
-              "ef": 373
+              "ef": 374
             }
           ]
         },
@@ -5339,19 +5339,19 @@
             1,
             2
           ],
-          "start": 12.41,
+          "start": 12.43,
           "end": 14.23,
           "nextStart": 14.25,
-          "sf": 372,
+          "sf": 373,
           "ef": 427,
           "words": [
             {
               "w": "setelah",
               "globalIndex": 27,
               "localIndex": 0,
-              "start": 12.44,
+              "start": 12.46,
               "end": 13,
-              "sf": 373,
+              "sf": 374,
               "ef": 390
             },
             {
@@ -5446,7 +5446,7 @@
               "globalIndex": 34,
               "localIndex": 1,
               "start": 16,
-              "end": 16.44,
+              "end": 16.42,
               "sf": 480,
               "ef": 493
             },
@@ -5454,7 +5454,7 @@
               "w": "rombongan",
               "globalIndex": 35,
               "localIndex": 2,
-              "start": 16.44,
+              "start": 16.42,
               "end": 16.92,
               "sf": 493,
               "ef": 508
@@ -5499,17 +5499,17 @@
               "globalIndex": 38,
               "localIndex": 0,
               "start": 18.28,
-              "end": 18.76,
+              "end": 18.74,
               "sf": 548,
-              "ef": 563
+              "ef": 562
             },
             {
               "w": "jalur",
               "globalIndex": 39,
               "localIndex": 1,
-              "start": 18.76,
+              "start": 18.74,
               "end": 19.14,
-              "sf": 563,
+              "sf": 562,
               "ef": 574
             },
             {
@@ -5617,29 +5617,29 @@
         {
           "w": "Quraisy.",
           "start": 3,
-          "end": 3.42,
+          "end": 3.74,
           "sf": 90,
-          "ef": 103
+          "ef": 112
         },
         {
           "w": "Saat",
-          "start": 4,
+          "start": 4.04,
           "end": 4.34,
-          "sf": 120,
+          "sf": 121,
           "ef": 130
         },
         {
           "w": "mendekat,",
           "start": 4.34,
-          "end": 4.84,
+          "end": 4.82,
           "sf": 130,
           "ef": 145
         },
         {
           "w": "kaki",
-          "start": 5.22,
+          "start": 5.2,
           "end": 5.44,
-          "sf": 157,
+          "sf": 156,
           "ef": 163
         },
         {
@@ -5673,15 +5673,15 @@
         {
           "w": "lutut.",
           "start": 7.08,
-          "end": 7.48,
+          "end": 7.44,
           "sf": 212,
-          "ef": 224
+          "ef": 223
         },
         {
           "w": "Ia",
-          "start": 7.94,
+          "start": 7.96,
           "end": 8.26,
-          "sf": 238,
+          "sf": 239,
           "ef": 248
         },
         {
@@ -5756,21 +5756,21 @@
         },
         {
           "w": "Tidak",
-          "start": 13.72,
+          "start": 13.7,
           "end": 13.98,
-          "sf": 412,
+          "sf": 411,
           "ef": 419
         },
         {
           "w": "satu",
           "start": 13.98,
-          "end": 14.26,
+          "end": 14.28,
           "sf": 419,
           "ef": 428
         },
         {
           "w": "pun",
-          "start": 14.26,
+          "start": 14.28,
           "end": 14.52,
           "sf": 428,
           "ef": 436
@@ -5855,9 +5855,9 @@
         {
           "w": "tertulis.",
           "start": 20.86,
-          "end": 21.46,
+          "end": 21.44,
           "sf": 626,
-          "ef": 644
+          "ef": 643
         }
       ],
       "cues": [
@@ -5933,10 +5933,10 @@
             2
           ],
           "start": 2.29,
-          "end": 3.95,
-          "nextStart": 3.97,
+          "end": 3.99,
+          "nextStart": 4.01,
           "sf": 69,
-          "ef": 119,
+          "ef": 120,
           "words": [
             {
               "w": "demi",
@@ -5961,9 +5961,9 @@
               "globalIndex": 7,
               "localIndex": 2,
               "start": 3,
-              "end": 3.42,
+              "end": 3.74,
               "sf": 90,
-              "ef": 103
+              "ef": 112
             }
           ]
         },
@@ -5975,19 +5975,19 @@
           "hi": [
             1
           ],
-          "start": 3.97,
-          "end": 5.17,
-          "nextStart": 5.19,
-          "sf": 119,
+          "start": 4.01,
+          "end": 5.15,
+          "nextStart": 5.17,
+          "sf": 120,
           "ef": 155,
           "words": [
             {
               "w": "Saat",
               "globalIndex": 8,
               "localIndex": 0,
-              "start": 4,
+              "start": 4.04,
               "end": 4.34,
-              "sf": 120,
+              "sf": 121,
               "ef": 130
             },
             {
@@ -5995,7 +5995,7 @@
               "globalIndex": 9,
               "localIndex": 1,
               "start": 4.34,
-              "end": 4.84,
+              "end": 4.82,
               "sf": 130,
               "ef": 145
             }
@@ -6010,19 +6010,19 @@
             0,
             1
           ],
-          "start": 5.19,
+          "start": 5.17,
           "end": 6.05,
           "nextStart": 6.05,
-          "sf": 156,
+          "sf": 155,
           "ef": 181,
           "words": [
             {
               "w": "kaki",
               "globalIndex": 10,
               "localIndex": 0,
-              "start": 5.22,
+              "start": 5.2,
               "end": 5.44,
-              "sf": 157,
+              "sf": 156,
               "ef": 163
             },
             {
@@ -6055,8 +6055,8 @@
             2
           ],
           "start": 6.05,
-          "end": 7.89,
-          "nextStart": 7.91,
+          "end": 7.91,
+          "nextStart": 7.93,
           "sf": 182,
           "ef": 237,
           "words": [
@@ -6083,9 +6083,9 @@
               "globalIndex": 15,
               "localIndex": 2,
               "start": 7.08,
-              "end": 7.48,
+              "end": 7.44,
               "sf": 212,
-              "ef": 224
+              "ef": 223
             }
           ]
         },
@@ -6097,19 +6097,19 @@
           "hi": [
             1
           ],
-          "start": 7.91,
+          "start": 7.93,
           "end": 10.11,
           "nextStart": 10.11,
-          "sf": 237,
+          "sf": 238,
           "ef": 303,
           "words": [
             {
               "w": "Ia",
               "globalIndex": 16,
               "localIndex": 0,
-              "start": 7.94,
+              "start": 7.96,
               "end": 8.26,
-              "sf": 238,
+              "sf": 239,
               "ef": 248
             },
             {
@@ -6185,8 +6185,8 @@
             4
           ],
           "start": 11.33,
-          "end": 13.67,
-          "nextStart": 13.69,
+          "end": 13.65,
+          "nextStart": 13.67,
           "sf": 340,
           "ef": 410,
           "words": [
@@ -6246,19 +6246,19 @@
             0,
             3
           ],
-          "start": 13.69,
+          "start": 13.67,
           "end": 15.49,
           "nextStart": 15.51,
-          "sf": 411,
+          "sf": 410,
           "ef": 465,
           "words": [
             {
               "w": "Tidak",
               "globalIndex": 27,
               "localIndex": 0,
-              "start": 13.72,
+              "start": 13.7,
               "end": 13.98,
-              "sf": 412,
+              "sf": 411,
               "ef": 419
             },
             {
@@ -6266,7 +6266,7 @@
               "globalIndex": 28,
               "localIndex": 1,
               "start": 13.98,
-              "end": 14.26,
+              "end": 14.28,
               "sf": 419,
               "ef": 428
             },
@@ -6274,7 +6274,7 @@
               "w": "pun",
               "globalIndex": 29,
               "localIndex": 2,
-              "start": 14.26,
+              "start": 14.28,
               "end": 14.52,
               "sf": 428,
               "ef": 436
@@ -6434,9 +6434,9 @@
               "globalIndex": 41,
               "localIndex": 4,
               "start": 20.86,
-              "end": 21.46,
+              "end": 21.44,
               "sf": 626,
-              "ef": 644
+              "ef": 643
             }
           ]
         }
@@ -6567,15 +6567,15 @@
         {
           "w": "oleh",
           "start": 5.88,
-          "end": 6.1,
+          "end": 6.12,
           "sf": 176,
-          "ef": 183
+          "ef": 184
         },
         {
           "w": "sebagian",
-          "start": 6.1,
+          "start": 6.12,
           "end": 6.58,
-          "sf": 183,
+          "sf": 184,
           "ef": 197
         },
         {
@@ -6594,9 +6594,9 @@
         },
         {
           "w": "pijakan",
-          "start": 7.98,
+          "start": 8,
           "end": 8.32,
-          "sf": 239,
+          "sf": 240,
           "ef": 250
         },
         {
@@ -6623,15 +6623,15 @@
         {
           "w": "Surah",
           "start": 9.28,
-          "end": 9.76,
+          "end": 9.74,
           "sf": 278,
-          "ef": 293
+          "ef": 292
         },
         {
           "w": "At-Taubah",
-          "start": 9.76,
+          "start": 9.74,
           "end": 10.42,
-          "sf": 293,
+          "sf": 292,
           "ef": 313
         },
         {
@@ -6651,15 +6651,15 @@
         {
           "w": "puluh",
           "start": 10.96,
-          "end": 11.42,
+          "end": 11.4,
           "sf": 329,
-          "ef": 343
+          "ef": 342
         },
         {
           "w": "serta",
-          "start": 11.42,
+          "start": 11.4,
           "end": 12.02,
-          "sf": 343,
+          "sf": 342,
           "ef": 361
         },
         {
@@ -6679,9 +6679,9 @@
         {
           "w": "Muslim.",
           "start": 12.7,
-          "end": 13.06,
+          "end": 13.04,
           "sf": 381,
-          "ef": 392
+          "ef": 391
         },
         {
           "w": "Wawasan",
@@ -6707,13 +6707,13 @@
         {
           "w": "bukan",
           "start": 16.08,
-          "end": 16.42,
+          "end": 16.44,
           "sf": 482,
           "ef": 493
         },
         {
           "w": "pengganti",
-          "start": 16.42,
+          "start": 16.44,
           "end": 16.92,
           "sf": 493,
           "ef": 508
@@ -6727,7 +6727,7 @@
         },
         {
           "w": "Kendaraan",
-          "start": 18.26,
+          "start": 18.28,
           "end": 18.82,
           "sf": 548,
           "ef": 565
@@ -6784,15 +6784,15 @@
         {
           "w": "diserahkan",
           "start": 23.76,
-          "end": 24.38,
+          "end": 24.4,
           "sf": 713,
-          "ef": 731
+          "ef": 732
         },
         {
           "w": "kepada",
-          "start": 24.38,
+          "start": 24.4,
           "end": 24.64,
-          "sf": 731,
+          "sf": 732,
           "ef": 739
         },
         {
@@ -6804,7 +6804,7 @@
         },
         {
           "w": "Ikhtiar",
-          "start": 25.78,
+          "start": 25.76,
           "end": 26.24,
           "sf": 773,
           "ef": 787
@@ -6819,22 +6819,22 @@
         {
           "w": "mungkin,",
           "start": 26.64,
-          "end": 27.08,
+          "end": 27.1,
           "sf": 799,
-          "ef": 812
+          "ef": 813
         },
         {
           "w": "hati",
           "start": 27.7,
-          "end": 28.12,
+          "end": 28.1,
           "sf": 831,
-          "ef": 844
+          "ef": 843
         },
         {
           "w": "setenang",
-          "start": 28.12,
+          "start": 28.1,
           "end": 28.52,
-          "sf": 844,
+          "sf": 843,
           "ef": 856
         },
         {
@@ -7006,10 +7006,10 @@
             4
           ],
           "start": 4.81,
-          "end": 7.93,
-          "nextStart": 7.95,
+          "end": 7.95,
+          "nextStart": 7.97,
           "sf": 144,
-          "ef": 238,
+          "ef": 239,
           "words": [
             {
               "w": "dinilai",
@@ -7034,17 +7034,17 @@
               "globalIndex": 13,
               "localIndex": 2,
               "start": 5.88,
-              "end": 6.1,
+              "end": 6.12,
               "sf": 176,
-              "ef": 183
+              "ef": 184
             },
             {
               "w": "sebagian",
               "globalIndex": 14,
               "localIndex": 3,
-              "start": 6.1,
+              "start": 6.12,
               "end": 6.58,
-              "sf": 183,
+              "sf": 184,
               "ef": 197
             },
             {
@@ -7075,7 +7075,7 @@
           "hi": [
             2
           ],
-          "start": 7.95,
+          "start": 7.97,
           "end": 9.25,
           "nextStart": 9.25,
           "sf": 239,
@@ -7085,9 +7085,9 @@
               "w": "pijakan",
               "globalIndex": 17,
               "localIndex": 0,
-              "start": 7.98,
+              "start": 8,
               "end": 8.32,
-              "sf": 239,
+              "sf": 240,
               "ef": 250
             },
             {
@@ -7130,8 +7130,8 @@
             4
           ],
           "start": 9.25,
-          "end": 11.39,
-          "nextStart": 11.39,
+          "end": 11.37,
+          "nextStart": 11.37,
           "sf": 278,
           "ef": 341,
           "words": [
@@ -7140,17 +7140,17 @@
               "globalIndex": 21,
               "localIndex": 0,
               "start": 9.28,
-              "end": 9.76,
+              "end": 9.74,
               "sf": 278,
-              "ef": 293
+              "ef": 292
             },
             {
               "w": "At-Taubah",
               "globalIndex": 22,
               "localIndex": 1,
-              "start": 9.76,
+              "start": 9.74,
               "end": 10.42,
-              "sf": 293,
+              "sf": 292,
               "ef": 313
             },
             {
@@ -7176,9 +7176,9 @@
               "globalIndex": 25,
               "localIndex": 4,
               "start": 10.96,
-              "end": 11.42,
+              "end": 11.4,
               "sf": 329,
-              "ef": 343
+              "ef": 342
             }
           ]
         },
@@ -7191,19 +7191,19 @@
             1,
             3
           ],
-          "start": 11.39,
+          "start": 11.37,
           "end": 13.87,
           "nextStart": 13.89,
-          "sf": 342,
+          "sf": 341,
           "ef": 416,
           "words": [
             {
               "w": "serta",
               "globalIndex": 26,
               "localIndex": 0,
-              "start": 11.42,
+              "start": 11.4,
               "end": 12.02,
-              "sf": 343,
+              "sf": 342,
               "ef": 361
             },
             {
@@ -7229,9 +7229,9 @@
               "globalIndex": 29,
               "localIndex": 3,
               "start": 12.7,
-              "end": 13.06,
+              "end": 13.04,
               "sf": 381,
-              "ef": 392
+              "ef": 391
             }
           ]
         },
@@ -7279,10 +7279,10 @@
             3
           ],
           "start": 15.53,
-          "end": 18.21,
-          "nextStart": 18.23,
+          "end": 18.23,
+          "nextStart": 18.25,
           "sf": 466,
-          "ef": 546,
+          "ef": 547,
           "words": [
             {
               "w": "tawakal",
@@ -7298,7 +7298,7 @@
               "globalIndex": 33,
               "localIndex": 1,
               "start": 16.08,
-              "end": 16.42,
+              "end": 16.44,
               "sf": 482,
               "ef": 493
             },
@@ -7306,7 +7306,7 @@
               "w": "pengganti",
               "globalIndex": 34,
               "localIndex": 2,
-              "start": 16.42,
+              "start": 16.44,
               "end": 16.92,
               "sf": 493,
               "ef": 508
@@ -7330,17 +7330,17 @@
           "hi": [
             0
           ],
-          "start": 18.23,
+          "start": 18.25,
           "end": 19.81,
           "nextStart": 19.83,
-          "sf": 547,
+          "sf": 548,
           "ef": 594,
           "words": [
             {
               "w": "Kendaraan",
               "globalIndex": 36,
               "localIndex": 0,
-              "start": 18.26,
+              "start": 18.28,
               "end": 18.82,
               "sf": 548,
               "ef": 565
@@ -7434,10 +7434,10 @@
             4
           ],
           "start": 23.07,
-          "end": 25.73,
-          "nextStart": 25.75,
+          "end": 25.71,
+          "nextStart": 25.73,
           "sf": 692,
-          "ef": 772,
+          "ef": 771,
           "words": [
             {
               "w": "lalu",
@@ -7462,17 +7462,17 @@
               "globalIndex": 44,
               "localIndex": 2,
               "start": 23.76,
-              "end": 24.38,
+              "end": 24.4,
               "sf": 713,
-              "ef": 731
+              "ef": 732
             },
             {
               "w": "kepada",
               "globalIndex": 45,
               "localIndex": 3,
-              "start": 24.38,
+              "start": 24.4,
               "end": 24.64,
-              "sf": 731,
+              "sf": 732,
               "ef": 739
             },
             {
@@ -7495,17 +7495,17 @@
             0,
             1
           ],
-          "start": 25.75,
+          "start": 25.73,
           "end": 27.65,
           "nextStart": 27.67,
-          "sf": 773,
+          "sf": 772,
           "ef": 830,
           "words": [
             {
               "w": "Ikhtiar",
               "globalIndex": 47,
               "localIndex": 0,
-              "start": 25.78,
+              "start": 25.76,
               "end": 26.24,
               "sf": 773,
               "ef": 787
@@ -7524,9 +7524,9 @@
               "globalIndex": 49,
               "localIndex": 2,
               "start": 26.64,
-              "end": 27.08,
+              "end": 27.1,
               "sf": 799,
-              "ef": 812
+              "ef": 813
             }
           ]
         },
@@ -7549,17 +7549,17 @@
               "globalIndex": 50,
               "localIndex": 0,
               "start": 27.7,
-              "end": 28.12,
+              "end": 28.1,
               "sf": 831,
-              "ef": 844
+              "ef": 843
             },
             {
               "w": "setenang",
               "globalIndex": 51,
               "localIndex": 1,
-              "start": 28.12,
+              "start": 28.1,
               "end": 28.52,
-              "sf": 844,
+              "sf": 843,
               "ef": 856
             },
             {
@@ -7579,7 +7579,7 @@
         "myth": 86,
         "weak": 165,
         "base": 255,
-        "quran": 293,
+        "quran": 292,
         "hadith": 381,
         "insight": 418,
         "p1": 548,
@@ -7587,7 +7587,7 @@
         "p3": 644,
         "p4": 713,
         "maxim1": 773,
-        "maxim2": 844
+        "maxim2": 843
       }
     }
   ]

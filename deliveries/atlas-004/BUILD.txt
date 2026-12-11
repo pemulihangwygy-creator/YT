@@ -1,4 +1,4 @@
 stage: preflight-ok
-run_id: 48718151078
-source_sha: 3948aa233002090536982f4147b6903dcc74c785
-updated_utc: 2026-12-11T05:09:24Z
+run_id: 48718695010
+source_sha: de0407329a4264ef145c975cf317fbb8644439bf
+updated_utc: 2026-12-11T05:13:03Z
