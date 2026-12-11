@@ -1949,7 +1949,6 @@ export function HorseRig(props) {
             Group,
             { opacity: sk },
             h("line", { x1: kneeX - 10, y1: kneeY, x2: kneeX + 10, y2: kneeY, stroke: PAL.terra, strokeWidth: 1.2, strokeDasharray: "3 2" }),
-            h(Txt, { x: kneeX + 13, y: kneeY + 4, size: 9.5, family: FONT.mono, weight: 600, fill: PAL.terraDeep, children: "LUTUT" }),
           )
         : null,
     );
