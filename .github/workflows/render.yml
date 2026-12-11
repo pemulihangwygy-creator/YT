@@ -46,19 +46,33 @@ jobs:
 
       - name: Verify host tools
         run: |
-          set -uo pipefail
+          set +e
           mkdir -p out/qc
           {
-            node -v
-            npm -v
-            python3 --version
-            for b in ffmpeg ffprobe zip; do command -v "$b" || echo "MISSING:$b"; done
-            ffmpeg -hide_banner -version 2>&1 | sed -n '1p'
-            (command -v google-chrome || command -v chromium || command -v chromium-browser || true)
-          } 2>&1 | tee out/qc/host-tools.log
-          if ! command -v ffmpeg >/dev/null 2>&1 || ! command -v ffprobe >/dev/null 2>&1 || ! command -v zip >/dev/null 2>&1; then
-            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg zip
+            echo "BASH_VERSION=${BASH_VERSION:-unknown}"
+            echo "PATH=${PATH:-unset}"
+            node -v || echo "node_rc=$?"
+            npm -v || echo "npm_rc=$?"
+            python3 --version || echo "python_rc=$?"
+            for b in ffmpeg ffprobe zip tee sed git curl sudo apt-get google-chrome google-chrome-stable chromium chromium-browser; do
+              p=$(command -v "$b" 2>/dev/null)
+              printf '%s: %s\n' "$b" "${p:-NOT_FOUND}"
+            done
+          } > out/qc/host-tools.log 2>&1
+          cat out/qc/host-tools.log || true
+          NEED=0
+          for b in ffmpeg ffprobe zip; do
+            command -v "$b" >/dev/null 2>&1 || NEED=1
+          done
+          if [ "$NEED" = "1" ]; then
+            {
+              sudo apt-get update -qq
+              sudo apt-get install -y -qq ffmpeg zip
+            } >> out/qc/host-tools.log 2>&1
           fi
+          set -e
+          for b in ffmpeg ffprobe zip; do command -v "$b"; done
+          ffmpeg -version > out/qc/ffmpeg-version.txt 2>&1
 
       - name: Guard structure & rules
         run: |
@@ -125,7 +139,7 @@ jobs:
           DEST=deliveries/atlas-004
           rm -rf "$DEST"
           mkdir -p "$DEST/qc" "$DEST/voicebank"
-          for f in out/qc/*.log out/qc/report.json out/qc/preflight-errors.json out/qc/contact-sheet.jpg out/qc/final-y*.jpg; do
+          for f in out/qc/*.log out/qc/*.txt out/qc/report.json out/qc/preflight-errors.json out/qc/contact-sheet.jpg out/qc/final-y*.jpg; do
             [ -f "$f" ] && cp "$f" "$DEST/qc/" || true
           done
           for f in out/paket-youtube-*.txt out/metadata.json out/naskah-vo.txt out/subtitle-id.srt out/subtitle-id.vtt out/thumbnail.jpg out/*-upload-pack.zip; do
