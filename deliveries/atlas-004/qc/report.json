@@ -1,0 +1,103 @@
+{
+  "ok": true,
+  "video": "Anakteladan28-Rute-Rahasia-Hijrah.mp4",
+  "sizeMiB": 24.01,
+  "underDriveLimit100MB": true,
+  "wavFilesFound": [],
+  "mainFileLines": 2955,
+  "sceneFiles": [
+    "scenes/y1.mjs",
+    "scenes/y2.mjs",
+    "scenes/y3.mjs",
+    "scenes/y4.mjs",
+    "scenes/y5.mjs",
+    "scenes/y6.mjs",
+    "scenes/y7.mjs",
+    "scenes/y8.mjs",
+    "scenes/y9.mjs"
+  ],
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1080,
+        "height": 1920,
+        "r_frame_rate": "30/1",
+        "side_data_list": [
+          {}
+        ]
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_type": "audio",
+        "sample_rate": "48000",
+        "channels": 2,
+        "r_frame_rate": "0/0"
+      }
+    ],
+    "format": {
+      "duration": "187.925000",
+      "size": "25172573",
+      "bit_rate": "1071600"
+    }
+  },
+  "loudness": {
+    "before": {
+      "integratedLufs": -19.6,
+      "truePeakDbfs": -4,
+      "lraLu": 3.5
+    },
+    "gainDb": 2.5,
+    "after": {
+      "integratedLufs": -17.2,
+      "truePeakDbfs": -1.5,
+      "lraLu": 3.5
+    }
+  },
+  "alignEngines": [
+    {
+      "id": "y1",
+      "engine": "faster-whisper-base"
+    },
+    {
+      "id": "y2",
+      "engine": "faster-whisper-base"
+    },
+    {
+      "id": "y3",
+      "engine": "faster-whisper-base"
+    },
+    {
+      "id": "y4",
+      "engine": "faster-whisper-base"
+    },
+    {
+      "id": "y5",
+      "engine": "faster-whisper-base"
+    },
+    {
+      "id": "y6",
+      "engine": "faster-whisper-base"
+    },
+    {
+      "id": "y7",
+      "engine": "faster-whisper-base"
+    },
+    {
+      "id": "y8",
+      "engine": "faster-whisper-base"
+    },
+    {
+      "id": "y9",
+      "engine": "faster-whisper-base"
+    }
+  ],
+  "cueCount": 92,
+  "totalFrames": 5636,
+  "totalSeconds": 187.87
+}

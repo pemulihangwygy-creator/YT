@@ -1,4 +1,4 @@
-stage: preflight-ok
 run_id: 48718695010
+job_status: success
 source_sha: de0407329a4264ef145c975cf317fbb8644439bf
-updated_utc: 2026-12-11T05:13:03Z
+updated_utc: 2026-12-11T06:11:13Z

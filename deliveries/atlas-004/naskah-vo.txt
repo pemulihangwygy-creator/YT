@@ -1,0 +1,38 @@
+NASKAH VO — Anakteladan28 · ATLAS-004
+Narator: pria Indonesia (voice-00) · format MP3
+
+[00:00] Y1 — ARAH YANG JANGGAL (15.20 dtk · Bukhari 3905 · Geografi Hijaz)
+Madinah terletak ratusan kilometer di utara Makkah. Namun saat hijrah, Rasulullah justru bergerak ke selatan menuju Gua Tsur. Bukan salah arah: jalur utara justru sudah menjadi sasaran utama pencarian Quraisy.
+Klip: public/vo/y1.mp3 | startFrame=9 | audioFrames=456 | align=faster-whisper-base
+
+[00:16] Y2 — PERSIAPAN KENDARAAN (17.88 dtk · HR. al-Bukhari no. 3905)
+Persiapannya tidak mendadak. Aisyah meriwayatkan dalam Shahih Al-Bukhari: Abu Bakar menyiapkan dua unta betina dan memberinya makan daun samur selama empat bulan. Saat menawarkan salah satunya kepada Rasulullah, jawaban beliau: dengan bayaran.
+Klip: public/vo/y2.mp3 | startFrame=483 | audioFrames=537 | align=faster-whisper-base
+
+[00:34] Y3 — TIGA MALAM DI TSUR (21.32 dtk · Bukhari 3653 · Muslim 2381 · QS 9:40)
+Di Jabal Tsur, sekitar enam sampai tujuh kilometer di selatan Makkah, keduanya berlindung tiga malam. Saat pengejar sangat dekat, Abu Bakar khawatir terlihat bila seseorang menoleh ke kakinya. Rasulullah menenangkan: bagaimana pendapatmu tentang dua orang yang ketiganya adalah Allah?
+Klip: public/vo/y3.mp3 | startFrame=1038 | audioFrames=640 | align=faster-whisper-base
+
+[00:56] Y4 — INFORMASI MALAM (18.28 dtk · HR. al-Bukhari no. 3905)
+Jaringan kecil di sekitar gua bekerja disiplin. Siang hari, Abdullah bin Abu Bakar berbaur di Makkah menyimak rencana Quraisy. Malamnya ia menyampaikan kabar ke gua, lalu turun sebelum fajar agar pagi harinya tampak berada di kota seperti biasa.
+Klip: public/vo/y4.mp3 | startFrame=1696 | audioFrames=549 | align=faster-whisper-base
+
+[01:15] Y5 — LOGISTIK & JEJAK (17.64 dtk · HR. al-Bukhari no. 3905 & syarahnya)
+Amir bin Fuhairah mengurus kebutuhan harian. Selepas malam tiba, ia membawa kambing perah agar tersedia susu segar, yang dihangatkan dengan batu panas. Sebelum fajar, kawanan itu digiring melewati jalur yang sama sehingga jejak kaki di lereng ikut tersamarkan.
+Klip: public/vo/y5.mp3 | startFrame=2263 | audioFrames=530 | align=faster-whisper-base
+
+[01:33] Y6 — BEKAL ASMA (18.68 dtk · HR. al-Bukhari no. 2979 & 3907)
+Asma binti Abu Bakar menyiapkan bekal, tetapi tidak menemukan tali untuk wadah makanan dan kantong air. Abu Bakar memintanya membelah ikat pinggang menjadi dua: satu untuk kantong air, satu untuk wadah makanan. Ia pun dijuluki Dzatun Nithaqain, pemilik dua ikat pinggang.
+Klip: public/vo/y6.mp3 | startFrame=2811 | audioFrames=561 | align=faster-whisper-base
+
+[01:53] Y7 — AHLI JALUR PESISIR (20.40 dtk · HR. al-Bukhari no. 2264 & 3905)
+Selanjutnya diupahlah Abdullah bin Uraiqit dari Bani Dail, penunjuk jalan ahli yang menguasai medan meski saat itu belum beriman. Dua unta dipercayakan kepadanya untuk dibawa ke gua setelah tiga malam. Ia menepati janji, lalu memandu rombongan menyusuri pesisir, menjauhi jalur kafilah biasa.
+Klip: public/vo/y7.mp3 | startFrame=3390 | audioFrames=612 | align=faster-whisper-base
+
+[02:14] Y8 — PENGEJAR BERUBAH ARAH (21.88 dtk · Bukhari 3906 · Muslim 2009)
+Suraqah bin Malik sempat mengejar demi hadiah Quraisy. Saat mendekat, kaki depan kudanya terperosok hingga lutut. Ia menyadari urusan Rasulullah akan menang, lalu menawarkan bekal dan harta. Tidak satu pun diambil; Rasulullah hanya meminta keberadaan mereka dirahasiakan, serta memberinya jaminan keamanan tertulis.
+Klip: public/vo/y8.mp3 | startFrame=4020 | audioFrames=657 | align=faster-whisper-base
+
+[02:36] Y9 — FAKTA & WAWASAN (29.28 dtk · QS 9:40 · Bukhari-Muslim · Dha'ifah 1189)
+Catatan fakta: kisah populer sarang laba-laba dan merpati di mulut gua dinilai lemah oleh sebagian ulama hadis; pijakan yang pasti adalah Surah At-Taubah ayat empat puluh serta Bukhari dan Muslim. Wawasan utamanya: tawakal bukan pengganti perencanaan. Kendaraan disiapkan, informasi dijaga, keahlian dipakai, lalu hasil diserahkan kepada Allah. Ikhtiar serapat mungkin, hati setenang mungkin.
+Klip: public/vo/y9.mp3 | startFrame=4695 | audioFrames=879 | align=faster-whisper-base
