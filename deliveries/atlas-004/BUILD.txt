@@ -1,4 +1,4 @@
-run_id: 48709017219
-job_status: failure
-source_sha: 9f1c0da0f6a62f9b4332c0d20788919d78ab0a82
-updated_utc: 2026-12-11T03:52:36Z
+run_id: 48709353549
+job_status: cancelled
+source_sha: 2cf6a7c2715b7d08008dedef39541c949ee4fef1
+updated_utc: 2026-12-11T04:40:26Z
